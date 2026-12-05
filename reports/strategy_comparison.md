@@ -2,16 +2,16 @@
 
 | Métrica | kalshi_current | buy_all_no | strike_inconsistency | funding_basis |
 |---|---|---|---|---|
-| Ciclos (ok) | 987 (987) | 971 (970) | 971 (970) | 45 |
-| Oportunidades | 154139 | 145165 | 142951 | 0 |
+| Ciclos (ok) | 988 (988) | 972 (971) | 972 (971) | 45 |
+| Oportunidades | 154270 | 145314 | 143100 | 0 |
 | Net-positive | 2 | 0 | 52 | 0 |
 | Ejecutables | 2 | 0 | 48 | 0 |
-| Descartadas | 154137 | 14963793 | 1186818006 | 2412 |
+| Descartadas | 154268 | 14982386 | 1188238851 | 2412 |
 | Duración media (min) | 0 | n/d | 16.13 | n/d |
 | Capital por paquete (media) | 1.014 | 1.924 | 1.031 | 59.49 |
 | Fees por oportunidad (media) | 0.05485 | 0.04224 | 0.02102 | 0.004261 |
 | Tamaño disponible (máx) | 58 | 0.1 | 819.5 | n/d |
-| Oport. por ciclo | 156.2 | 149.7 | 147.4 | n/d |
+| Oport. por ciclo | 156.1 | 149.7 | 147.4 | n/d |
 | Caja paper US$ | 81.24 | 100 | 80.46 | 100 |
 | Capital bloqueado US$ | 18.76 | 0 | 19.54 | 0 |
 | Fees paper US$ | 1.18 | 0 | 0.36 | 0 |
@@ -19,8 +19,8 @@
 | P&L realizado US$ | 0 | 0 | 0 | 0 |
 
 Motivos de descarte (top 5 por estrategia):
-- kalshi_current: NO_POSITIVE_MARGINAL_EDGE=154068, SUSPICIOUS_EDGE_CHECK_RULES=69
-- buy_all_no: NOT_MUTUALLY_EXCLUSIVE=8801566, LOW_VOLUME=4570232, PRELIM_GROSS_TOO_LOW=819023, OVER_CANDIDATE_CAP=479161, NO_POSITIVE_MARGINAL_EDGE=145440
-- strike_inconsistency: NO_QUOTE=910658040, LOW_VOLUME=226890084, PRELIM_GROSS_TOO_LOW=32432097, LEG_NOT_TRADABLE=15933816, OVER_CANDIDATE_CAP=435142
+- kalshi_current: NO_POSITIVE_MARGINAL_EDGE=154199, SUSPICIOUS_EDGE_CHECK_RULES=69
+- buy_all_no: NOT_MUTUALLY_EXCLUSIVE=8809590, LOW_VOLUME=4579414, PRELIM_GROSS_TOO_LOW=819824, OVER_CANDIDATE_CAP=479382, NO_POSITIVE_MARGINAL_EDGE=145590
+- strike_inconsistency: NO_QUOTE=911791273, LOW_VOLUME=227138597, PRELIM_GROSS_TOO_LOW=32461219, LEG_NOT_TRADABLE=15942746, OVER_CANDIDATE_CAP=435639
 - funding_basis: COSTO_IDA_Y_VUELTA_SUPERA_FUNDING_ESPERADO=2412, INFEASIBLE_MIN_SIZE_100USD_PAIRS=2
 - nota kalshi_current: los descartes del prefiltro de kalshi_current no se registran (no se modificó su código); solo se cuentan los evaluados
