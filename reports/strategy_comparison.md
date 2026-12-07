@@ -2,14 +2,14 @@
 
 | Métrica | kalshi_current | buy_all_no | strike_inconsistency | funding_basis |
 |---|---|---|---|---|
-| Ciclos (ok) | 991 (991) | 975 (974) | 975 (974) | 45 |
-| Oportunidades | 154714 | 145760 | 143534 | 0 |
+| Ciclos (ok) | 992 (992) | 976 (975) | 976 (975) | 45 |
+| Oportunidades | 154818 | 145909 | 143684 | 0 |
 | Net-positive | 2 | 0 | 52 | 0 |
 | Ejecutables | 2 | 0 | 48 | 0 |
-| Descartadas | 154712 | 15036257 | 1195377313 | 2412 |
+| Descartadas | 154816 | 15052890 | 1197465100 | 2412 |
 | Duración media (min) | 0 | n/d | 16.13 | n/d |
 | Capital por paquete (media) | 1.014 | 1.923 | 1.031 | 59.49 |
-| Fees por oportunidad (media) | 0.05484 | 0.04224 | 0.02102 | 0.004261 |
+| Fees por oportunidad (media) | 0.05484 | 0.04223 | 0.02102 | 0.004261 |
 | Tamaño disponible (máx) | 58 | 0.1 | 819.5 | n/d |
 | Oport. por ciclo | 156.1 | 149.7 | 147.4 | n/d |
 | Caja paper US$ | 81.24 | 100 | 80.46 | 100 |
@@ -19,8 +19,8 @@
 | P&L realizado US$ | 0 | 0 | 0 | 0 |
 
 Motivos de descarte (top 5 por estrategia):
-- kalshi_current: NO_POSITIVE_MARGINAL_EDGE=154643, SUSPICIOUS_EDGE_CHECK_RULES=69
-- buy_all_no: NOT_MUTUALLY_EXCLUSIVE=8831966, LOW_VOLUME=4606747, PRELIM_GROSS_TOO_LOW=822099, OVER_CANDIDATE_CAP=480131, NO_POSITIVE_MARGINAL_EDGE=146039
-- strike_inconsistency: NO_QUOTE=916365309, LOW_VOLUME=229587074, PRELIM_GROSS_TOO_LOW=32546775, LEG_NOT_TRADABLE=15970087, OVER_CANDIDATE_CAP=436972
+- kalshi_current: NO_POSITIVE_MARGINAL_EDGE=154747, SUSPICIOUS_EDGE_CHECK_RULES=69
+- buy_all_no: NOT_MUTUALLY_EXCLUSIVE=8838467, LOW_VOLUME=4615628, PRELIM_GROSS_TOO_LOW=822835, OVER_CANDIDATE_CAP=480290, NO_POSITIVE_MARGINAL_EDGE=146189
+- strike_inconsistency: NO_QUOTE=917604426, LOW_VOLUME=230405918, PRELIM_GROSS_TOO_LOW=32566120, LEG_NOT_TRADABLE=15979238, OVER_CANDIDATE_CAP=437714
 - funding_basis: COSTO_IDA_Y_VUELTA_SUPERA_FUNDING_ESPERADO=2412, INFEASIBLE_MIN_SIZE_100USD_PAIRS=2
 - nota kalshi_current: los descartes del prefiltro de kalshi_current no se registran (no se modificó su código); solo se cuentan los evaluados
