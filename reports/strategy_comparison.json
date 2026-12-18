@@ -2,15 +2,15 @@
  "kalshi_current": {
   "strategy": "kalshi_current",
   "source": "data",
-  "cycles": 1018,
-  "cycles_ok": 1018,
-  "opportunities": 157820,
+  "cycles": 1019,
+  "cycles_ok": 1019,
+  "opportunities": 157986,
   "net_positive": 2,
   "executable": 2,
-  "discarded": 157818,
+  "discarded": 157984,
   "discard_reasons": {
-   "NO_POSITIVE_MARGINAL_EDGE": 157749,
-   "SUSPICIOUS_EDGE_CHECK_RULES": 69
+   "NO_POSITIVE_MARGINAL_EDGE": 157914,
+   "SUSPICIOUS_EDGE_CHECK_RULES": 70
   },
   "discard_note": "los descartes del prefiltro de kalshi_current no se registran (no se modificó su código); solo se cuentan los evaluados",
   "duration_cycles": {
@@ -26,24 +26,24 @@
    "max": 0.0
   },
   "capital_per_bundle": {
-   "n": 157820,
-   "mean": 1.0140938410847802,
+   "n": 157986,
+   "mean": 1.014093020900586,
    "median": 1.02,
    "max": 1.025
   },
   "fees_per_opportunity": {
-   "n": 157820,
-   "mean": 0.0547928652895704,
+   "n": 157986,
+   "mean": 0.05479200688668616,
    "median": 0.06,
    "max": 0.67
   },
   "size_available": {
-   "n": 157820,
-   "mean": 0.018612026359143326,
+   "n": 157986,
+   "mean": 0.018633992885445545,
    "median": 0.0,
    "max": 58.0
   },
-  "opportunities_per_cycle": 155.0294695481336,
+  "opportunities_per_cycle": 155.04023552502454,
   "cash": 81.23599999999999,
   "locked": 18.764,
   "open_positions": 2,
@@ -55,20 +55,20 @@
  "buy_all_no": {
   "strategy": "buy_all_no",
   "source": "data/strategies/buy_all_no",
-  "cycles": 1002,
-  "cycles_ok": 1001,
-  "opportunities": 149796,
+  "cycles": 1003,
+  "cycles_ok": 1002,
+  "opportunities": 149944,
   "net_positive": 0,
   "executable": 0,
-  "discarded": 15519738,
+  "discarded": 15539541,
   "discard_reasons": {
-   "NOT_MUTUALLY_EXCLUSIVE": 9021724,
-   "LOW_VOLUME": 4861133,
-   "PRELIM_GROSS_TOO_LOW": 844601,
-   "OVER_CANDIDATE_CAP": 487689,
-   "NO_POSITIVE_MARGINAL_EDGE": 150086,
-   "LESS_THAN_2_LEGS_WITH_BID": 139378,
-   "LESS_THAN_2_OPEN_LEGS": 14770,
+   "NOT_MUTUALLY_EXCLUSIVE": 9030171,
+   "LOW_VOLUME": 4870887,
+   "PRELIM_GROSS_TOO_LOW": 845535,
+   "OVER_CANDIDATE_CAP": 488017,
+   "NO_POSITIVE_MARGINAL_EDGE": 150236,
+   "LESS_THAN_2_LEGS_WITH_BID": 139554,
+   "LESS_THAN_2_OPEN_LEGS": 14784,
    "ALREADY_DETERMINED": 295,
    "LESS_THAN_2_LEGS_IN_BOOK": 55,
    "TIMEOUT": 5,
@@ -87,24 +87,24 @@
    "max": null
   },
   "capital_per_bundle": {
-   "n": 149796,
-   "mean": 1.9141135677855217,
+   "n": 149944,
+   "mean": 1.9137539614789523,
    "median": 1.042,
    "max": 30.301
   },
   "fees_per_opportunity": {
-   "n": 149796,
-   "mean": 0.04219899062725307,
+   "n": 149944,
+   "mean": 0.042198487435309184,
    "median": 0.04,
    "max": 0.31
   },
   "size_available": {
-   "n": 149796,
-   "mean": 1.335149136158509e-06,
+   "n": 149944,
+   "mean": 1.3338312970175532e-06,
    "median": 0.0,
    "max": 0.1
   },
-  "opportunities_per_cycle": 149.64635364635365,
+  "opportunities_per_cycle": 149.6447105788423,
   "cash": 100.0,
   "locked": 0,
   "open_positions": 0,
@@ -116,21 +116,21 @@
  "strike_inconsistency": {
   "strategy": "strike_inconsistency",
   "source": "data/strategies/strike_inconsistency",
-  "cycles": 1002,
-  "cycles_ok": 1001,
-  "opportunities": 147557,
+  "cycles": 1003,
+  "cycles_ok": 1002,
+  "opportunities": 147707,
   "net_positive": 53,
   "executable": 49,
-  "discarded": 1280287609,
+  "discarded": 1286389494,
   "discard_reasons": {
-   "NO_QUOTE": 949604719,
-   "LOW_VOLUME": 280203795,
-   "PRELIM_GROSS_TOO_LOW": 33279079,
-   "LEG_NOT_TRADABLE": 16262805,
-   "OVER_CANDIDATE_CAP": 447791,
-   "GROUPING_MISMATCH": 337060,
-   "NO_POSITIVE_MARGINAL_EDGE": 149070,
-   "AMBIGUOUS_GROUP": 2259,
+   "NO_QUOTE": 950928141,
+   "LOW_VOLUME": 284927642,
+   "PRELIM_GROSS_TOO_LOW": 33321125,
+   "LEG_NOT_TRADABLE": 16274288,
+   "OVER_CANDIDATE_CAP": 448161,
+   "GROUPING_MISMATCH": 337616,
+   "NO_POSITIVE_MARGINAL_EDGE": 149220,
+   "AMBIGUOUS_GROUP": 2270,
    "EMPTY_BOOK_ON_SOME_LEG": 916,
    "INSUFFICIENT_DEPTH": 74,
    "SUSPICIOUS_EDGE_CHECK_RULES": 33,
@@ -150,24 +150,24 @@
    "max": 113.6
   },
   "capital_per_bundle": {
-   "n": 147557,
-   "mean": 1.0308538666413658,
+   "n": 147707,
+   "mean": 1.0308529927491588,
    "median": 1.032,
    "max": 1.062
   },
   "fees_per_opportunity": {
-   "n": 147557,
-   "mean": 0.021003408852172382,
+   "n": 147707,
+   "mean": 0.021002525269621618,
    "median": 0.02,
    "max": 0.28
   },
   "size_available": {
-   "n": 147557,
-   "mean": 0.03921338872435737,
+   "n": 147707,
+   "mean": 0.03917356658790714,
    "median": 0.0,
    "max": 819.49
   },
-  "opportunities_per_cycle": 147.4095904095904,
+  "opportunities_per_cycle": 147.4121756487026,
   "cash": 80.458,
   "locked": 19.542,
   "open_positions": 3,
