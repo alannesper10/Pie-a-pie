@@ -2,14 +2,14 @@
 
 | Métrica | kalshi_current | buy_all_no | strike_inconsistency | funding_basis |
 |---|---|---|---|---|
-| Ciclos (ok) | 1021 (1021) | 1005 (1004) | 1005 (1004) | 45 |
-| Oportunidades | 158285 | 150242 | 148007 | 0 |
+| Ciclos (ok) | 1022 (1022) | 1006 (1005) | 1006 (1005) | 45 |
+| Oportunidades | 158446 | 150391 | 148156 | 0 |
 | Net-positive | 2 | 0 | 53 | 0 |
 | Ejecutables | 2 | 0 | 49 | 0 |
-| Descartadas | 158283 | 15578082 | 1298066089 | 2412 |
+| Descartadas | 158444 | 15597218 | 1303908574 | 2412 |
 | Duración media (min) | 0 | n/d | 15.64 | n/d |
 | Capital por paquete (media) | 1.014 | 1.913 | 1.031 | 59.49 |
-| Fees por oportunidad (media) | 0.05479 | 0.0422 | 0.021 | 0.004261 |
+| Fees por oportunidad (media) | 0.05478 | 0.0422 | 0.021 | 0.004261 |
 | Tamaño disponible (máx) | 58 | 0.1 | 819.5 | n/d |
 | Oport. por ciclo | 155 | 149.6 | 147.4 | n/d |
 | Caja paper US$ | 81.24 | 100 | 80.46 | 100 |
@@ -19,8 +19,8 @@
 | P&L realizado US$ | 0 | 0 | 0 | 0 |
 
 Motivos de descarte (top 5 por estrategia):
-- kalshi_current: NO_POSITIVE_MARGINAL_EDGE=158213, SUSPICIOUS_EDGE_CHECK_RULES=70
-- buy_all_no: NOT_MUTUALLY_EXCLUSIVE=9046158, LOW_VOLUME=4890377, PRELIM_GROSS_TOO_LOW=847273, OVER_CANDIDATE_CAP=488688, NO_POSITIVE_MARGINAL_EDGE=150534
-- strike_inconsistency: NO_QUOTE=953124929, LOW_VOLUME=294324639, PRELIM_GROSS_TOO_LOW=33377507, LEG_NOT_TRADABLE=16298561, OVER_CANDIDATE_CAP=448887
+- kalshi_current: NO_POSITIVE_MARGINAL_EDGE=158374, SUSPICIOUS_EDGE_CHECK_RULES=70
+- buy_all_no: NOT_MUTUALLY_EXCLUSIVE=9054166, LOW_VOLUME=4899895, PRELIM_GROSS_TOO_LOW=848140, OVER_CANDIDATE_CAP=489087, NO_POSITIVE_MARGINAL_EDGE=150684
+- strike_inconsistency: NO_QUOTE=954237270, LOW_VOLUME=299008374, PRELIM_GROSS_TOO_LOW=33411705, LEG_NOT_TRADABLE=16309683, OVER_CANDIDATE_CAP=449235
 - funding_basis: COSTO_IDA_Y_VUELTA_SUPERA_FUNDING_ESPERADO=2412, INFEASIBLE_MIN_SIZE_100USD_PAIRS=2
 - nota kalshi_current: los descartes del prefiltro de kalshi_current no se registran (no se modificó su código); solo se cuentan los evaluados
