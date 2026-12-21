@@ -1,5 +1,5 @@
 {
- "refreshed_at": "2026-12-21T05:46:23+00:00",
+ "refreshed_at": "2026-12-21T14:18:57+00:00",
  "params": {
   "min_volume": 100.0,
   "gap_tol": 0.0,
@@ -17,8 +17,8 @@
      "close_time": "2027-01-05T20:00:00Z",
      "expected_expiration_time": "2027-01-03T23:00:00Z",
      "yes_ask_dollars": "0.5200",
-     "yes_ask_size_fp": "446.20",
-     "volume_24h_fp": "124.11"
+     "yes_ask_size_fp": "1704.07",
+     "volume_24h_fp": "70.29"
     },
     {
      "ticker": "KXLALIGAGAME-27JAN03RCCDEP-DEP",
@@ -27,8 +27,8 @@
      "close_time": "2027-01-05T20:00:00Z",
      "expected_expiration_time": "2027-01-03T23:00:00Z",
      "yes_ask_dollars": "0.2200",
-     "yes_ask_size_fp": "1207.90",
-     "volume_24h_fp": "52.12"
+     "yes_ask_size_fp": "1185.35",
+     "volume_24h_fp": "64.65"
     },
     {
      "ticker": "KXLALIGAGAME-27JAN03RCCDEP-TIE",
@@ -37,12 +37,66 @@
      "close_time": "2027-01-05T20:00:00Z",
      "expected_expiration_time": "2027-01-03T23:00:00Z",
      "yes_ask_dollars": "0.2800",
-     "yes_ask_size_fp": "3312.05",
+     "yes_ask_size_fp": "3318.07",
      "volume_24h_fp": "0.00"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 176.23,
+   "volume_24h": 134.94,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [
+     {
+      "name": "CANCELACION_O_REPROGRAMACION",
+      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
+     }
+    ],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXSERIEAGAME-27JAN03BFCJUV",
+   "title": "Bologna vs Juventus",
+   "legs": [
+    {
+     "ticker": "KXSERIEAGAME-27JAN03BFCJUV-BFC",
+     "yes_sub_title": "Bologna",
+     "status": "active",
+     "close_time": "2027-01-05T19:45:00Z",
+     "expected_expiration_time": "2027-01-03T22:45:00Z",
+     "yes_ask_dollars": "0.2600",
+     "yes_ask_size_fp": "3041.89",
+     "volume_24h_fp": "0.00"
+    },
+    {
+     "ticker": "KXSERIEAGAME-27JAN03BFCJUV-JUV",
+     "yes_sub_title": "Juventus",
+     "status": "active",
+     "close_time": "2027-01-05T19:45:00Z",
+     "expected_expiration_time": "2027-01-03T22:45:00Z",
+     "yes_ask_dollars": "0.4700",
+     "yes_ask_size_fp": "74.00",
+     "volume_24h_fp": "287.60"
+    },
+    {
+     "ticker": "KXSERIEAGAME-27JAN03BFCJUV-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2027-01-05T19:45:00Z",
+     "expected_expiration_time": "2027-01-03T22:45:00Z",
+     "yes_ask_dollars": "0.2900",
+     "yes_ask_size_fp": "2000.00",
+     "volume_24h_fp": "0.57"
+    }
+   ],
+   "prelim_sum": 1.02,
+   "volume_24h": 288.17,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -81,8 +135,8 @@
      "close_time": "2027-01-05T19:45:00Z",
      "expected_expiration_time": "2027-01-03T22:45:00Z",
      "yes_ask_dollars": "0.6000",
-     "yes_ask_size_fp": "130.00",
-     "volume_24h_fp": "1177.69"
+     "yes_ask_size_fp": "105.19",
+     "volume_24h_fp": "1051.81"
     },
     {
      "ticker": "KXLIGUE1GAME-27JAN03RCLPSG-TIE",
@@ -96,7 +150,7 @@
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 1181.3400000000001,
+   "volume_24h": 1055.46,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -126,7 +180,7 @@
      "expected_expiration_time": "2027-01-03T20:30:00Z",
      "yes_ask_dollars": "0.2200",
      "yes_ask_size_fp": "1229.72",
-     "volume_24h_fp": "480.04"
+     "volume_24h_fp": "478.42"
     },
     {
      "ticker": "KXLALIGAGAME-27JAN03SANATH-ATH",
@@ -135,8 +189,8 @@
      "close_time": "2027-01-05T17:30:00Z",
      "expected_expiration_time": "2027-01-03T20:30:00Z",
      "yes_ask_dollars": "0.5600",
-     "yes_ask_size_fp": "515.41",
-     "volume_24h_fp": "43.72"
+     "yes_ask_size_fp": "503.87",
+     "volume_24h_fp": "61.04"
     },
     {
      "ticker": "KXLALIGAGAME-27JAN03SANATH-TIE",
@@ -145,12 +199,12 @@
      "close_time": "2027-01-05T17:30:00Z",
      "expected_expiration_time": "2027-01-03T20:30:00Z",
      "yes_ask_dollars": "0.2300",
-     "yes_ask_size_fp": "1693.94",
+     "yes_ask_size_fp": "1699.79",
      "volume_24h_fp": "0.00"
     }
    ],
    "prelim_sum": 1.01,
-   "volume_24h": 523.76,
+   "volume_24h": 539.46,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -179,7 +233,7 @@
      "close_time": "2027-01-05T17:30:00Z",
      "expected_expiration_time": "2027-01-03T20:30:00Z",
      "yes_ask_dollars": "0.3700",
-     "yes_ask_size_fp": "1667.16",
+     "yes_ask_size_fp": "1680.50",
      "volume_24h_fp": "188.09"
     },
     {
@@ -189,7 +243,7 @@
      "close_time": "2027-01-05T17:30:00Z",
      "expected_expiration_time": "2027-01-03T20:30:00Z",
      "yes_ask_dollars": "0.3700",
-     "yes_ask_size_fp": "1679.95",
+     "yes_ask_size_fp": "1680.50",
      "volume_24h_fp": "12.94"
     },
     {
@@ -199,7 +253,7 @@
      "close_time": "2027-01-05T17:30:00Z",
      "expected_expiration_time": "2027-01-03T20:30:00Z",
      "yes_ask_dollars": "0.2800",
-     "yes_ask_size_fp": "2800.46",
+     "yes_ask_size_fp": "2800.70",
      "volume_24h_fp": "6.80"
     }
    ],
@@ -233,8 +287,8 @@
      "close_time": "2027-01-05T16:15:00Z",
      "expected_expiration_time": "2027-01-03T19:15:00Z",
      "yes_ask_dollars": "0.5000",
-     "yes_ask_size_fp": "2249.00",
-     "volume_24h_fp": "226.56"
+     "yes_ask_size_fp": "2150.00",
+     "volume_24h_fp": "212.56"
     },
     {
      "ticker": "KXLIGUE1GAME-27JAN03LILRCS-RCS",
@@ -258,7 +312,7 @@
     }
    ],
    "prelim_sum": 1.01,
-   "volume_24h": 226.56,
+   "volume_24h": 212.56,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -287,8 +341,8 @@
      "close_time": "2027-01-05T15:15:00Z",
      "expected_expiration_time": "2027-01-03T18:15:00Z",
      "yes_ask_dollars": "0.9000",
-     "yes_ask_size_fp": "5305.51",
-     "volume_24h_fp": "20593.36"
+     "yes_ask_size_fp": "4421.31",
+     "volume_24h_fp": "21650.91"
     },
     {
      "ticker": "KXLALIGAGAME-27JAN03RMAGET-GET",
@@ -297,8 +351,8 @@
      "close_time": "2027-01-05T15:15:00Z",
      "expected_expiration_time": "2027-01-03T18:15:00Z",
      "yes_ask_dollars": "0.0400",
-     "yes_ask_size_fp": "3107.88",
-     "volume_24h_fp": "6731.56"
+     "yes_ask_size_fp": "1865.03",
+     "volume_24h_fp": "10753.31"
     },
     {
      "ticker": "KXLALIGAGAME-27JAN03RMAGET-TIE",
@@ -307,12 +361,66 @@
      "close_time": "2027-01-05T15:15:00Z",
      "expected_expiration_time": "2027-01-03T18:15:00Z",
      "yes_ask_dollars": "0.0800",
-     "yes_ask_size_fp": "6076.82",
-     "volume_24h_fp": "2153.73"
+     "yes_ask_size_fp": "6149.53",
+     "volume_24h_fp": "1002.84"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 29478.65,
+   "volume_24h": 33407.06,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [
+     {
+      "name": "CANCELACION_O_REPROGRAMACION",
+      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
+     }
+    ],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXSERIEAGAME-27JAN03UDIATA",
+   "title": "Udinese vs Atalanta",
+   "legs": [
+    {
+     "ticker": "KXSERIEAGAME-27JAN03UDIATA-UDI",
+     "yes_sub_title": "Udinese",
+     "status": "active",
+     "close_time": "2027-01-05T14:00:00Z",
+     "expected_expiration_time": "2027-01-03T17:00:00Z",
+     "yes_ask_dollars": "0.2900",
+     "yes_ask_size_fp": "2114.78",
+     "volume_24h_fp": "0.00"
+    },
+    {
+     "ticker": "KXSERIEAGAME-27JAN03UDIATA-ATA",
+     "yes_sub_title": "Atalanta",
+     "status": "active",
+     "close_time": "2027-01-05T14:00:00Z",
+     "expected_expiration_time": "2027-01-03T17:00:00Z",
+     "yes_ask_dollars": "0.4700",
+     "yes_ask_size_fp": "2060.65",
+     "volume_24h_fp": "225.60"
+    },
+    {
+     "ticker": "KXSERIEAGAME-27JAN03UDIATA-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2027-01-05T14:00:00Z",
+     "expected_expiration_time": "2027-01-03T17:00:00Z",
+     "yes_ask_dollars": "0.2600",
+     "yes_ask_size_fp": "2114.78",
+     "volume_24h_fp": "0.00"
+    }
+   ],
+   "prelim_sum": 1.02,
+   "volume_24h": 225.6,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -341,8 +449,8 @@
      "close_time": "2027-01-05T13:00:00Z",
      "expected_expiration_time": "2027-01-03T16:00:00Z",
      "yes_ask_dollars": "0.5100",
-     "yes_ask_size_fp": "1850.46",
-     "volume_24h_fp": "13.73"
+     "yes_ask_size_fp": "1803.69",
+     "volume_24h_fp": "22.59"
     },
     {
      "ticker": "KXLALIGAGAME-27JAN03VILSEV-SEV",
@@ -352,7 +460,7 @@
      "expected_expiration_time": "2027-01-03T16:00:00Z",
      "yes_ask_dollars": "0.2600",
      "yes_ask_size_fp": "1138.46",
-     "volume_24h_fp": "308.85"
+     "volume_24h_fp": "132.67"
     },
     {
      "ticker": "KXLALIGAGAME-27JAN03VILSEV-TIE",
@@ -361,12 +469,120 @@
      "close_time": "2027-01-05T13:00:00Z",
      "expected_expiration_time": "2027-01-03T16:00:00Z",
      "yes_ask_dollars": "0.2500",
-     "yes_ask_size_fp": "1194.49",
+     "yes_ask_size_fp": "1625.72",
      "volume_24h_fp": "55.51"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 378.09000000000003,
+   "volume_24h": 210.76999999999998,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [
+     {
+      "name": "CANCELACION_O_REPROGRAMACION",
+      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
+     }
+    ],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXSERIEAGAME-27JAN03INTSAS",
+   "title": "Inter vs Sassuolo",
+   "legs": [
+    {
+     "ticker": "KXSERIEAGAME-27JAN03INTSAS-INT",
+     "yes_sub_title": "Inter",
+     "status": "active",
+     "close_time": "2027-01-05T11:30:00Z",
+     "expected_expiration_time": "2027-01-03T14:30:00Z",
+     "yes_ask_dollars": "0.8000",
+     "yes_ask_size_fp": "513.11",
+     "volume_24h_fp": "372.76"
+    },
+    {
+     "ticker": "KXSERIEAGAME-27JAN03INTSAS-SAS",
+     "yes_sub_title": "Sassuolo",
+     "status": "active",
+     "close_time": "2027-01-05T11:30:00Z",
+     "expected_expiration_time": "2027-01-03T14:30:00Z",
+     "yes_ask_dollars": "0.0800",
+     "yes_ask_size_fp": "1999.10",
+     "volume_24h_fp": "0.90"
+    },
+    {
+     "ticker": "KXSERIEAGAME-27JAN03INTSAS-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2027-01-05T11:30:00Z",
+     "expected_expiration_time": "2027-01-03T14:30:00Z",
+     "yes_ask_dollars": "0.1300",
+     "yes_ask_size_fp": "5144.37",
+     "volume_24h_fp": "6.00"
+    }
+   ],
+   "prelim_sum": 1.01,
+   "volume_24h": 379.65999999999997,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [
+     {
+      "name": "CANCELACION_O_REPROGRAMACION",
+      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
+     }
+    ],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXNCAAF1H-27JAN02MEMLT",
+   "title": "Memphis vs Louisiana Tech: 1st Half Winner",
+   "legs": [
+    {
+     "ticker": "KXNCAAF1H-27JAN02MEMLT-LT",
+     "yes_sub_title": "Louisiana Tech",
+     "status": "active",
+     "close_time": "2027-01-04T20:30:00Z",
+     "expected_expiration_time": "2027-01-02T23:30:00Z",
+     "yes_ask_dollars": "0.3500",
+     "yes_ask_size_fp": "3.00",
+     "volume_24h_fp": "0.00"
+    },
+    {
+     "ticker": "KXNCAAF1H-27JAN02MEMLT-MEM",
+     "yes_sub_title": "Memphis",
+     "status": "active",
+     "close_time": "2027-01-04T20:30:00Z",
+     "expected_expiration_time": "2027-01-02T23:30:00Z",
+     "yes_ask_dollars": "0.7200",
+     "yes_ask_size_fp": "0.01",
+     "volume_24h_fp": "305.37"
+    },
+    {
+     "ticker": "KXNCAAF1H-27JAN02MEMLT-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2027-01-04T20:30:00Z",
+     "expected_expiration_time": "2027-01-02T23:30:00Z",
+     "yes_ask_dollars": "0.1000",
+     "yes_ask_size_fp": "11.00",
+     "volume_24h_fp": "8.55"
+    }
+   ],
+   "prelim_sum": 1.17,
+   "volume_24h": 313.92,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -395,8 +611,8 @@
      "close_time": "2027-01-04T20:00:00Z",
      "expected_expiration_time": "2027-01-02T23:00:00Z",
      "yes_ask_dollars": "0.5000",
-     "yes_ask_size_fp": "2684.70",
-     "volume_24h_fp": "281.00"
+     "yes_ask_size_fp": "2530.19",
+     "volume_24h_fp": "101.10"
     },
     {
      "ticker": "KXLIGUE1GAME-27JAN02ASMNIC-NIC",
@@ -405,7 +621,7 @@
      "close_time": "2027-01-04T20:00:00Z",
      "expected_expiration_time": "2027-01-02T23:00:00Z",
      "yes_ask_dollars": "0.2600",
-     "yes_ask_size_fp": "2745.48",
+     "yes_ask_size_fp": "2303.92",
      "volume_24h_fp": "0.00"
     },
     {
@@ -415,12 +631,12 @@
      "close_time": "2027-01-04T20:00:00Z",
      "expected_expiration_time": "2027-01-02T23:00:00Z",
      "yes_ask_dollars": "0.2600",
-     "yes_ask_size_fp": "2780.62",
+     "yes_ask_size_fp": "2768.35",
      "volume_24h_fp": "0.00"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 281.0,
+   "volume_24h": 101.1,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -449,8 +665,8 @@
      "close_time": "2027-01-04T20:00:00Z",
      "expected_expiration_time": "2027-01-02T23:00:00Z",
      "yes_ask_dollars": "0.0800",
-     "yes_ask_size_fp": "4686.66",
-     "volume_24h_fp": "2359.83"
+     "yes_ask_size_fp": "4310.66",
+     "volume_24h_fp": "2706.87"
     },
     {
      "ticker": "KXLALIGAGAME-27JAN02ESPBAR-BAR",
@@ -459,8 +675,8 @@
      "close_time": "2027-01-04T20:00:00Z",
      "expected_expiration_time": "2027-01-02T23:00:00Z",
      "yes_ask_dollars": "0.8100",
-     "yes_ask_size_fp": "2571.77",
-     "volume_24h_fp": "34287.07"
+     "yes_ask_size_fp": "2809.67",
+     "volume_24h_fp": "32496.61"
     },
     {
      "ticker": "KXLALIGAGAME-27JAN02ESPBAR-TIE",
@@ -469,12 +685,12 @@
      "close_time": "2027-01-04T20:00:00Z",
      "expected_expiration_time": "2027-01-02T23:00:00Z",
      "yes_ask_dollars": "0.1300",
-     "yes_ask_size_fp": "5314.55",
-     "volume_24h_fp": "523.51"
+     "yes_ask_size_fp": "5212.74",
+     "volume_24h_fp": "591.82"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 37170.409999999996,
+   "volume_24h": 35795.3,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -502,8 +718,8 @@
      "status": "active",
      "close_time": "2027-01-04T19:45:00Z",
      "expected_expiration_time": "2027-01-02T22:45:00Z",
-     "yes_ask_dollars": "0.2000",
-     "yes_ask_size_fp": "438.32",
+     "yes_ask_dollars": "0.2100",
+     "yes_ask_size_fp": "2628.35",
      "volume_24h_fp": "6.08"
     },
     {
@@ -514,7 +730,7 @@
      "expected_expiration_time": "2027-01-02T22:45:00Z",
      "yes_ask_dollars": "0.5600",
      "yes_ask_size_fp": "126.54",
-     "volume_24h_fp": "237.07"
+     "volume_24h_fp": "219.75"
     },
     {
      "ticker": "KXSERIEAGAME-27JAN02MONACM-TIE",
@@ -527,8 +743,8 @@
      "volume_24h_fp": "0.00"
     }
    ],
-   "prelim_sum": 1.01,
-   "volume_24h": 243.15,
+   "prelim_sum": 1.02,
+   "volume_24h": 225.83,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -557,8 +773,8 @@
      "close_time": "2027-01-04T17:30:00Z",
      "expected_expiration_time": "2027-01-02T20:30:00Z",
      "yes_ask_dollars": "0.5800",
-     "yes_ask_size_fp": "128.33",
-     "volume_24h_fp": "1405.15"
+     "yes_ask_size_fp": "114.94",
+     "volume_24h_fp": "1410.17"
     },
     {
      "ticker": "KXLALIGAGAME-27JAN02RSOOSA-OSA",
@@ -567,7 +783,7 @@
      "close_time": "2027-01-04T17:30:00Z",
      "expected_expiration_time": "2027-01-02T20:30:00Z",
      "yes_ask_dollars": "0.2000",
-     "yes_ask_size_fp": "1995.70",
+     "yes_ask_size_fp": "2010.95",
      "volume_24h_fp": "85.21"
     },
     {
@@ -577,12 +793,12 @@
      "close_time": "2027-01-04T17:30:00Z",
      "expected_expiration_time": "2027-01-02T20:30:00Z",
      "yes_ask_dollars": "0.2400",
-     "yes_ask_size_fp": "3437.93",
+     "yes_ask_size_fp": "3438.90",
      "volume_24h_fp": "0.00"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 1490.3600000000001,
+   "volume_24h": 1495.38,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -621,7 +837,7 @@
      "close_time": "2027-01-04T16:00:00Z",
      "expected_expiration_time": "2027-01-02T19:00:00Z",
      "yes_ask_dollars": "0.3900",
-     "yes_ask_size_fp": "2363.71",
+     "yes_ask_size_fp": "2117.71",
      "volume_24h_fp": "262.24"
     },
     {
@@ -632,11 +848,11 @@
      "expected_expiration_time": "2027-01-02T19:00:00Z",
      "yes_ask_dollars": "0.2700",
      "yes_ask_size_fp": "3064.00",
-     "volume_24h_fp": "26.00"
+     "volume_24h_fp": "13.00"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 288.24,
+   "volume_24h": 275.24,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -665,8 +881,8 @@
      "close_time": "2027-01-04T15:15:00Z",
      "expected_expiration_time": "2027-01-02T18:15:00Z",
      "yes_ask_dollars": "0.3800",
-     "yes_ask_size_fp": "1710.14",
-     "volume_24h_fp": "199.23"
+     "yes_ask_size_fp": "1846.73",
+     "volume_24h_fp": "73.13"
     },
     {
      "ticker": "KXLALIGAGAME-27JAN02LEVVCF-VCF",
@@ -675,8 +891,8 @@
      "close_time": "2027-01-04T15:15:00Z",
      "expected_expiration_time": "2027-01-02T18:15:00Z",
      "yes_ask_dollars": "0.3500",
-     "yes_ask_size_fp": "1688.38",
-     "volume_24h_fp": "98.24"
+     "yes_ask_size_fp": "1690.77",
+     "volume_24h_fp": "114.19"
     },
     {
      "ticker": "KXLALIGAGAME-27JAN02LEVVCF-TIE",
@@ -690,7 +906,7 @@
     }
    ],
    "prelim_sum": 1.01,
-   "volume_24h": 300.87,
+   "volume_24h": 190.72,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -719,7 +935,7 @@
      "close_time": "2027-01-04T15:00:00Z",
      "expected_expiration_time": "2027-01-02T18:00:00Z",
      "yes_ask_dollars": "0.8400",
-     "yes_ask_size_fp": "410.07",
+     "yes_ask_size_fp": "13.00",
      "volume_24h_fp": "94.93"
     },
     {
@@ -729,8 +945,8 @@
      "close_time": "2027-01-04T15:00:00Z",
      "expected_expiration_time": "2027-01-02T18:00:00Z",
      "yes_ask_dollars": "0.1000",
-     "yes_ask_size_fp": "13.00",
-     "volume_24h_fp": "5.00"
+     "yes_ask_size_fp": "11.00",
+     "volume_24h_fp": "112.95"
     },
     {
      "ticker": "KXEPLGAME-27JAN02ARSIPS-TIE",
@@ -744,7 +960,7 @@
     }
    ],
    "prelim_sum": 1.0999999999999999,
-   "volume_24h": 104.93,
+   "volume_24h": 212.88,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -773,7 +989,7 @@
      "close_time": "2027-01-04T14:00:00Z",
      "expected_expiration_time": "2027-01-02T17:00:00Z",
      "yes_ask_dollars": "0.4300",
-     "yes_ask_size_fp": "2191.00",
+     "yes_ask_size_fp": "2125.00",
      "volume_24h_fp": "457.26"
     },
     {
@@ -792,12 +1008,12 @@
      "status": "active",
      "close_time": "2027-01-04T14:00:00Z",
      "expected_expiration_time": "2027-01-02T17:00:00Z",
-     "yes_ask_dollars": "0.2800",
-     "yes_ask_size_fp": "133.00",
+     "yes_ask_dollars": "0.2900",
+     "yes_ask_size_fp": "2133.00",
      "volume_24h_fp": "0.00"
     }
    ],
-   "prelim_sum": 1.01,
+   "prelim_sum": 1.02,
    "volume_24h": 457.26,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
@@ -827,8 +1043,8 @@
      "close_time": "2027-01-04T14:00:00Z",
      "expected_expiration_time": "2027-01-02T17:00:00Z",
      "yes_ask_dollars": "0.3100",
-     "yes_ask_size_fp": "305.77",
-     "volume_24h_fp": "288.65"
+     "yes_ask_size_fp": "179.75",
+     "volume_24h_fp": "414.67"
     },
     {
      "ticker": "KXSERIEAGAME-27JAN02FIOLAZ-LAZ",
@@ -836,9 +1052,9 @@
      "status": "active",
      "close_time": "2027-01-04T14:00:00Z",
      "expected_expiration_time": "2027-01-02T17:00:00Z",
-     "yes_ask_dollars": "0.4500",
-     "yes_ask_size_fp": "2590.56",
-     "volume_24h_fp": "7326.79"
+     "yes_ask_dollars": "0.4400",
+     "yes_ask_size_fp": "464.03",
+     "volume_24h_fp": "8382.67"
     },
     {
      "ticker": "KXSERIEAGAME-27JAN02FIOLAZ-TIE",
@@ -851,8 +1067,8 @@
      "volume_24h_fp": "147.17"
     }
    ],
-   "prelim_sum": 1.02,
-   "volume_24h": 7762.61,
+   "prelim_sum": 1.01,
+   "volume_24h": 8944.51,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -880,8 +1096,8 @@
      "status": "active",
      "close_time": "2027-01-04T13:00:00Z",
      "expected_expiration_time": "2027-01-02T16:00:00Z",
-     "yes_ask_dollars": "0.2100",
-     "yes_ask_size_fp": "1695.32",
+     "yes_ask_dollars": "0.2200",
+     "yes_ask_size_fp": "2039.37",
      "volume_24h_fp": "382.12"
     },
     {
@@ -891,8 +1107,8 @@
      "close_time": "2027-01-04T13:00:00Z",
      "expected_expiration_time": "2027-01-02T16:00:00Z",
      "yes_ask_dollars": "0.5600",
-     "yes_ask_size_fp": "1407.00",
-     "volume_24h_fp": "2378.08"
+     "yes_ask_size_fp": "1203.41",
+     "volume_24h_fp": "2354.39"
     },
     {
      "ticker": "KXLALIGAGAME-27JAN02RVCATM-TIE",
@@ -905,8 +1121,8 @@
      "volume_24h_fp": "0.00"
     }
    ],
-   "prelim_sum": 1.01,
-   "volume_24h": 2760.2,
+   "prelim_sum": 1.02,
+   "volume_24h": 2736.5099999999998,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -935,8 +1151,8 @@
      "close_time": "2027-01-04T12:30:00Z",
      "expected_expiration_time": "2027-01-02T15:30:00Z",
      "yes_ask_dollars": "0.5500",
-     "yes_ask_size_fp": "2385.94",
-     "volume_24h_fp": "44.06"
+     "yes_ask_size_fp": "2377.94",
+     "volume_24h_fp": "56.06"
     },
     {
      "ticker": "KXEPLGAME-27JAN02BRIMUN-MUN",
@@ -945,8 +1161,8 @@
      "close_time": "2027-01-04T12:30:00Z",
      "expected_expiration_time": "2027-01-02T15:30:00Z",
      "yes_ask_dollars": "0.2400",
-     "yes_ask_size_fp": "1169.00",
-     "volume_24h_fp": "316.49"
+     "yes_ask_size_fp": "1093.00",
+     "volume_24h_fp": "379.62"
     },
     {
      "ticker": "KXEPLGAME-27JAN02BRIMUN-TIE",
@@ -960,7 +1176,7 @@
     }
    ],
    "prelim_sum": 1.04,
-   "volume_24h": 360.55,
+   "volume_24h": 435.68,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -988,9 +1204,9 @@
      "status": "active",
      "close_time": "2027-01-03T21:00:00Z",
      "expected_expiration_time": "2027-01-02T00:00:00Z",
-     "yes_ask_dollars": "0.7800",
-     "yes_ask_size_fp": "29.00",
-     "volume_24h_fp": "24.62"
+     "yes_ask_dollars": "0.7900",
+     "yes_ask_size_fp": "18.00",
+     "volume_24h_fp": "6.23"
     },
     {
      "ticker": "KXNCAAF1H-27JAN01BYUUGA-BYU",
@@ -1009,12 +1225,12 @@
      "close_time": "2027-01-03T21:00:00Z",
      "expected_expiration_time": "2027-01-02T00:00:00Z",
      "yes_ask_dollars": "0.0800",
-     "yes_ask_size_fp": "1119.39",
-     "volume_24h_fp": "124.91"
+     "yes_ask_size_fp": "1202.65",
+     "volume_24h_fp": "135.04"
     }
    ],
-   "prelim_sum": 1.04,
-   "volume_24h": 149.53,
+   "prelim_sum": 1.05,
+   "volume_24h": 141.26999999999998,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -1043,7 +1259,7 @@
      "close_time": "2027-01-03T17:00:00Z",
      "expected_expiration_time": "2027-01-01T20:00:00Z",
      "yes_ask_dollars": "0.7000",
-     "yes_ask_size_fp": "24.00",
+     "yes_ask_size_fp": "27.00",
      "volume_24h_fp": "11.99"
     },
     {
@@ -1053,8 +1269,8 @@
      "close_time": "2027-01-03T17:00:00Z",
      "expected_expiration_time": "2027-01-01T20:00:00Z",
      "yes_ask_dollars": "0.2400",
-     "yes_ask_size_fp": "61.44",
-     "volume_24h_fp": "195.97"
+     "yes_ask_size_fp": "29.00",
+     "volume_24h_fp": "255.31"
     },
     {
      "ticker": "KXNCAAF1H-27JAN01IOWAND-TIE",
@@ -1063,12 +1279,12 @@
      "close_time": "2027-01-03T17:00:00Z",
      "expected_expiration_time": "2027-01-01T20:00:00Z",
      "yes_ask_dollars": "0.0900",
-     "yes_ask_size_fp": "1500.36",
-     "volume_24h_fp": "58.40"
+     "yes_ask_size_fp": "1448.14",
+     "volume_24h_fp": "100.25"
     }
    ],
    "prelim_sum": 1.03,
-   "volume_24h": 266.36,
+   "volume_24h": 367.55,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -1096,9 +1312,9 @@
      "status": "active",
      "close_time": "2027-01-02T00:30:00Z",
      "expected_expiration_time": "2026-12-31T03:30:00Z",
-     "yes_ask_dollars": "0.4700",
-     "yes_ask_size_fp": "60.00",
-     "volume_24h_fp": "10.47"
+     "yes_ask_dollars": "0.4600",
+     "yes_ask_size_fp": "9.00",
+     "volume_24h_fp": "12.52"
     },
     {
      "ticker": "KXNCAAF1H-26DEC30MIAUTAH-MIA",
@@ -1107,7 +1323,7 @@
      "close_time": "2027-01-02T00:30:00Z",
      "expected_expiration_time": "2026-12-31T03:30:00Z",
      "yes_ask_dollars": "0.4900",
-     "yes_ask_size_fp": "615.00",
+     "yes_ask_size_fp": "65.00",
      "volume_24h_fp": "0.00"
     },
     {
@@ -1117,12 +1333,12 @@
      "close_time": "2027-01-02T00:30:00Z",
      "expected_expiration_time": "2026-12-31T03:30:00Z",
      "yes_ask_dollars": "0.1000",
-     "yes_ask_size_fp": "1335.73",
-     "volume_24h_fp": "122.27"
+     "yes_ask_size_fp": "1646.33",
+     "volume_24h_fp": "131.67"
     }
    ],
-   "prelim_sum": 1.06,
-   "volume_24h": 132.74,
+   "prelim_sum": 1.05,
+   "volume_24h": 144.19,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -1160,9 +1376,9 @@
      "status": "active",
      "close_time": "2027-01-01T20:15:00Z",
      "expected_expiration_time": "2026-12-30T23:15:00Z",
-     "yes_ask_dollars": "0.5800",
-     "yes_ask_size_fp": "13789.00",
-     "volume_24h_fp": "39.20"
+     "yes_ask_dollars": "0.5700",
+     "yes_ask_size_fp": "439.00",
+     "volume_24h_fp": "31.10"
     },
     {
      "ticker": "KXEPLGAME-26DEC30IPSCFC-TIE",
@@ -1175,8 +1391,8 @@
      "volume_24h_fp": "0.00"
     }
    ],
-   "prelim_sum": 1.02,
-   "volume_24h": 215.2,
+   "prelim_sum": 1.01,
+   "volume_24h": 207.1,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -1204,8 +1420,8 @@
      "status": "active",
      "close_time": "2027-01-01T20:15:00Z",
      "expected_expiration_time": "2026-12-30T23:15:00Z",
-     "yes_ask_dollars": "0.3600",
-     "yes_ask_size_fp": "13978.54",
+     "yes_ask_dollars": "0.3700",
+     "yes_ask_size_fp": "13340.00",
      "volume_24h_fp": "56.46"
     },
     {
@@ -1214,9 +1430,9 @@
      "status": "active",
      "close_time": "2027-01-01T20:15:00Z",
      "expected_expiration_time": "2026-12-30T23:15:00Z",
-     "yes_ask_dollars": "0.4200",
-     "yes_ask_size_fp": "13340.00",
-     "volume_24h_fp": "218.69"
+     "yes_ask_dollars": "0.4100",
+     "yes_ask_size_fp": "438.00",
+     "volume_24h_fp": "219.69"
     },
     {
      "ticker": "KXEPLGAME-26DEC30AVLLFC-TIE",
@@ -1230,7 +1446,7 @@
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 275.15,
+   "volume_24h": 276.15,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -1258,9 +1474,9 @@
      "status": "active",
      "close_time": "2027-01-01T19:30:00Z",
      "expected_expiration_time": "2026-12-30T22:30:00Z",
-     "yes_ask_dollars": "0.5800",
-     "yes_ask_size_fp": "13790.00",
-     "volume_24h_fp": "540.00"
+     "yes_ask_dollars": "0.5900",
+     "yes_ask_size_fp": "2990.58",
+     "volume_24h_fp": "516.36"
     },
     {
      "ticker": "KXEPLGAME-26DEC30MUNSUN-SUN",
@@ -1269,8 +1485,8 @@
      "close_time": "2027-01-01T19:30:00Z",
      "expected_expiration_time": "2026-12-30T22:30:00Z",
      "yes_ask_dollars": "0.2000",
-     "yes_ask_size_fp": "13610.54",
-     "volume_24h_fp": "176.72"
+     "yes_ask_size_fp": "16879.08",
+     "volume_24h_fp": "210.51"
     },
     {
      "ticker": "KXEPLGAME-26DEC30MUNSUN-TIE",
@@ -1279,12 +1495,12 @@
      "close_time": "2027-01-01T19:30:00Z",
      "expected_expiration_time": "2026-12-30T22:30:00Z",
      "yes_ask_dollars": "0.2400",
-     "yes_ask_size_fp": "13340.00",
+     "yes_ask_size_fp": "15002.54",
      "volume_24h_fp": "0.95"
     }
    ],
-   "prelim_sum": 1.02,
-   "volume_24h": 717.67,
+   "prelim_sum": 1.03,
+   "volume_24h": 727.82,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -1323,8 +1539,8 @@
      "close_time": "2027-01-01T19:30:00Z",
      "expected_expiration_time": "2026-12-30T22:30:00Z",
      "yes_ask_dollars": "0.6100",
-     "yes_ask_size_fp": "13789.00",
-     "volume_24h_fp": "259.09"
+     "yes_ask_size_fp": "13785.05",
+     "volume_24h_fp": "257.71"
     },
     {
      "ticker": "KXEPLGAME-26DEC30FULARS-TIE",
@@ -1338,7 +1554,61 @@
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 259.09,
+   "volume_24h": 257.71,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [
+     {
+      "name": "CANCELACION_O_REPROGRAMACION",
+      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
+     }
+    ],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXEPLGAME-26DEC30CRYBOU",
+   "title": "Crystal Palace vs Bournemouth",
+   "legs": [
+    {
+     "ticker": "KXEPLGAME-26DEC30CRYBOU-CRY",
+     "yes_sub_title": "Crystal Palace",
+     "status": "active",
+     "close_time": "2027-01-01T19:30:00Z",
+     "expected_expiration_time": "2026-12-30T22:30:00Z",
+     "yes_ask_dollars": "0.2600",
+     "yes_ask_size_fp": "6228.13",
+     "volume_24h_fp": "24.15"
+    },
+    {
+     "ticker": "KXEPLGAME-26DEC30CRYBOU-BOU",
+     "yes_sub_title": "Bournemouth",
+     "status": "active",
+     "close_time": "2027-01-01T19:30:00Z",
+     "expected_expiration_time": "2026-12-30T22:30:00Z",
+     "yes_ask_dollars": "0.5000",
+     "yes_ask_size_fp": "439.00",
+     "volume_24h_fp": "616.65"
+    },
+    {
+     "ticker": "KXEPLGAME-26DEC30CRYBOU-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2027-01-01T19:30:00Z",
+     "expected_expiration_time": "2026-12-30T22:30:00Z",
+     "yes_ask_dollars": "0.2500",
+     "yes_ask_size_fp": "5740.00",
+     "volume_24h_fp": "0.00"
+    }
+   ],
+   "prelim_sum": 1.01,
+   "volume_24h": 640.8,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -1377,7 +1647,7 @@
      "close_time": "2026-12-31T22:30:00Z",
      "expected_expiration_time": "2026-12-30T01:30:00Z",
      "yes_ask_dollars": "0.4800",
-     "yes_ask_size_fp": "27.00",
+     "yes_ask_size_fp": "24.00",
      "volume_24h_fp": "9.79"
     },
     {
@@ -1386,13 +1656,13 @@
      "status": "active",
      "close_time": "2026-12-31T22:30:00Z",
      "expected_expiration_time": "2026-12-30T01:30:00Z",
-     "yes_ask_dollars": "0.0900",
-     "yes_ask_size_fp": "2.00",
-     "volume_24h_fp": "94.82"
+     "yes_ask_dollars": "0.1000",
+     "yes_ask_size_fp": "830.66",
+     "volume_24h_fp": "104.34"
     }
    ],
-   "prelim_sum": 1.14,
-   "volume_24h": 104.60999999999999,
+   "prelim_sum": 1.15,
+   "volume_24h": 114.13,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -1421,7 +1691,7 @@
      "close_time": "2026-12-31T20:15:00Z",
      "expected_expiration_time": "2026-12-29T23:15:00Z",
      "yes_ask_dollars": "0.2100",
-     "yes_ask_size_fp": "13341.67",
+     "yes_ask_size_fp": "13344.12",
      "volume_24h_fp": "0.00"
     },
     {
@@ -1431,8 +1701,8 @@
      "close_time": "2026-12-31T20:15:00Z",
      "expected_expiration_time": "2026-12-29T23:15:00Z",
      "yes_ask_dollars": "0.5800",
-     "yes_ask_size_fp": "13768.33",
-     "volume_24h_fp": "442.08"
+     "yes_ask_size_fp": "13689.64",
+     "volume_24h_fp": "520.77"
     },
     {
      "ticker": "KXEPLGAME-26DEC29EVEMCI-TIE",
@@ -1446,7 +1716,7 @@
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 446.2,
+   "volume_24h": 524.89,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -1475,7 +1745,7 @@
      "close_time": "2026-12-31T19:30:00Z",
      "expected_expiration_time": "2026-12-29T22:30:00Z",
      "yes_ask_dollars": "0.3900",
-     "yes_ask_size_fp": "14101.41",
+     "yes_ask_size_fp": "14076.41",
      "volume_24h_fp": "30.27"
     },
     {
@@ -1528,9 +1798,9 @@
      "status": "active",
      "close_time": "2026-12-30T20:45:00Z",
      "expected_expiration_time": "2026-12-28T23:45:00Z",
-     "yes_ask_dollars": "0.9000",
-     "yes_ask_size_fp": "6.00",
-     "volume_24h_fp": "193.95"
+     "yes_ask_dollars": "0.8900",
+     "yes_ask_size_fp": "501.00",
+     "volume_24h_fp": "329.71"
     },
     {
      "ticker": "KXLIGAPORTUGALGAME-26DEC28FCPCDN-CDN",
@@ -1548,13 +1818,13 @@
      "status": "active",
      "close_time": "2026-12-30T20:45:00Z",
      "expected_expiration_time": "2026-12-28T23:45:00Z",
-     "yes_ask_dollars": "0.1500",
-     "yes_ask_size_fp": "500.00",
+     "yes_ask_dollars": "0.1000",
+     "yes_ask_size_fp": "0.16",
      "volume_24h_fp": "0.00"
     }
    ],
-   "prelim_sum": 1.13,
-   "volume_24h": 193.95,
+   "prelim_sum": 1.07,
+   "volume_24h": 329.71,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -1583,8 +1853,8 @@
      "close_time": "2026-12-29T19:00:00Z",
      "expected_expiration_time": "2026-12-27T22:00:00Z",
      "yes_ask_dollars": "0.1400",
-     "yes_ask_size_fp": "17661.78",
-     "volume_24h_fp": "1516.16"
+     "yes_ask_size_fp": "19265.88",
+     "volume_24h_fp": "1725.99"
     },
     {
      "ticker": "KXEPLGAME-26DEC27CRYARS-ARS",
@@ -1593,8 +1863,8 @@
      "close_time": "2026-12-29T19:00:00Z",
      "expected_expiration_time": "2026-12-27T22:00:00Z",
      "yes_ask_dollars": "0.6800",
-     "yes_ask_size_fp": "17074.77",
-     "volume_24h_fp": "6217.19"
+     "yes_ask_size_fp": "4232.78",
+     "volume_24h_fp": "6746.87"
     },
     {
      "ticker": "KXEPLGAME-26DEC27CRYARS-TIE",
@@ -1603,12 +1873,12 @@
      "close_time": "2026-12-29T19:00:00Z",
      "expected_expiration_time": "2026-12-27T22:00:00Z",
      "yes_ask_dollars": "0.2000",
-     "yes_ask_size_fp": "17143.56",
-     "volume_24h_fp": "6.62"
+     "yes_ask_size_fp": "17139.78",
+     "volume_24h_fp": "10.40"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 7739.969999999999,
+   "volume_24h": 8483.26,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -1637,8 +1907,8 @@
      "close_time": "2026-12-29T16:30:00Z",
      "expected_expiration_time": "2026-12-27T19:30:00Z",
      "yes_ask_dollars": "0.4600",
-     "yes_ask_size_fp": "16266.05",
-     "volume_24h_fp": "1633.23"
+     "yes_ask_size_fp": "15655.99",
+     "volume_24h_fp": "2122.54"
     },
     {
      "ticker": "KXEPLGAME-26DEC27MUNNFO-NFO",
@@ -1647,8 +1917,8 @@
      "close_time": "2026-12-29T16:30:00Z",
      "expected_expiration_time": "2026-12-27T19:30:00Z",
      "yes_ask_dollars": "0.3000",
-     "yes_ask_size_fp": "4286.13",
-     "volume_24h_fp": "544.25"
+     "yes_ask_size_fp": "4429.70",
+     "volume_24h_fp": "535.35"
     },
     {
      "ticker": "KXEPLGAME-26DEC27MUNNFO-TIE",
@@ -1657,12 +1927,12 @@
      "close_time": "2026-12-29T16:30:00Z",
      "expected_expiration_time": "2026-12-27T19:30:00Z",
      "yes_ask_dollars": "0.2600",
-     "yes_ask_size_fp": "14227.97",
-     "volume_24h_fp": "221.11"
+     "yes_ask_size_fp": "14501.32",
+     "volume_24h_fp": "224.76"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 2398.59,
+   "volume_24h": 2882.65,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -1691,8 +1961,8 @@
      "close_time": "2026-12-29T16:00:00Z",
      "expected_expiration_time": "2026-12-27T19:00:00Z",
      "yes_ask_dollars": "0.7100",
-     "yes_ask_size_fp": "920.48",
-     "volume_24h_fp": "6263.85"
+     "yes_ask_size_fp": "28.30",
+     "volume_24h_fp": "5950.27"
     },
     {
      "ticker": "KXAFCCLGAME-26DEC27ALNWAS-WAS",
@@ -1701,7 +1971,7 @@
      "close_time": "2026-12-29T16:00:00Z",
      "expected_expiration_time": "2026-12-27T19:00:00Z",
      "yes_ask_dollars": "0.1400",
-     "yes_ask_size_fp": "24.00",
+     "yes_ask_size_fp": "5.00",
      "volume_24h_fp": "122.94"
     },
     {
@@ -1711,12 +1981,12 @@
      "close_time": "2026-12-29T16:00:00Z",
      "expected_expiration_time": "2026-12-27T19:00:00Z",
      "yes_ask_dollars": "0.1800",
-     "yes_ask_size_fp": "477.68",
+     "yes_ask_size_fp": "272.68",
      "volume_24h_fp": "4.00"
     }
    ],
    "prelim_sum": 1.03,
-   "volume_24h": 6390.79,
+   "volume_24h": 6077.21,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -1744,9 +2014,9 @@
      "status": "active",
      "close_time": "2026-12-29T14:00:00Z",
      "expected_expiration_time": "2026-12-27T17:00:00Z",
-     "yes_ask_dollars": "0.2100",
-     "yes_ask_size_fp": "5.08",
-     "volume_24h_fp": "9.69"
+     "yes_ask_dollars": "0.2000",
+     "yes_ask_size_fp": "2395.27",
+     "volume_24h_fp": "104.66"
     },
     {
      "ticker": "KXEPLGAME-26DEC27COVCFC-CFC",
@@ -1754,9 +2024,9 @@
      "status": "active",
      "close_time": "2026-12-29T14:00:00Z",
      "expected_expiration_time": "2026-12-27T17:00:00Z",
-     "yes_ask_dollars": "0.5900",
-     "yes_ask_size_fp": "6590.28",
-     "volume_24h_fp": "17051.12"
+     "yes_ask_dollars": "0.6000",
+     "yes_ask_size_fp": "5314.88",
+     "volume_24h_fp": "17258.74"
     },
     {
      "ticker": "KXEPLGAME-26DEC27COVCFC-TIE",
@@ -1765,12 +2035,12 @@
      "close_time": "2026-12-29T14:00:00Z",
      "expected_expiration_time": "2026-12-27T17:00:00Z",
      "yes_ask_dollars": "0.2200",
-     "yes_ask_size_fp": "14083.30",
-     "volume_24h_fp": "29.86"
+     "yes_ask_size_fp": "16598.49",
+     "volume_24h_fp": "8.31"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 17090.67,
+   "volume_24h": 17371.710000000003,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -1799,8 +2069,8 @@
      "close_time": "2026-12-28T20:00:00Z",
      "expected_expiration_time": "2026-12-26T23:00:00Z",
      "yes_ask_dollars": "0.2500",
-     "yes_ask_size_fp": "16019.03",
-     "volume_24h_fp": "1539.79"
+     "yes_ask_size_fp": "14195.62",
+     "volume_24h_fp": "1732.60"
     },
     {
      "ticker": "KXEPLGAME-26DEC26NEWMCI-MCI",
@@ -1808,9 +2078,9 @@
      "status": "active",
      "close_time": "2026-12-28T20:00:00Z",
      "expected_expiration_time": "2026-12-26T23:00:00Z",
-     "yes_ask_dollars": "0.5400",
-     "yes_ask_size_fp": "15690.31",
-     "volume_24h_fp": "8694.95"
+     "yes_ask_dollars": "0.5300",
+     "yes_ask_size_fp": "12320.00",
+     "volume_24h_fp": "8961.42"
     },
     {
      "ticker": "KXEPLGAME-26DEC26NEWMCI-TIE",
@@ -1819,12 +2089,12 @@
      "close_time": "2026-12-28T20:00:00Z",
      "expected_expiration_time": "2026-12-26T23:00:00Z",
      "yes_ask_dollars": "0.2300",
-     "yes_ask_size_fp": "15370.20",
-     "volume_24h_fp": "186.74"
+     "yes_ask_size_fp": "15591.09",
+     "volume_24h_fp": "190.45"
     }
    ],
-   "prelim_sum": 1.02,
-   "volume_24h": 10421.480000000001,
+   "prelim_sum": 1.01,
+   "volume_24h": 10884.47,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -1853,7 +2123,7 @@
      "close_time": "2026-12-28T17:45:00Z",
      "expected_expiration_time": "2026-12-26T20:45:00Z",
      "yes_ask_dollars": "0.1300",
-     "yes_ask_size_fp": "1996.26",
+     "yes_ask_size_fp": "1994.82",
      "volume_24h_fp": "66.00"
     },
     {
@@ -1873,7 +2143,7 @@
      "close_time": "2026-12-28T17:45:00Z",
      "expected_expiration_time": "2026-12-26T20:45:00Z",
      "yes_ask_dollars": "0.1700",
-     "yes_ask_size_fp": "1872.89",
+     "yes_ask_size_fp": "1871.50",
      "volume_24h_fp": "130.00"
     }
    ],
@@ -1906,9 +2176,9 @@
      "status": "active",
      "close_time": "2026-12-28T17:30:00Z",
      "expected_expiration_time": "2026-12-26T20:30:00Z",
-     "yes_ask_dollars": "0.1700",
-     "yes_ask_size_fp": "21822.52",
-     "volume_24h_fp": "1375.20"
+     "yes_ask_dollars": "0.1600",
+     "yes_ask_size_fp": "16469.65",
+     "volume_24h_fp": "1607.68"
     },
     {
      "ticker": "KXEPLGAME-26DEC26HULLFC-LFC",
@@ -1917,8 +2187,8 @@
      "close_time": "2026-12-28T17:30:00Z",
      "expected_expiration_time": "2026-12-26T20:30:00Z",
      "yes_ask_dollars": "0.6400",
-     "yes_ask_size_fp": "15290.00",
-     "volume_24h_fp": "1425.45"
+     "yes_ask_size_fp": "2800.00",
+     "volume_24h_fp": "1513.68"
     },
     {
      "ticker": "KXEPLGAME-26DEC26HULLFC-TIE",
@@ -1927,12 +2197,12 @@
      "close_time": "2026-12-28T17:30:00Z",
      "expected_expiration_time": "2026-12-26T20:30:00Z",
      "yes_ask_dollars": "0.2100",
-     "yes_ask_size_fp": "13968.78",
-     "volume_24h_fp": "80.00"
+     "yes_ask_size_fp": "18188.43",
+     "volume_24h_fp": "450.64"
     }
    ],
-   "prelim_sum": 1.02,
-   "volume_24h": 2880.65,
+   "prelim_sum": 1.01,
+   "volume_24h": 3572.0,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -1961,8 +2231,8 @@
      "close_time": "2026-12-28T15:00:00Z",
      "expected_expiration_time": "2026-12-26T18:00:00Z",
      "yes_ask_dollars": "0.7900",
-     "yes_ask_size_fp": "638.30",
-     "volume_24h_fp": "537.14"
+     "yes_ask_size_fp": "754.36",
+     "volume_24h_fp": "521.61"
     },
     {
      "ticker": "KXSCOTTISHPREMGAME-26DEC26CELMOT-MOT",
@@ -1971,7 +2241,7 @@
      "close_time": "2026-12-28T15:00:00Z",
      "expected_expiration_time": "2026-12-26T18:00:00Z",
      "yes_ask_dollars": "0.0900",
-     "yes_ask_size_fp": "1884.02",
+     "yes_ask_size_fp": "1888.15",
      "volume_24h_fp": "265.22"
     },
     {
@@ -1981,12 +2251,12 @@
      "close_time": "2026-12-28T15:00:00Z",
      "expected_expiration_time": "2026-12-26T18:00:00Z",
      "yes_ask_dollars": "0.1400",
-     "yes_ask_size_fp": "4251.87",
+     "yes_ask_size_fp": "4250.03",
      "volume_24h_fp": "12.58"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 814.94,
+   "volume_24h": 799.4100000000001,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -2014,9 +2284,9 @@
      "status": "active",
      "close_time": "2026-12-28T15:00:00Z",
      "expected_expiration_time": "2026-12-26T18:00:00Z",
-     "yes_ask_dollars": "0.4400",
-     "yes_ask_size_fp": "13254.94",
-     "volume_24h_fp": "427.48"
+     "yes_ask_dollars": "0.4500",
+     "yes_ask_size_fp": "17036.44",
+     "volume_24h_fp": "541.20"
     },
     {
      "ticker": "KXEPLGAME-26DEC26TOTBOU-BOU",
@@ -2025,8 +2295,8 @@
      "close_time": "2026-12-28T15:00:00Z",
      "expected_expiration_time": "2026-12-26T18:00:00Z",
      "yes_ask_dollars": "0.3000",
-     "yes_ask_size_fp": "4366.80",
-     "volume_24h_fp": "263.82"
+     "yes_ask_size_fp": "4264.53",
+     "volume_24h_fp": "293.94"
     },
     {
      "ticker": "KXEPLGAME-26DEC26TOTBOU-TIE",
@@ -2035,12 +2305,12 @@
      "close_time": "2026-12-28T15:00:00Z",
      "expected_expiration_time": "2026-12-26T18:00:00Z",
      "yes_ask_dollars": "0.2700",
-     "yes_ask_size_fp": "41.00",
+     "yes_ask_size_fp": "37.48",
      "volume_24h_fp": "21.13"
     }
    ],
-   "prelim_sum": 1.01,
-   "volume_24h": 712.4300000000001,
+   "prelim_sum": 1.02,
+   "volume_24h": 856.2700000000001,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -2069,8 +2339,8 @@
      "close_time": "2026-12-28T15:00:00Z",
      "expected_expiration_time": "2026-12-26T18:00:00Z",
      "yes_ask_dollars": "0.2100",
-     "yes_ask_size_fp": "2820.00",
-     "volume_24h_fp": "25.55"
+     "yes_ask_size_fp": "4319.23",
+     "volume_24h_fp": "5.77"
     },
     {
      "ticker": "KXEPLGAME-26DEC26IPSBRE-BRE",
@@ -2079,8 +2349,8 @@
      "close_time": "2026-12-28T15:00:00Z",
      "expected_expiration_time": "2026-12-26T18:00:00Z",
      "yes_ask_dollars": "0.5700",
-     "yes_ask_size_fp": "3499.15",
-     "volume_24h_fp": "3916.66"
+     "yes_ask_size_fp": "5165.53",
+     "volume_24h_fp": "4452.45"
     },
     {
      "ticker": "KXEPLGAME-26DEC26IPSBRE-TIE",
@@ -2089,12 +2359,12 @@
      "close_time": "2026-12-28T15:00:00Z",
      "expected_expiration_time": "2026-12-26T18:00:00Z",
      "yes_ask_dollars": "0.2400",
-     "yes_ask_size_fp": "15612.12",
+     "yes_ask_size_fp": "14882.26",
      "volume_24h_fp": "7.98"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 3950.19,
+   "volume_24h": 4466.2,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -2123,8 +2393,8 @@
      "close_time": "2026-12-28T15:00:00Z",
      "expected_expiration_time": "2026-12-26T18:00:00Z",
      "yes_ask_dollars": "0.2300",
-     "yes_ask_size_fp": "2759.63",
-     "volume_24h_fp": "64.77"
+     "yes_ask_size_fp": "2677.14",
+     "volume_24h_fp": "147.26"
     },
     {
      "ticker": "KXEPLGAME-26DEC26FULBRI-BRI",
@@ -2133,8 +2403,8 @@
      "close_time": "2026-12-28T15:00:00Z",
      "expected_expiration_time": "2026-12-26T18:00:00Z",
      "yes_ask_dollars": "0.5200",
-     "yes_ask_size_fp": "4140.46",
-     "volume_24h_fp": "6268.93"
+     "yes_ask_size_fp": "4456.45",
+     "volume_24h_fp": "7387.44"
     },
     {
      "ticker": "KXEPLGAME-26DEC26FULBRI-TIE",
@@ -2143,12 +2413,12 @@
      "close_time": "2026-12-28T15:00:00Z",
      "expected_expiration_time": "2026-12-26T18:00:00Z",
      "yes_ask_dollars": "0.2700",
-     "yes_ask_size_fp": "9392.12",
+     "yes_ask_size_fp": "9378.93",
      "volume_24h_fp": "17.21"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 6350.91,
+   "volume_24h": 7551.91,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -2177,8 +2447,8 @@
      "close_time": "2026-12-28T15:00:00Z",
      "expected_expiration_time": "2026-12-26T18:00:00Z",
      "yes_ask_dollars": "0.5200",
-     "yes_ask_size_fp": "4351.60",
-     "volume_24h_fp": "445.32"
+     "yes_ask_size_fp": "6524.27",
+     "volume_24h_fp": "369.19"
     },
     {
      "ticker": "KXEPLGAME-26DEC26EVESUN-SUN",
@@ -2187,8 +2457,8 @@
      "close_time": "2026-12-28T15:00:00Z",
      "expected_expiration_time": "2026-12-26T18:00:00Z",
      "yes_ask_dollars": "0.2100",
-     "yes_ask_size_fp": "5760.90",
-     "volume_24h_fp": "52.03"
+     "yes_ask_size_fp": "6405.98",
+     "volume_24h_fp": "189.03"
     },
     {
      "ticker": "KXEPLGAME-26DEC26EVESUN-TIE",
@@ -2197,12 +2467,66 @@
      "close_time": "2026-12-28T15:00:00Z",
      "expected_expiration_time": "2026-12-26T18:00:00Z",
      "yes_ask_dollars": "0.2800",
-     "yes_ask_size_fp": "6501.57",
+     "yes_ask_size_fp": "8176.49",
      "volume_24h_fp": "20.52"
     }
    ],
    "prelim_sum": 1.01,
-   "volume_24h": 517.87,
+   "volume_24h": 578.74,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [
+     {
+      "name": "CANCELACION_O_REPROGRAMACION",
+      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
+     }
+    ],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXEFLL1GAME-26DEC26BURASHW",
+   "title": "Burton vs Sheffield Wednesday",
+   "legs": [
+    {
+     "ticker": "KXEFLL1GAME-26DEC26BURASHW-BURA",
+     "yes_sub_title": "Burton",
+     "status": "active",
+     "close_time": "2026-12-28T15:00:00Z",
+     "expected_expiration_time": "2026-12-26T18:00:00Z",
+     "yes_ask_dollars": "0.2800",
+     "yes_ask_size_fp": "3.00",
+     "volume_24h_fp": "0.00"
+    },
+    {
+     "ticker": "KXEFLL1GAME-26DEC26BURASHW-SHW",
+     "yes_sub_title": "Sheffield Wednesday",
+     "status": "active",
+     "close_time": "2026-12-28T15:00:00Z",
+     "expected_expiration_time": "2026-12-26T18:00:00Z",
+     "yes_ask_dollars": "0.5200",
+     "yes_ask_size_fp": "1486.31",
+     "volume_24h_fp": "107.97"
+    },
+    {
+     "ticker": "KXEFLL1GAME-26DEC26BURASHW-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2026-12-28T15:00:00Z",
+     "expected_expiration_time": "2026-12-26T18:00:00Z",
+     "yes_ask_dollars": "0.2800",
+     "yes_ask_size_fp": "3.00",
+     "volume_24h_fp": "0.00"
+    }
+   ],
+   "prelim_sum": 1.08,
+   "volume_24h": 107.97,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -2231,8 +2555,8 @@
      "close_time": "2026-12-28T15:00:00Z",
      "expected_expiration_time": "2026-12-26T18:00:00Z",
      "yes_ask_dollars": "0.5600",
-     "yes_ask_size_fp": "155.22",
-     "volume_24h_fp": "20.78"
+     "yes_ask_size_fp": "163.02",
+     "volume_24h_fp": "48.49"
     },
     {
      "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC26WHUNOR-NOR",
@@ -2241,8 +2565,8 @@
      "close_time": "2026-12-28T15:00:00Z",
      "expected_expiration_time": "2026-12-26T18:00:00Z",
      "yes_ask_dollars": "0.2200",
-     "yes_ask_size_fp": "2493.75",
-     "volume_24h_fp": "107.75"
+     "yes_ask_size_fp": "2455.78",
+     "volume_24h_fp": "155.16"
     },
     {
      "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC26WHUNOR-TIE",
@@ -2251,12 +2575,12 @@
      "close_time": "2026-12-28T15:00:00Z",
      "expected_expiration_time": "2026-12-26T18:00:00Z",
      "yes_ask_dollars": "0.2400",
-     "yes_ask_size_fp": "2740.76",
-     "volume_24h_fp": "19.75"
+     "yes_ask_size_fp": "2914.32",
+     "volume_24h_fp": "31.61"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 148.28,
+   "volume_24h": 235.26,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -2285,8 +2609,8 @@
      "close_time": "2026-12-28T15:00:00Z",
      "expected_expiration_time": "2026-12-26T18:00:00Z",
      "yes_ask_dollars": "0.4400",
-     "yes_ask_size_fp": "1629.25",
-     "volume_24h_fp": "368.87"
+     "yes_ask_size_fp": "1519.66",
+     "volume_24h_fp": "370.50"
     },
     {
      "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC26STKWRE-WRE",
@@ -2295,7 +2619,7 @@
      "close_time": "2026-12-28T15:00:00Z",
      "expected_expiration_time": "2026-12-26T18:00:00Z",
      "yes_ask_dollars": "0.2700",
-     "yes_ask_size_fp": "2469.04",
+     "yes_ask_size_fp": "2647.39",
      "volume_24h_fp": "86.17"
     },
     {
@@ -2305,12 +2629,12 @@
      "close_time": "2026-12-28T15:00:00Z",
      "expected_expiration_time": "2026-12-26T18:00:00Z",
      "yes_ask_dollars": "0.3100",
-     "yes_ask_size_fp": "31.64",
-     "volume_24h_fp": "15.36"
+     "yes_ask_size_fp": "28.57",
+     "volume_24h_fp": "18.43"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 470.4,
+   "volume_24h": 475.1,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -2339,8 +2663,8 @@
      "close_time": "2026-12-28T12:30:00Z",
      "expected_expiration_time": "2026-12-26T15:30:00Z",
      "yes_ask_dollars": "0.4200",
-     "yes_ask_size_fp": "7365.23",
-     "volume_24h_fp": "491.66"
+     "yes_ask_size_fp": "9655.42",
+     "volume_24h_fp": "560.19"
     },
     {
      "ticker": "KXEPLGAME-26DEC26AVLLEE-LEE",
@@ -2349,8 +2673,8 @@
      "close_time": "2026-12-28T12:30:00Z",
      "expected_expiration_time": "2026-12-26T15:30:00Z",
      "yes_ask_dollars": "0.3100",
-     "yes_ask_size_fp": "4349.41",
-     "volume_24h_fp": "597.51"
+     "yes_ask_size_fp": "4438.13",
+     "volume_24h_fp": "480.58"
     },
     {
      "ticker": "KXEPLGAME-26DEC26AVLLEE-TIE",
@@ -2359,12 +2683,12 @@
      "close_time": "2026-12-28T12:30:00Z",
      "expected_expiration_time": "2026-12-26T15:30:00Z",
      "yes_ask_dollars": "0.2900",
-     "yes_ask_size_fp": "11651.87",
-     "volume_24h_fp": "224.09"
+     "yes_ask_size_fp": "12461.40",
+     "volume_24h_fp": "66.90"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 1313.26,
+   "volume_24h": 1107.67,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -2392,9 +2716,9 @@
      "status": "active",
      "close_time": "2026-12-28T08:40:00Z",
      "expected_expiration_time": "2026-12-26T11:40:00Z",
-     "yes_ask_dollars": "0.5600",
-     "yes_ask_size_fp": "10.00",
-     "volume_24h_fp": "102.17"
+     "yes_ask_dollars": "0.5800",
+     "yes_ask_size_fp": "1430.99",
+     "volume_24h_fp": "144.74"
     },
     {
      "ticker": "KXALEAGUEGAME-26DEC26WESNUJ-NUJ",
@@ -2402,8 +2726,8 @@
      "status": "active",
      "close_time": "2026-12-28T08:40:00Z",
      "expected_expiration_time": "2026-12-26T11:40:00Z",
-     "yes_ask_dollars": "0.2400",
-     "yes_ask_size_fp": "714.00",
+     "yes_ask_dollars": "0.2300",
+     "yes_ask_size_fp": "1725.00",
      "volume_24h_fp": "19.78"
     },
     {
@@ -2413,12 +2737,12 @@
      "close_time": "2026-12-28T08:40:00Z",
      "expected_expiration_time": "2026-12-26T11:40:00Z",
      "yes_ask_dollars": "0.2100",
-     "yes_ask_size_fp": "1383.92",
+     "yes_ask_size_fp": "1410.99",
      "volume_24h_fp": "0.00"
     }
    ],
-   "prelim_sum": 1.01,
-   "volume_24h": 121.95,
+   "prelim_sum": 1.02,
+   "volume_24h": 164.52,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -2447,7 +2771,7 @@
      "close_time": "2026-12-26T18:00:00Z",
      "expected_expiration_time": "2026-12-24T21:00:00Z",
      "yes_ask_dollars": "0.1800",
-     "yes_ask_size_fp": "889.92",
+     "yes_ask_size_fp": "903.38",
      "volume_24h_fp": "0.00"
     },
     {
@@ -2457,7 +2781,7 @@
      "close_time": "2026-12-26T18:00:00Z",
      "expected_expiration_time": "2026-12-24T21:00:00Z",
      "yes_ask_dollars": "0.6000",
-     "yes_ask_size_fp": "911.80",
+     "yes_ask_size_fp": "1153.42",
      "volume_24h_fp": "376.01"
     },
     {
@@ -2466,12 +2790,12 @@
      "status": "active",
      "close_time": "2026-12-26T18:00:00Z",
      "expected_expiration_time": "2026-12-24T21:00:00Z",
-     "yes_ask_dollars": "0.2500",
-     "yes_ask_size_fp": "627.00",
+     "yes_ask_dollars": "0.2600",
+     "yes_ask_size_fp": "903.43",
      "volume_24h_fp": "0.00"
     }
    ],
-   "prelim_sum": 1.03,
+   "prelim_sum": 1.04,
    "volume_24h": 376.01,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
@@ -2500,9 +2824,9 @@
      "status": "active",
      "close_time": "2026-12-25T18:00:00Z",
      "expected_expiration_time": "2026-12-23T21:00:00Z",
-     "yes_ask_dollars": "0.5200",
-     "yes_ask_size_fp": "466.90",
-     "volume_24h_fp": "72.31"
+     "yes_ask_dollars": "0.5100",
+     "yes_ask_size_fp": "2.00",
+     "volume_24h_fp": "47.70"
     },
     {
      "ticker": "KXSLGREECEGAME-26DEC23OLYAEK-AEK",
@@ -2510,8 +2834,8 @@
      "status": "active",
      "close_time": "2026-12-25T18:00:00Z",
      "expected_expiration_time": "2026-12-23T21:00:00Z",
-     "yes_ask_dollars": "0.2500",
-     "yes_ask_size_fp": "558.07",
+     "yes_ask_dollars": "0.2400",
+     "yes_ask_size_fp": "2599.67",
      "volume_24h_fp": "196.82"
     },
     {
@@ -2520,13 +2844,13 @@
      "status": "active",
      "close_time": "2026-12-25T18:00:00Z",
      "expected_expiration_time": "2026-12-23T21:00:00Z",
-     "yes_ask_dollars": "0.2600",
-     "yes_ask_size_fp": "2454.82",
+     "yes_ask_dollars": "0.2700",
+     "yes_ask_size_fp": "2740.69",
      "volume_24h_fp": "0.00"
     }
    ],
-   "prelim_sum": 1.03,
-   "volume_24h": 269.13,
+   "prelim_sum": 1.02,
+   "volume_24h": 244.51999999999998,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -2555,7 +2879,7 @@
      "close_time": "2026-12-25T18:00:00Z",
      "expected_expiration_time": "2026-12-23T21:00:00Z",
      "yes_ask_dollars": "0.4900",
-     "yes_ask_size_fp": "1148.27",
+     "yes_ask_size_fp": "1270.66",
      "volume_24h_fp": "197.04"
     },
     {
@@ -2565,7 +2889,7 @@
      "close_time": "2026-12-25T18:00:00Z",
      "expected_expiration_time": "2026-12-23T21:00:00Z",
      "yes_ask_dollars": "0.2100",
-     "yes_ask_size_fp": "897.09",
+     "yes_ask_size_fp": "1020.67",
      "volume_24h_fp": "0.00"
     },
     {
@@ -2575,7 +2899,7 @@
      "close_time": "2026-12-25T18:00:00Z",
      "expected_expiration_time": "2026-12-23T21:00:00Z",
      "yes_ask_dollars": "0.3300",
-     "yes_ask_size_fp": "1147.03",
+     "yes_ask_size_fp": "1270.66",
      "volume_24h_fp": "0.00"
     }
    ],
@@ -2608,8 +2932,8 @@
      "status": "active",
      "close_time": "2026-12-25T15:00:00Z",
      "expected_expiration_time": "2026-12-23T18:00:00Z",
-     "yes_ask_dollars": "0.6300",
-     "yes_ask_size_fp": "3.00",
+     "yes_ask_dollars": "0.6400",
+     "yes_ask_size_fp": "4.00",
      "volume_24h_fp": "150.16"
     },
     {
@@ -2618,8 +2942,8 @@
      "status": "active",
      "close_time": "2026-12-25T15:00:00Z",
      "expected_expiration_time": "2026-12-23T18:00:00Z",
-     "yes_ask_dollars": "0.1600",
-     "yes_ask_size_fp": "19.19",
+     "yes_ask_dollars": "0.1500",
+     "yes_ask_size_fp": "3.00",
      "volume_24h_fp": "0.00"
     },
     {
@@ -2628,12 +2952,12 @@
      "status": "active",
      "close_time": "2026-12-25T15:00:00Z",
      "expected_expiration_time": "2026-12-23T18:00:00Z",
-     "yes_ask_dollars": "0.2800",
-     "yes_ask_size_fp": "14.00",
+     "yes_ask_dollars": "0.2900",
+     "yes_ask_size_fp": "522.00",
      "volume_24h_fp": "0.00"
     }
    ],
-   "prelim_sum": 1.07,
+   "prelim_sum": 1.08,
    "volume_24h": 150.16,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
@@ -2662,8 +2986,8 @@
      "status": "active",
      "close_time": "2026-12-25T12:15:00Z",
      "expected_expiration_time": "2026-12-23T15:15:00Z",
-     "yes_ask_dollars": "0.8300",
-     "yes_ask_size_fp": "496.62",
+     "yes_ask_dollars": "0.8100",
+     "yes_ask_size_fp": "1.00",
      "volume_24h_fp": "2337.38"
     },
     {
@@ -2672,8 +2996,8 @@
      "status": "active",
      "close_time": "2026-12-25T12:15:00Z",
      "expected_expiration_time": "2026-12-23T15:15:00Z",
-     "yes_ask_dollars": "0.1300",
-     "yes_ask_size_fp": "5.00",
+     "yes_ask_dollars": "0.1100",
+     "yes_ask_size_fp": "6.00",
      "volume_24h_fp": "1.00"
     },
     {
@@ -2682,13 +3006,67 @@
      "status": "active",
      "close_time": "2026-12-25T12:15:00Z",
      "expected_expiration_time": "2026-12-23T15:15:00Z",
-     "yes_ask_dollars": "0.1800",
-     "yes_ask_size_fp": "5.00",
+     "yes_ask_dollars": "0.1700",
+     "yes_ask_size_fp": "6.00",
      "volume_24h_fp": "0.00"
     }
    ],
-   "prelim_sum": 1.14,
+   "prelim_sum": 1.09,
    "volume_24h": 2338.38,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [
+     {
+      "name": "CANCELACION_O_REPROGRAMACION",
+      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
+     }
+    ],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXTHAIL1GAME-26DEC23UTHBUR",
+   "title": "Uthai Thani FC vs Buriram",
+   "legs": [
+    {
+     "ticker": "KXTHAIL1GAME-26DEC23UTHBUR-UTH",
+     "yes_sub_title": "Uthai Thani FC",
+     "status": "active",
+     "close_time": "2026-12-25T12:00:00Z",
+     "expected_expiration_time": "2026-12-23T15:00:00Z",
+     "yes_ask_dollars": "0.1600",
+     "yes_ask_size_fp": "13.15",
+     "volume_24h_fp": "2.00"
+    },
+    {
+     "ticker": "KXTHAIL1GAME-26DEC23UTHBUR-BUR",
+     "yes_sub_title": "Buriram",
+     "status": "active",
+     "close_time": "2026-12-25T12:00:00Z",
+     "expected_expiration_time": "2026-12-23T15:00:00Z",
+     "yes_ask_dollars": "0.6400",
+     "yes_ask_size_fp": "1728.46",
+     "volume_24h_fp": "146.85"
+    },
+    {
+     "ticker": "KXTHAIL1GAME-26DEC23UTHBUR-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2026-12-25T12:00:00Z",
+     "expected_expiration_time": "2026-12-23T15:00:00Z",
+     "yes_ask_dollars": "0.2200",
+     "yes_ask_size_fp": "201.39",
+     "volume_24h_fp": "2.00"
+    }
+   ],
+   "prelim_sum": 1.02,
+   "volume_24h": 150.85,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -2716,9 +3094,9 @@
      "status": "active",
      "close_time": "2026-12-25T12:00:00Z",
      "expected_expiration_time": "2026-12-23T15:00:00Z",
-     "yes_ask_dollars": "0.6600",
-     "yes_ask_size_fp": "341.91",
-     "volume_24h_fp": "216.57"
+     "yes_ask_dollars": "0.6700",
+     "yes_ask_size_fp": "376.97",
+     "volume_24h_fp": "215.18"
     },
     {
      "ticker": "KXIDNSLGAME-26DEC23PBABPI-BPI",
@@ -2726,8 +3104,8 @@
      "status": "active",
      "close_time": "2026-12-25T12:00:00Z",
      "expected_expiration_time": "2026-12-23T15:00:00Z",
-     "yes_ask_dollars": "0.1700",
-     "yes_ask_size_fp": "341.83",
+     "yes_ask_dollars": "0.1600",
+     "yes_ask_size_fp": "1780.97",
      "volume_24h_fp": "0.00"
     },
     {
@@ -2737,12 +3115,66 @@
      "close_time": "2026-12-25T12:00:00Z",
      "expected_expiration_time": "2026-12-23T15:00:00Z",
      "yes_ask_dollars": "0.2200",
-     "yes_ask_size_fp": "339.38",
+     "yes_ask_size_fp": "369.87",
      "volume_24h_fp": "0.00"
     }
    ],
    "prelim_sum": 1.05,
-   "volume_24h": 216.57,
+   "volume_24h": 215.18,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [
+     {
+      "name": "CANCELACION_O_REPROGRAMACION",
+      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
+     }
+    ],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXTHAIL1GAME-26DEC23RASPRA",
+   "title": "Rasisalai United vs Prachuap FC",
+   "legs": [
+    {
+     "ticker": "KXTHAIL1GAME-26DEC23RASPRA-RAS",
+     "yes_sub_title": "Rasisalai United",
+     "status": "active",
+     "close_time": "2026-12-25T11:00:00Z",
+     "expected_expiration_time": "2026-12-23T14:00:00Z",
+     "yes_ask_dollars": "0.1400",
+     "yes_ask_size_fp": "29.00",
+     "volume_24h_fp": "41.00"
+    },
+    {
+     "ticker": "KXTHAIL1GAME-26DEC23RASPRA-PRA",
+     "yes_sub_title": "Prachuap FC",
+     "status": "active",
+     "close_time": "2026-12-25T11:00:00Z",
+     "expected_expiration_time": "2026-12-23T14:00:00Z",
+     "yes_ask_dollars": "0.6800",
+     "yes_ask_size_fp": "1558.00",
+     "volume_24h_fp": "94.00"
+    },
+    {
+     "ticker": "KXTHAIL1GAME-26DEC23RASPRA-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2026-12-25T11:00:00Z",
+     "expected_expiration_time": "2026-12-23T14:00:00Z",
+     "yes_ask_dollars": "0.2100",
+     "yes_ask_size_fp": "881.00",
+     "volume_24h_fp": "3.00"
+    }
+   ],
+   "prelim_sum": 1.03,
+   "volume_24h": 138.0,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -2770,8 +3202,8 @@
      "status": "active",
      "close_time": "2026-12-25T01:30:00Z",
      "expected_expiration_time": "2026-12-23T04:30:00Z",
-     "yes_ask_dollars": "0.6700",
-     "yes_ask_size_fp": "53.00",
+     "yes_ask_dollars": "0.6600",
+     "yes_ask_size_fp": "29.00",
      "volume_24h_fp": "292.74"
     },
     {
@@ -2781,7 +3213,7 @@
      "close_time": "2026-12-25T01:30:00Z",
      "expected_expiration_time": "2026-12-23T04:30:00Z",
      "yes_ask_dollars": "0.2800",
-     "yes_ask_size_fp": "30.00",
+     "yes_ask_size_fp": "20.00",
      "volume_24h_fp": "0.00"
     },
     {
@@ -2791,12 +3223,12 @@
      "close_time": "2026-12-25T01:30:00Z",
      "expected_expiration_time": "2026-12-23T04:30:00Z",
      "yes_ask_dollars": "0.0900",
-     "yes_ask_size_fp": "32.00",
-     "volume_24h_fp": "0.00"
+     "yes_ask_size_fp": "72.00",
+     "volume_24h_fp": "20.88"
     }
    ],
-   "prelim_sum": 1.04,
-   "volume_24h": 292.74,
+   "prelim_sum": 1.03,
+   "volume_24h": 313.62,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -2824,9 +3256,9 @@
      "status": "active",
      "close_time": "2026-12-24T20:45:00Z",
      "expected_expiration_time": "2026-12-22T23:45:00Z",
-     "yes_ask_dollars": "0.8400",
-     "yes_ask_size_fp": "4815.94",
-     "volume_24h_fp": "117.49"
+     "yes_ask_dollars": "0.8300",
+     "yes_ask_size_fp": "12.81",
+     "volume_24h_fp": "171.03"
     },
     {
      "ticker": "KXLIGAPORTUGALGAME-26DEC22SPOEST-EST",
@@ -2835,8 +3267,8 @@
      "close_time": "2026-12-24T20:45:00Z",
      "expected_expiration_time": "2026-12-22T23:45:00Z",
      "yes_ask_dollars": "0.0700",
-     "yes_ask_size_fp": "3282.19",
-     "volume_24h_fp": "3.00"
+     "yes_ask_size_fp": "3509.15",
+     "volume_24h_fp": "83.47"
     },
     {
      "ticker": "KXLIGAPORTUGALGAME-26DEC22SPOEST-TIE",
@@ -2845,12 +3277,12 @@
      "close_time": "2026-12-24T20:45:00Z",
      "expected_expiration_time": "2026-12-22T23:45:00Z",
      "yes_ask_dollars": "0.1100",
-     "yes_ask_size_fp": "3145.90",
-     "volume_24h_fp": "0.00"
+     "yes_ask_size_fp": "3277.55",
+     "volume_24h_fp": "20.46"
     }
    ],
-   "prelim_sum": 1.02,
-   "volume_24h": 120.49,
+   "prelim_sum": 1.01,
+   "volume_24h": 274.96,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -2879,8 +3311,8 @@
      "close_time": "2026-12-24T19:45:00Z",
      "expected_expiration_time": "2026-12-22T22:45:00Z",
      "yes_ask_dollars": "0.4800",
-     "yes_ask_size_fp": "2124.80",
-     "volume_24h_fp": "90.25"
+     "yes_ask_size_fp": "2387.65",
+     "volume_24h_fp": "122.91"
     },
     {
      "ticker": "KXEFLL1GAME-26DEC22MATLEY-LEY",
@@ -2889,8 +3321,8 @@
      "close_time": "2026-12-24T19:45:00Z",
      "expected_expiration_time": "2026-12-22T22:45:00Z",
      "yes_ask_dollars": "0.2800",
-     "yes_ask_size_fp": "1492.22",
-     "volume_24h_fp": "186.00"
+     "yes_ask_size_fp": "1531.00",
+     "volume_24h_fp": "198.78"
     },
     {
      "ticker": "KXEFLL1GAME-26DEC22MATLEY-TIE",
@@ -2899,12 +3331,12 @@
      "close_time": "2026-12-24T19:45:00Z",
      "expected_expiration_time": "2026-12-22T22:45:00Z",
      "yes_ask_dollars": "0.2600",
-     "yes_ask_size_fp": "1970.81",
+     "yes_ask_size_fp": "2333.69",
      "volume_24h_fp": "0.00"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 276.25,
+   "volume_24h": 321.69,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -2932,9 +3364,9 @@
      "status": "active",
      "close_time": "2026-12-24T18:45:00Z",
      "expected_expiration_time": "2026-12-22T21:45:00Z",
-     "yes_ask_dollars": "0.6900",
-     "yes_ask_size_fp": "39.59",
-     "volume_24h_fp": "376.21"
+     "yes_ask_dollars": "0.7000",
+     "yes_ask_size_fp": "3426.23",
+     "volume_24h_fp": "398.11"
     },
     {
      "ticker": "KXLIGAPORTUGALGAME-26DEC22BRAACV-ACV",
@@ -2943,7 +3375,7 @@
      "close_time": "2026-12-24T18:45:00Z",
      "expected_expiration_time": "2026-12-22T21:45:00Z",
      "yes_ask_dollars": "0.1200",
-     "yes_ask_size_fp": "2001.00",
+     "yes_ask_size_fp": "3202.98",
      "volume_24h_fp": "0.00"
     },
     {
@@ -2953,12 +3385,120 @@
      "close_time": "2026-12-24T18:45:00Z",
      "expected_expiration_time": "2026-12-22T21:45:00Z",
      "yes_ask_dollars": "0.2000",
-     "yes_ask_size_fp": "3386.12",
+     "yes_ask_size_fp": "2239.23",
+     "volume_24h_fp": "0.00"
+    }
+   ],
+   "prelim_sum": 1.02,
+   "volume_24h": 398.11,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [
+     {
+      "name": "CANCELACION_O_REPROGRAMACION",
+      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
+     }
+    ],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXNCAAF1H-26DEC22DELMOH",
+   "title": "Delaware vs Miami (OH): 1st Half Winner",
+   "legs": [
+    {
+     "ticker": "KXNCAAF1H-26DEC22DELMOH-MOH",
+     "yes_sub_title": "Miami (OH)",
+     "status": "active",
+     "close_time": "2026-12-24T18:30:00Z",
+     "expected_expiration_time": "2026-12-22T21:30:00Z",
+     "yes_ask_dollars": "0.4300",
+     "yes_ask_size_fp": "1212.00",
+     "volume_24h_fp": "51.00"
+    },
+    {
+     "ticker": "KXNCAAF1H-26DEC22DELMOH-DEL",
+     "yes_sub_title": "Delaware",
+     "status": "active",
+     "close_time": "2026-12-24T18:30:00Z",
+     "expected_expiration_time": "2026-12-22T21:30:00Z",
+     "yes_ask_dollars": "0.5000",
+     "yes_ask_size_fp": "16.00",
+     "volume_24h_fp": "47.00"
+    },
+    {
+     "ticker": "KXNCAAF1H-26DEC22DELMOH-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2026-12-24T18:30:00Z",
+     "expected_expiration_time": "2026-12-22T21:30:00Z",
+     "yes_ask_dollars": "0.1000",
+     "yes_ask_size_fp": "82.00",
+     "volume_24h_fp": "17.40"
+    }
+   ],
+   "prelim_sum": 1.03,
+   "volume_24h": 115.4,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [
+     {
+      "name": "CANCELACION_O_REPROGRAMACION",
+      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
+     }
+    ],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXTHAIL1GAME-26DEC22BGKCHI",
+   "title": "Bangkok Utd vs Chiangrai",
+   "legs": [
+    {
+     "ticker": "KXTHAIL1GAME-26DEC22BGKCHI-BGK",
+     "yes_sub_title": "Bangkok Utd",
+     "status": "active",
+     "close_time": "2026-12-24T12:00:00Z",
+     "expected_expiration_time": "2026-12-22T15:00:00Z",
+     "yes_ask_dollars": "0.6300",
+     "yes_ask_size_fp": "130.00",
+     "volume_24h_fp": "96.76"
+    },
+    {
+     "ticker": "KXTHAIL1GAME-26DEC22BGKCHI-CHI",
+     "yes_sub_title": "Chiangrai",
+     "status": "active",
+     "close_time": "2026-12-24T12:00:00Z",
+     "expected_expiration_time": "2026-12-22T15:00:00Z",
+     "yes_ask_dollars": "0.1500",
+     "yes_ask_size_fp": "2354.71",
+     "volume_24h_fp": "31.00"
+    },
+    {
+     "ticker": "KXTHAIL1GAME-26DEC22BGKCHI-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2026-12-24T12:00:00Z",
+     "expected_expiration_time": "2026-12-22T15:00:00Z",
+     "yes_ask_dollars": "0.2300",
+     "yes_ask_size_fp": "1025.00",
      "volume_24h_fp": "0.00"
     }
    ],
    "prelim_sum": 1.01,
-   "volume_24h": 376.21,
+   "volume_24h": 127.76,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -2987,8 +3527,8 @@
      "close_time": "2026-12-24T12:00:00Z",
      "expected_expiration_time": "2026-12-22T15:00:00Z",
      "yes_ask_dollars": "0.0700",
-     "yes_ask_size_fp": "2153.63",
-     "volume_24h_fp": "846.19"
+     "yes_ask_size_fp": "3999.19",
+     "volume_24h_fp": "1795.85"
     },
     {
      "ticker": "KXIDNSLGAME-26DEC22PJEPEJ-PEJ",
@@ -2996,8 +3536,8 @@
      "status": "active",
      "close_time": "2026-12-24T12:00:00Z",
      "expected_expiration_time": "2026-12-22T15:00:00Z",
-     "yes_ask_dollars": "0.8300",
-     "yes_ask_size_fp": "433.26",
+     "yes_ask_dollars": "0.8200",
+     "yes_ask_size_fp": "593.01",
      "volume_24h_fp": "26.42"
     },
     {
@@ -3007,12 +3547,12 @@
      "close_time": "2026-12-24T12:00:00Z",
      "expected_expiration_time": "2026-12-22T15:00:00Z",
      "yes_ask_dollars": "0.1200",
-     "yes_ask_size_fp": "1246.73",
-     "volume_24h_fp": "0.00"
+     "yes_ask_size_fp": "2241.00",
+     "volume_24h_fp": "749.83"
     }
    ],
-   "prelim_sum": 1.02,
-   "volume_24h": 872.61,
+   "prelim_sum": 1.0099999999999998,
+   "volume_24h": 2572.1,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -3041,8 +3581,8 @@
      "close_time": "2026-12-24T11:00:00Z",
      "expected_expiration_time": "2026-12-22T14:00:00Z",
      "yes_ask_dollars": "0.5100",
-     "yes_ask_size_fp": "250.19",
-     "volume_24h_fp": "33.02"
+     "yes_ask_size_fp": "194.38",
+     "volume_24h_fp": "14.03"
     },
     {
      "ticker": "KXVLEAGUE1GAME-26DEC22NINVIE-VIE",
@@ -3050,9 +3590,9 @@
      "status": "active",
      "close_time": "2026-12-24T11:00:00Z",
      "expected_expiration_time": "2026-12-22T14:00:00Z",
-     "yes_ask_dollars": "0.2300",
-     "yes_ask_size_fp": "301.81",
-     "volume_24h_fp": "117.00"
+     "yes_ask_dollars": "0.2200",
+     "yes_ask_size_fp": "2423.38",
+     "volume_24h_fp": "494.21"
     },
     {
      "ticker": "KXVLEAGUE1GAME-26DEC22NINVIE-TIE",
@@ -3060,13 +3600,13 @@
      "status": "active",
      "close_time": "2026-12-24T11:00:00Z",
      "expected_expiration_time": "2026-12-22T14:00:00Z",
-     "yes_ask_dollars": "0.3000",
-     "yes_ask_size_fp": "256.19",
-     "volume_24h_fp": "30.00"
+     "yes_ask_dollars": "0.2800",
+     "yes_ask_size_fp": "282.84",
+     "volume_24h_fp": "384.00"
     }
    ],
-   "prelim_sum": 1.04,
-   "volume_24h": 180.02,
+   "prelim_sum": 1.01,
+   "volume_24h": 892.24,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -3095,8 +3635,8 @@
      "close_time": "2026-12-24T10:00:00Z",
      "expected_expiration_time": "2026-12-22T13:00:00Z",
      "yes_ask_dollars": "0.3400",
-     "yes_ask_size_fp": "232.40",
-     "volume_24h_fp": "0.00"
+     "yes_ask_size_fp": "2460.54",
+     "volume_24h_fp": "112.77"
     },
     {
      "ticker": "KXVLEAGUE1GAME-26DEC22LAIHON-HON",
@@ -3104,9 +3644,9 @@
      "status": "active",
      "close_time": "2026-12-24T10:00:00Z",
      "expected_expiration_time": "2026-12-22T13:00:00Z",
-     "yes_ask_dollars": "0.3400",
-     "yes_ask_size_fp": "249.73",
-     "volume_24h_fp": "199.22"
+     "yes_ask_dollars": "0.3300",
+     "yes_ask_size_fp": "2184.90",
+     "volume_24h_fp": "124.32"
     },
     {
      "ticker": "KXVLEAGUE1GAME-26DEC22LAIHON-TIE",
@@ -3115,12 +3655,12 @@
      "close_time": "2026-12-24T10:00:00Z",
      "expected_expiration_time": "2026-12-22T13:00:00Z",
      "yes_ask_dollars": "0.3500",
-     "yes_ask_size_fp": "366.46",
-     "volume_24h_fp": "0.00"
+     "yes_ask_size_fp": "776.80",
+     "volume_24h_fp": "548.54"
     }
    ],
-   "prelim_sum": 1.03,
-   "volume_24h": 199.22,
+   "prelim_sum": 1.02,
+   "volume_24h": 785.63,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -3139,42 +3679,42 @@
    }
   },
   {
-   "event_ticker": "KXIDNSLGAME-26DEC22MALSLE",
-   "title": "Malut United vs PSS Sleman",
+   "event_ticker": "KXIDNSLGAME-26DEC22DEWBAU",
+   "title": "Dewa United vs Bali United",
    "legs": [
     {
-     "ticker": "KXIDNSLGAME-26DEC22MALSLE-MAL",
-     "yes_sub_title": "Malut United",
+     "ticker": "KXIDNSLGAME-26DEC22DEWBAU-DEW",
+     "yes_sub_title": "Dewa United",
      "status": "active",
      "close_time": "2026-12-24T08:30:00Z",
      "expected_expiration_time": "2026-12-22T11:30:00Z",
-     "yes_ask_dollars": "0.6600",
-     "yes_ask_size_fp": "420.01",
-     "volume_24h_fp": "310.66"
+     "yes_ask_dollars": "0.5500",
+     "yes_ask_size_fp": "18.00",
+     "volume_24h_fp": "48501.33"
     },
     {
-     "ticker": "KXIDNSLGAME-26DEC22MALSLE-SLE",
-     "yes_sub_title": "PSS Sleman",
+     "ticker": "KXIDNSLGAME-26DEC22DEWBAU-BAU",
+     "yes_sub_title": "Bali United",
      "status": "active",
      "close_time": "2026-12-24T08:30:00Z",
      "expected_expiration_time": "2026-12-22T11:30:00Z",
-     "yes_ask_dollars": "0.1600",
-     "yes_ask_size_fp": "1458.00",
-     "volume_24h_fp": "0.00"
+     "yes_ask_dollars": "0.2200",
+     "yes_ask_size_fp": "2055.57",
+     "volume_24h_fp": "13.25"
     },
     {
-     "ticker": "KXIDNSLGAME-26DEC22MALSLE-TIE",
+     "ticker": "KXIDNSLGAME-26DEC22DEWBAU-TIE",
      "yes_sub_title": "Tie",
      "status": "active",
      "close_time": "2026-12-24T08:30:00Z",
      "expected_expiration_time": "2026-12-22T11:30:00Z",
-     "yes_ask_dollars": "0.2000",
-     "yes_ask_size_fp": "411.39",
-     "volume_24h_fp": "1.20"
+     "yes_ask_dollars": "0.2400",
+     "yes_ask_size_fp": "4844.92",
+     "volume_24h_fp": "12.92"
     }
    ],
-   "prelim_sum": 1.02,
-   "volume_24h": 311.86,
+   "prelim_sum": 1.01,
+   "volume_24h": 48527.5,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -3202,8 +3742,8 @@
      "status": "active",
      "close_time": "2026-12-24T03:00:00Z",
      "expected_expiration_time": "2026-12-22T06:00:00Z",
-     "yes_ask_dollars": "0.3200",
-     "yes_ask_size_fp": "4573.55",
+     "yes_ask_dollars": "0.3100",
+     "yes_ask_size_fp": "69.00",
      "volume_24h_fp": "0.00"
     },
     {
@@ -3212,8 +3752,8 @@
      "status": "active",
      "close_time": "2026-12-24T03:00:00Z",
      "expected_expiration_time": "2026-12-22T06:00:00Z",
-     "yes_ask_dollars": "0.3900",
-     "yes_ask_size_fp": "374.00",
+     "yes_ask_dollars": "0.3800",
+     "yes_ask_size_fp": "100.00",
      "volume_24h_fp": "121.14"
     },
     {
@@ -3223,11 +3763,11 @@
      "close_time": "2026-12-24T03:00:00Z",
      "expected_expiration_time": "2026-12-22T06:00:00Z",
      "yes_ask_dollars": "0.3400",
-     "yes_ask_size_fp": "96.55",
+     "yes_ask_size_fp": "115.55",
      "volume_24h_fp": "0.00"
     }
    ],
-   "prelim_sum": 1.05,
+   "prelim_sum": 1.03,
    "volume_24h": 121.14,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
@@ -3247,6 +3787,55 @@
    }
   },
   {
+   "event_ticker": "KXNFL3Q-26DEC21NEKC",
+   "title": "New England vs Kansas City: 3rd Quarter Winner",
+   "legs": [
+    {
+     "ticker": "KXNFL3Q-26DEC21NEKC-KC",
+     "yes_sub_title": "Kansas City",
+     "status": "active",
+     "close_time": "2026-12-24T01:15:00Z",
+     "expected_expiration_time": "2026-12-22T04:15:00Z",
+     "yes_ask_dollars": "0.5500",
+     "yes_ask_size_fp": "30.00",
+     "volume_24h_fp": "34.06"
+    },
+    {
+     "ticker": "KXNFL3Q-26DEC21NEKC-NE",
+     "yes_sub_title": "New England",
+     "status": "active",
+     "close_time": "2026-12-24T01:15:00Z",
+     "expected_expiration_time": "2026-12-22T04:15:00Z",
+     "yes_ask_dollars": "0.2400",
+     "yes_ask_size_fp": "140.00",
+     "volume_24h_fp": "1.90"
+    },
+    {
+     "ticker": "KXNFL3Q-26DEC21NEKC-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2026-12-24T01:15:00Z",
+     "expected_expiration_time": "2026-12-22T04:15:00Z",
+     "yes_ask_dollars": "0.2100",
+     "yes_ask_size_fp": "781.00",
+     "volume_24h_fp": "64.16"
+    }
+   ],
+   "prelim_sum": 1.0,
+   "volume_24h": 100.12,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [],
+    "open_list_evidence": []
+   }
+  },
+  {
    "event_ticker": "KXNFL2Q-26DEC21NEKC",
    "title": "New England vs Kansas City: 2nd Quarter Winner",
    "legs": [
@@ -3256,8 +3845,8 @@
      "status": "active",
      "close_time": "2026-12-24T01:15:00Z",
      "expected_expiration_time": "2026-12-22T04:15:00Z",
-     "yes_ask_dollars": "0.6300",
-     "yes_ask_size_fp": "99.14",
+     "yes_ask_dollars": "0.6400",
+     "yes_ask_size_fp": "118.00",
      "volume_24h_fp": "3.86"
     },
     {
@@ -3267,8 +3856,8 @@
      "close_time": "2026-12-24T01:15:00Z",
      "expected_expiration_time": "2026-12-22T04:15:00Z",
      "yes_ask_dollars": "0.2500",
-     "yes_ask_size_fp": "228.00",
-     "volume_24h_fp": "220.83"
+     "yes_ask_size_fp": "234.00",
+     "volume_24h_fp": "222.73"
     },
     {
      "ticker": "KXNFL2Q-26DEC21NEKC-TIE",
@@ -3276,13 +3865,62 @@
      "status": "active",
      "close_time": "2026-12-24T01:15:00Z",
      "expected_expiration_time": "2026-12-22T04:15:00Z",
-     "yes_ask_dollars": "0.1400",
-     "yes_ask_size_fp": "2915.10",
-     "volume_24h_fp": "0.00"
+     "yes_ask_dollars": "0.1300",
+     "yes_ask_size_fp": "400.10",
+     "volume_24h_fp": "59.14"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 224.69000000000003,
+   "volume_24h": 285.73,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXNFL2H-26DEC21NEKC",
+   "title": "New England vs Kansas City: 2nd Half Winner",
+   "legs": [
+    {
+     "ticker": "KXNFL2H-26DEC21NEKC-KC",
+     "yes_sub_title": "Kansas City",
+     "status": "active",
+     "close_time": "2026-12-24T01:15:00Z",
+     "expected_expiration_time": "2026-12-22T04:15:00Z",
+     "yes_ask_dollars": "0.6900",
+     "yes_ask_size_fp": "123.00",
+     "volume_24h_fp": "90.10"
+    },
+    {
+     "ticker": "KXNFL2H-26DEC21NEKC-NE",
+     "yes_sub_title": "New England",
+     "status": "active",
+     "close_time": "2026-12-24T01:15:00Z",
+     "expected_expiration_time": "2026-12-22T04:15:00Z",
+     "yes_ask_dollars": "0.2500",
+     "yes_ask_size_fp": "151.71",
+     "volume_24h_fp": "0.00"
+    },
+    {
+     "ticker": "KXNFL2H-26DEC21NEKC-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2026-12-24T01:15:00Z",
+     "expected_expiration_time": "2026-12-22T04:15:00Z",
+     "yes_ask_dollars": "0.0800",
+     "yes_ask_size_fp": "3489.39",
+     "volume_24h_fp": "59.71"
+    }
+   ],
+   "prelim_sum": 1.02,
+   "volume_24h": 149.81,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -3305,9 +3943,9 @@
      "status": "active",
      "close_time": "2026-12-24T01:15:00Z",
      "expected_expiration_time": "2026-12-22T04:15:00Z",
-     "yes_ask_dollars": "0.5500",
-     "yes_ask_size_fp": "46.44",
-     "volume_24h_fp": "298.45"
+     "yes_ask_dollars": "0.5600",
+     "yes_ask_size_fp": "694.34",
+     "volume_24h_fp": "5233.92"
     },
     {
      "ticker": "KXNFL1Q-26DEC21NEKC-NE",
@@ -3316,8 +3954,8 @@
      "close_time": "2026-12-24T01:15:00Z",
      "expected_expiration_time": "2026-12-22T04:15:00Z",
      "yes_ask_dollars": "0.2300",
-     "yes_ask_size_fp": "22.48",
-     "volume_24h_fp": "96.64"
+     "yes_ask_size_fp": "15.00",
+     "volume_24h_fp": "170.76"
     },
     {
      "ticker": "KXNFL1Q-26DEC21NEKC-TIE",
@@ -3326,12 +3964,12 @@
      "close_time": "2026-12-24T01:15:00Z",
      "expected_expiration_time": "2026-12-22T04:15:00Z",
      "yes_ask_dollars": "0.2300",
-     "yes_ask_size_fp": "2369.29",
-     "volume_24h_fp": "29.35"
+     "yes_ask_size_fp": "4586.01",
+     "volume_24h_fp": "91.22"
     }
    ],
-   "prelim_sum": 1.01,
-   "volume_24h": 424.44,
+   "prelim_sum": 1.02,
+   "volume_24h": 5495.9,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -3355,8 +3993,8 @@
      "close_time": "2026-12-24T01:15:00Z",
      "expected_expiration_time": "2026-12-22T04:15:00Z",
      "yes_ask_dollars": "0.7200",
-     "yes_ask_size_fp": "1400.85",
-     "volume_24h_fp": "251.05"
+     "yes_ask_size_fp": "122.00",
+     "volume_24h_fp": "281.01"
     },
     {
      "ticker": "KXNFL1H-26DEC21NEKC-NE",
@@ -3365,8 +4003,8 @@
      "close_time": "2026-12-24T01:15:00Z",
      "expected_expiration_time": "2026-12-22T04:15:00Z",
      "yes_ask_dollars": "0.2100",
-     "yes_ask_size_fp": "326.47",
-     "volume_24h_fp": "1202.90"
+     "yes_ask_size_fp": "217.00",
+     "volume_24h_fp": "2229.51"
     },
     {
      "ticker": "KXNFL1H-26DEC21NEKC-TIE",
@@ -3375,12 +4013,110 @@
      "close_time": "2026-12-24T01:15:00Z",
      "expected_expiration_time": "2026-12-22T04:15:00Z",
      "yes_ask_dollars": "0.0800",
-     "yes_ask_size_fp": "243.00",
-     "volume_24h_fp": "372.41"
+     "yes_ask_size_fp": "258.83",
+     "volume_24h_fp": "1150.14"
     }
    ],
    "prelim_sum": 1.01,
-   "volume_24h": 1826.3600000000001,
+   "volume_24h": 3660.6600000000003,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXNBA4Q-26DEC21MILSAS",
+   "title": "Milwaukee vs San Antonio: 4th Quarter Winner",
+   "legs": [
+    {
+     "ticker": "KXNBA4Q-26DEC21MILSAS-MIL",
+     "yes_sub_title": "Milwaukee",
+     "status": "active",
+     "close_time": "2026-12-24T01:00:00Z",
+     "expected_expiration_time": "2026-12-22T04:00:00Z",
+     "yes_ask_dollars": "0.3600",
+     "yes_ask_size_fp": "227.00",
+     "volume_24h_fp": "12.00"
+    },
+    {
+     "ticker": "KXNBA4Q-26DEC21MILSAS-SAS",
+     "yes_sub_title": "San Antonio",
+     "status": "active",
+     "close_time": "2026-12-24T01:00:00Z",
+     "expected_expiration_time": "2026-12-22T04:00:00Z",
+     "yes_ask_dollars": "0.6000",
+     "yes_ask_size_fp": "20.00",
+     "volume_24h_fp": "159.58"
+    },
+    {
+     "ticker": "KXNBA4Q-26DEC21MILSAS-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2026-12-24T01:00:00Z",
+     "expected_expiration_time": "2026-12-22T04:00:00Z",
+     "yes_ask_dollars": "0.0500",
+     "yes_ask_size_fp": "105.00",
+     "volume_24h_fp": "0.00"
+    }
+   ],
+   "prelim_sum": 1.01,
+   "volume_24h": 171.58,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXNBA1Q-26DEC21MILSAS",
+   "title": "Milwaukee vs San Antonio: 1st Quarter Winner",
+   "legs": [
+    {
+     "ticker": "KXNBA1Q-26DEC21MILSAS-MIL",
+     "yes_sub_title": "Milwaukee",
+     "status": "active",
+     "close_time": "2026-12-24T01:00:00Z",
+     "expected_expiration_time": "2026-12-22T04:00:00Z",
+     "yes_ask_dollars": "0.2400",
+     "yes_ask_size_fp": "319.00",
+     "volume_24h_fp": "0.00"
+    },
+    {
+     "ticker": "KXNBA1Q-26DEC21MILSAS-SAS",
+     "yes_sub_title": "San Antonio",
+     "status": "active",
+     "close_time": "2026-12-24T01:00:00Z",
+     "expected_expiration_time": "2026-12-22T04:00:00Z",
+     "yes_ask_dollars": "0.7300",
+     "yes_ask_size_fp": "2024.00",
+     "volume_24h_fp": "87.07"
+    },
+    {
+     "ticker": "KXNBA1Q-26DEC21MILSAS-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2026-12-24T01:00:00Z",
+     "expected_expiration_time": "2026-12-22T04:00:00Z",
+     "yes_ask_dollars": "0.0600",
+     "yes_ask_size_fp": "7119.00",
+     "volume_24h_fp": "14.00"
+    }
+   ],
+   "prelim_sum": 1.03,
+   "volume_24h": 101.07,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -3403,8 +4139,8 @@
      "status": "active",
      "close_time": "2026-12-24T01:00:00Z",
      "expected_expiration_time": "2026-12-22T04:00:00Z",
-     "yes_ask_dollars": "0.3100",
-     "yes_ask_size_fp": "39.00",
+     "yes_ask_dollars": "0.2900",
+     "yes_ask_size_fp": "1910.00",
      "volume_24h_fp": "0.00"
     },
     {
@@ -3413,9 +4149,9 @@
      "status": "active",
      "close_time": "2026-12-24T01:00:00Z",
      "expected_expiration_time": "2026-12-22T04:00:00Z",
-     "yes_ask_dollars": "0.6600",
-     "yes_ask_size_fp": "195.00",
-     "volume_24h_fp": "103.73"
+     "yes_ask_dollars": "0.6700",
+     "yes_ask_size_fp": "308.00",
+     "volume_24h_fp": "112.20"
     },
     {
      "ticker": "KXNBA1H-26DEC21PHXMIN-TIE",
@@ -3423,13 +4159,258 @@
      "status": "active",
      "close_time": "2026-12-24T01:00:00Z",
      "expected_expiration_time": "2026-12-22T04:00:00Z",
-     "yes_ask_dollars": "0.0500",
-     "yes_ask_size_fp": "131.00",
-     "volume_24h_fp": "0.00"
+     "yes_ask_dollars": "0.0400",
+     "yes_ask_size_fp": "47.00",
+     "volume_24h_fp": "53.00"
+    }
+   ],
+   "prelim_sum": 1.0,
+   "volume_24h": 165.2,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXNBA1H-26DEC21MILSAS",
+   "title": "Milwaukee vs San Antonio: 1st Half Winner",
+   "legs": [
+    {
+     "ticker": "KXNBA1H-26DEC21MILSAS-MIL",
+     "yes_sub_title": "Milwaukee",
+     "status": "active",
+     "close_time": "2026-12-24T01:00:00Z",
+     "expected_expiration_time": "2026-12-22T04:00:00Z",
+     "yes_ask_dollars": "0.1700",
+     "yes_ask_size_fp": "2030.00",
+     "volume_24h_fp": "123.88"
+    },
+    {
+     "ticker": "KXNBA1H-26DEC21MILSAS-SAS",
+     "yes_sub_title": "San Antonio",
+     "status": "active",
+     "close_time": "2026-12-24T01:00:00Z",
+     "expected_expiration_time": "2026-12-22T04:00:00Z",
+     "yes_ask_dollars": "0.8100",
+     "yes_ask_size_fp": "1809.00",
+     "volume_24h_fp": "162.65"
+    },
+    {
+     "ticker": "KXNBA1H-26DEC21MILSAS-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2026-12-24T01:00:00Z",
+     "expected_expiration_time": "2026-12-22T04:00:00Z",
+     "yes_ask_dollars": "0.0400",
+     "yes_ask_size_fp": "4299.87",
+     "volume_24h_fp": "52.00"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 103.73,
+   "volume_24h": 338.53,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXNBA2Q-26DEC21CHIMIA",
+   "title": "Chicago vs Miami: 2nd Quarter Winner",
+   "legs": [
+    {
+     "ticker": "KXNBA2Q-26DEC21CHIMIA-CHI",
+     "yes_sub_title": "Chicago",
+     "status": "active",
+     "close_time": "2026-12-24T00:30:00Z",
+     "expected_expiration_time": "2026-12-22T03:30:00Z",
+     "yes_ask_dollars": "0.3900",
+     "yes_ask_size_fp": "159.00",
+     "volume_24h_fp": "0.00"
+    },
+    {
+     "ticker": "KXNBA2Q-26DEC21CHIMIA-MIA",
+     "yes_sub_title": "Miami",
+     "status": "active",
+     "close_time": "2026-12-24T00:30:00Z",
+     "expected_expiration_time": "2026-12-22T03:30:00Z",
+     "yes_ask_dollars": "0.5700",
+     "yes_ask_size_fp": "660.00",
+     "volume_24h_fp": "74.13"
+    },
+    {
+     "ticker": "KXNBA2Q-26DEC21CHIMIA-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2026-12-24T00:30:00Z",
+     "expected_expiration_time": "2026-12-22T03:30:00Z",
+     "yes_ask_dollars": "0.0600",
+     "yes_ask_size_fp": "290.00",
+     "volume_24h_fp": "90.50"
+    }
+   ],
+   "prelim_sum": 1.02,
+   "volume_24h": 164.63,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXNBA1H-26DEC21PORBKN",
+   "title": "Portland vs Brooklyn: 1st Half Winner",
+   "legs": [
+    {
+     "ticker": "KXNBA1H-26DEC21PORBKN-POR",
+     "yes_sub_title": "Portland",
+     "status": "active",
+     "close_time": "2026-12-24T00:30:00Z",
+     "expected_expiration_time": "2026-12-22T03:30:00Z",
+     "yes_ask_dollars": "0.6000",
+     "yes_ask_size_fp": "2345.01",
+     "volume_24h_fp": "37.12"
+    },
+    {
+     "ticker": "KXNBA1H-26DEC21PORBKN-BKN",
+     "yes_sub_title": "Brooklyn",
+     "status": "active",
+     "close_time": "2026-12-24T00:30:00Z",
+     "expected_expiration_time": "2026-12-22T03:30:00Z",
+     "yes_ask_dollars": "0.3600",
+     "yes_ask_size_fp": "122.01",
+     "volume_24h_fp": "0.00"
+    },
+    {
+     "ticker": "KXNBA1H-26DEC21PORBKN-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2026-12-24T00:30:00Z",
+     "expected_expiration_time": "2026-12-22T03:30:00Z",
+     "yes_ask_dollars": "0.0500",
+     "yes_ask_size_fp": "2729.00",
+     "volume_24h_fp": "136.38"
+    }
+   ],
+   "prelim_sum": 1.01,
+   "volume_24h": 173.5,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXNBA1H-26DEC21CHIMIA",
+   "title": "Chicago vs Miami: 1st Half Winner",
+   "legs": [
+    {
+     "ticker": "KXNBA1H-26DEC21CHIMIA-CHI",
+     "yes_sub_title": "Chicago",
+     "status": "active",
+     "close_time": "2026-12-24T00:30:00Z",
+     "expected_expiration_time": "2026-12-22T03:30:00Z",
+     "yes_ask_dollars": "0.3300",
+     "yes_ask_size_fp": "1800.00",
+     "volume_24h_fp": "26.00"
+    },
+    {
+     "ticker": "KXNBA1H-26DEC21CHIMIA-MIA",
+     "yes_sub_title": "Miami",
+     "status": "active",
+     "close_time": "2026-12-24T00:30:00Z",
+     "expected_expiration_time": "2026-12-22T03:30:00Z",
+     "yes_ask_dollars": "0.6300",
+     "yes_ask_size_fp": "78.00",
+     "volume_24h_fp": "218.68"
+    },
+    {
+     "ticker": "KXNBA1H-26DEC21CHIMIA-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2026-12-24T00:30:00Z",
+     "expected_expiration_time": "2026-12-22T03:30:00Z",
+     "yes_ask_dollars": "0.0500",
+     "yes_ask_size_fp": "6601.00",
+     "volume_24h_fp": "99.91"
+    }
+   ],
+   "prelim_sum": 1.01,
+   "volume_24h": 344.59000000000003,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXNCAAMB1H-26DEC21FAMUFLA",
+   "title": "Florida A&M vs Florida: 1st Half Winner",
+   "legs": [
+    {
+     "ticker": "KXNCAAMB1H-26DEC21FAMUFLA-FAMU",
+     "yes_sub_title": "Florida A&M",
+     "status": "active",
+     "close_time": "2026-12-24T00:00:00Z",
+     "expected_expiration_time": "2026-12-22T03:00:00Z",
+     "yes_ask_dollars": "0.0200",
+     "yes_ask_size_fp": "20.00",
+     "volume_24h_fp": "33.00"
+    },
+    {
+     "ticker": "KXNCAAMB1H-26DEC21FAMUFLA-FLA",
+     "yes_sub_title": "Florida",
+     "status": "active",
+     "close_time": "2026-12-24T00:00:00Z",
+     "expected_expiration_time": "2026-12-22T03:00:00Z",
+     "yes_ask_dollars": "1.0000",
+     "yes_ask_size_fp": "0.00",
+     "volume_24h_fp": "414.00"
+    },
+    {
+     "ticker": "KXNCAAMB1H-26DEC21FAMUFLA-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2026-12-24T00:00:00Z",
+     "expected_expiration_time": "2026-12-22T03:00:00Z",
+     "yes_ask_dollars": "0.0200",
+     "yes_ask_size_fp": "855.00",
+     "volume_24h_fp": "13.00"
+    }
+   ],
+   "prelim_sum": 1.04,
+   "volume_24h": 460.0,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -3453,8 +4434,8 @@
      "close_time": "2026-12-24T00:00:00Z",
      "expected_expiration_time": "2026-12-22T03:00:00Z",
      "yes_ask_dollars": "0.5000",
-     "yes_ask_size_fp": "619.00",
-     "volume_24h_fp": "202.05"
+     "yes_ask_size_fp": "8414.00",
+     "volume_24h_fp": "347.59"
     },
     {
      "ticker": "KXNBA1Q-26DEC21PHICHA-CHA",
@@ -3463,7 +4444,7 @@
      "close_time": "2026-12-24T00:00:00Z",
      "expected_expiration_time": "2026-12-22T03:00:00Z",
      "yes_ask_dollars": "0.4600",
-     "yes_ask_size_fp": "132.00",
+     "yes_ask_size_fp": "81.00",
      "volume_24h_fp": "1.00"
     },
     {
@@ -3472,13 +4453,62 @@
      "status": "active",
      "close_time": "2026-12-24T00:00:00Z",
      "expected_expiration_time": "2026-12-22T03:00:00Z",
-     "yes_ask_dollars": "0.0600",
-     "yes_ask_size_fp": "624.00",
-     "volume_24h_fp": "0.00"
+     "yes_ask_dollars": "0.0500",
+     "yes_ask_size_fp": "432.26",
+     "volume_24h_fp": "408.41"
+    }
+   ],
+   "prelim_sum": 1.01,
+   "volume_24h": 757.0,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXNBA1Q-26DEC21NYKCLE",
+   "title": "New York vs Cleveland: 1st Quarter Winner",
+   "legs": [
+    {
+     "ticker": "KXNBA1Q-26DEC21NYKCLE-NYK",
+     "yes_sub_title": "New York",
+     "status": "active",
+     "close_time": "2026-12-24T00:00:00Z",
+     "expected_expiration_time": "2026-12-22T03:00:00Z",
+     "yes_ask_dollars": "0.4700",
+     "yes_ask_size_fp": "6214.00",
+     "volume_24h_fp": "83.94"
+    },
+    {
+     "ticker": "KXNBA1Q-26DEC21NYKCLE-CLE",
+     "yes_sub_title": "Cleveland",
+     "status": "active",
+     "close_time": "2026-12-24T00:00:00Z",
+     "expected_expiration_time": "2026-12-22T03:00:00Z",
+     "yes_ask_dollars": "0.5000",
+     "yes_ask_size_fp": "4700.00",
+     "volume_24h_fp": "102.48"
+    },
+    {
+     "ticker": "KXNBA1Q-26DEC21NYKCLE-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2026-12-24T00:00:00Z",
+     "expected_expiration_time": "2026-12-22T03:00:00Z",
+     "yes_ask_dollars": "0.0500",
+     "yes_ask_size_fp": "399.00",
+     "volume_24h_fp": "265.02"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 203.05,
+   "volume_24h": 451.44,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -3501,9 +4531,9 @@
      "status": "active",
      "close_time": "2026-12-24T00:00:00Z",
      "expected_expiration_time": "2026-12-22T03:00:00Z",
-     "yes_ask_dollars": "0.2700",
-     "yes_ask_size_fp": "10.00",
-     "volume_24h_fp": "588.50"
+     "yes_ask_dollars": "0.2500",
+     "yes_ask_size_fp": "3221.00",
+     "volume_24h_fp": "605.50"
     },
     {
      "ticker": "KXNBA1H-26DEC21SACORL-ORL",
@@ -3511,8 +4541,8 @@
      "status": "active",
      "close_time": "2026-12-24T00:00:00Z",
      "expected_expiration_time": "2026-12-22T03:00:00Z",
-     "yes_ask_dollars": "0.7100",
-     "yes_ask_size_fp": "41.00",
+     "yes_ask_dollars": "0.7200",
+     "yes_ask_size_fp": "1704.00",
      "volume_24h_fp": "271.45"
     },
     {
@@ -3521,13 +4551,62 @@
      "status": "active",
      "close_time": "2026-12-24T00:00:00Z",
      "expected_expiration_time": "2026-12-22T03:00:00Z",
-     "yes_ask_dollars": "0.0300",
-     "yes_ask_size_fp": "1.00",
-     "volume_24h_fp": "0.00"
+     "yes_ask_dollars": "0.0400",
+     "yes_ask_size_fp": "160.00",
+     "volume_24h_fp": "1.00"
     }
    ],
    "prelim_sum": 1.01,
-   "volume_24h": 859.95,
+   "volume_24h": 877.95,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXNBA1H-26DEC21PHICHA",
+   "title": "Philadelphia vs Charlotte: 1st Half Winner",
+   "legs": [
+    {
+     "ticker": "KXNBA1H-26DEC21PHICHA-PHI",
+     "yes_sub_title": "Philadelphia",
+     "status": "active",
+     "close_time": "2026-12-24T00:00:00Z",
+     "expected_expiration_time": "2026-12-22T03:00:00Z",
+     "yes_ask_dollars": "0.5100",
+     "yes_ask_size_fp": "6009.73",
+     "volume_24h_fp": "492.91"
+    },
+    {
+     "ticker": "KXNBA1H-26DEC21PHICHA-CHA",
+     "yes_sub_title": "Charlotte",
+     "status": "active",
+     "close_time": "2026-12-24T00:00:00Z",
+     "expected_expiration_time": "2026-12-22T03:00:00Z",
+     "yes_ask_dollars": "0.4600",
+     "yes_ask_size_fp": "170.00",
+     "volume_24h_fp": "41.40"
+    },
+    {
+     "ticker": "KXNBA1H-26DEC21PHICHA-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2026-12-24T00:00:00Z",
+     "expected_expiration_time": "2026-12-22T03:00:00Z",
+     "yes_ask_dollars": "0.0400",
+     "yes_ask_size_fp": "49.00",
+     "volume_24h_fp": "53.00"
+    }
+   ],
+   "prelim_sum": 1.01,
+   "volume_24h": 587.3100000000001,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -3550,9 +4629,9 @@
      "status": "active",
      "close_time": "2026-12-24T00:00:00Z",
      "expected_expiration_time": "2026-12-22T03:00:00Z",
-     "yes_ask_dollars": "0.4600",
-     "yes_ask_size_fp": "207.85",
-     "volume_24h_fp": "0.00"
+     "yes_ask_dollars": "0.4700",
+     "yes_ask_size_fp": "1800.00",
+     "volume_24h_fp": "64.48"
     },
     {
      "ticker": "KXNBA1H-26DEC21NYKCLE-CLE",
@@ -3560,9 +4639,9 @@
      "status": "active",
      "close_time": "2026-12-24T00:00:00Z",
      "expected_expiration_time": "2026-12-22T03:00:00Z",
-     "yes_ask_dollars": "0.5100",
-     "yes_ask_size_fp": "40.85",
-     "volume_24h_fp": "127.39"
+     "yes_ask_dollars": "0.5000",
+     "yes_ask_size_fp": "1486.96",
+     "volume_24h_fp": "130.35"
     },
     {
      "ticker": "KXNBA1H-26DEC21NYKCLE-TIE",
@@ -3570,13 +4649,13 @@
      "status": "active",
      "close_time": "2026-12-24T00:00:00Z",
      "expected_expiration_time": "2026-12-22T03:00:00Z",
-     "yes_ask_dollars": "0.0400",
-     "yes_ask_size_fp": "13.00",
-     "volume_24h_fp": "0.00"
+     "yes_ask_dollars": "0.0500",
+     "yes_ask_size_fp": "2075.00",
+     "volume_24h_fp": "53.00"
     }
    ],
-   "prelim_sum": 1.01,
-   "volume_24h": 127.39,
+   "prelim_sum": 1.02,
+   "volume_24h": 247.82999999999998,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -3599,8 +4678,8 @@
      "status": "active",
      "close_time": "2026-12-23T23:30:00Z",
      "expected_expiration_time": "2026-12-22T02:30:00Z",
-     "yes_ask_dollars": "0.2900",
-     "yes_ask_size_fp": "94.00",
+     "yes_ask_dollars": "0.2800",
+     "yes_ask_size_fp": "71.00",
      "volume_24h_fp": "1769.16"
     },
     {
@@ -3609,8 +4688,8 @@
      "status": "active",
      "close_time": "2026-12-23T23:30:00Z",
      "expected_expiration_time": "2026-12-22T02:30:00Z",
-     "yes_ask_dollars": "0.7100",
-     "yes_ask_size_fp": "306.00",
+     "yes_ask_dollars": "0.6900",
+     "yes_ask_size_fp": "295.00",
      "volume_24h_fp": "81.41"
     },
     {
@@ -3620,11 +4699,11 @@
      "close_time": "2026-12-23T23:30:00Z",
      "expected_expiration_time": "2026-12-22T02:30:00Z",
      "yes_ask_dollars": "0.0500",
-     "yes_ask_size_fp": "1568.00",
+     "yes_ask_size_fp": "1583.00",
      "volume_24h_fp": "0.00"
     }
    ],
-   "prelim_sum": 1.05,
+   "prelim_sum": 1.02,
    "volume_24h": 1850.5700000000002,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
@@ -3648,9 +4727,9 @@
      "status": "active",
      "close_time": "2026-12-23T22:00:00Z",
      "expected_expiration_time": "2026-12-22T01:00:00Z",
-     "yes_ask_dollars": "0.0200",
-     "yes_ask_size_fp": "1.00",
-     "volume_24h_fp": "3.14"
+     "yes_ask_dollars": "0.0300",
+     "yes_ask_size_fp": "1223.00",
+     "volume_24h_fp": "204.14"
     },
     {
      "ticker": "KXNCAAMB1H-26DEC21MILWVAN-VAN",
@@ -3658,9 +4737,9 @@
      "status": "active",
      "close_time": "2026-12-23T22:00:00Z",
      "expected_expiration_time": "2026-12-22T01:00:00Z",
-     "yes_ask_dollars": "0.9800",
-     "yes_ask_size_fp": "108.00",
-     "volume_24h_fp": "103.00"
+     "yes_ask_dollars": "0.9700",
+     "yes_ask_size_fp": "8.00",
+     "volume_24h_fp": "106.00"
     },
     {
      "ticker": "KXNCAAMB1H-26DEC21MILWVAN-TIE",
@@ -3669,12 +4748,12 @@
      "close_time": "2026-12-23T22:00:00Z",
      "expected_expiration_time": "2026-12-22T01:00:00Z",
      "yes_ask_dollars": "0.0200",
-     "yes_ask_size_fp": "1044.10",
+     "yes_ask_size_fp": "2151.10",
      "volume_24h_fp": "0.00"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 106.14,
+   "volume_24h": 310.14,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -3697,9 +4776,9 @@
      "status": "active",
      "close_time": "2026-12-23T20:45:00Z",
      "expected_expiration_time": "2026-12-21T23:45:00Z",
-     "yes_ask_dollars": "0.1100",
-     "yes_ask_size_fp": "3626.38",
-     "volume_24h_fp": "3006.95"
+     "yes_ask_dollars": "0.1000",
+     "yes_ask_size_fp": "14544.53",
+     "volume_24h_fp": "7480.16"
     },
     {
      "ticker": "KXLIGAPORTUGALGAME-26DEC21FAMFCP-FCP",
@@ -3707,9 +4786,9 @@
      "status": "active",
      "close_time": "2026-12-23T20:45:00Z",
      "expected_expiration_time": "2026-12-21T23:45:00Z",
-     "yes_ask_dollars": "0.7000",
-     "yes_ask_size_fp": "8624.61",
-     "volume_24h_fp": "5679.45"
+     "yes_ask_dollars": "0.7300",
+     "yes_ask_size_fp": "2740.84",
+     "volume_24h_fp": "31232.30"
     },
     {
      "ticker": "KXLIGAPORTUGALGAME-26DEC21FAMFCP-TIE",
@@ -3717,13 +4796,13 @@
      "status": "active",
      "close_time": "2026-12-23T20:45:00Z",
      "expected_expiration_time": "2026-12-21T23:45:00Z",
-     "yes_ask_dollars": "0.2100",
-     "yes_ask_size_fp": "16474.72",
-     "volume_24h_fp": "76.34"
+     "yes_ask_dollars": "0.1900",
+     "yes_ask_size_fp": "10884.03",
+     "volume_24h_fp": "177.88"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 8762.74,
+   "volume_24h": 38890.34,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -3752,8 +4831,8 @@
      "close_time": "2026-12-23T20:00:00Z",
      "expected_expiration_time": "2026-12-21T23:00:00Z",
      "yes_ask_dollars": "0.5100",
-     "yes_ask_size_fp": "26045.84",
-     "volume_24h_fp": "21081.65"
+     "yes_ask_size_fp": "115343.54",
+     "volume_24h_fp": "40022.31"
     },
     {
      "ticker": "KXLALIGAGAME-26DEC21ATHRBB-RBB",
@@ -3762,8 +4841,8 @@
      "close_time": "2026-12-23T20:00:00Z",
      "expected_expiration_time": "2026-12-21T23:00:00Z",
      "yes_ask_dollars": "0.2600",
-     "yes_ask_size_fp": "37740.08",
-     "volume_24h_fp": "137368.00"
+     "yes_ask_size_fp": "103192.93",
+     "volume_24h_fp": "198400.80"
     },
     {
      "ticker": "KXLALIGAGAME-26DEC21ATHRBB-TIE",
@@ -3772,12 +4851,12 @@
      "close_time": "2026-12-23T20:00:00Z",
      "expected_expiration_time": "2026-12-21T23:00:00Z",
      "yes_ask_dollars": "0.2500",
-     "yes_ask_size_fp": "52074.99",
-     "volume_24h_fp": "15499.75"
+     "yes_ask_size_fp": "97508.78",
+     "volume_24h_fp": "22253.71"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 173949.4,
+   "volume_24h": 260676.81999999998,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -3805,9 +4884,9 @@
      "status": "active",
      "close_time": "2026-12-23T20:00:00Z",
      "expected_expiration_time": "2026-12-21T23:00:00Z",
-     "yes_ask_dollars": "0.4700",
-     "yes_ask_size_fp": "115871.54",
-     "volume_24h_fp": "87884.63"
+     "yes_ask_dollars": "0.4800",
+     "yes_ask_size_fp": "137860.24",
+     "volume_24h_fp": "278880.91"
     },
     {
      "ticker": "KXEPLGAME-26DEC21CFCAVL-AVL",
@@ -3815,9 +4894,9 @@
      "status": "active",
      "close_time": "2026-12-23T20:00:00Z",
      "expected_expiration_time": "2026-12-21T23:00:00Z",
-     "yes_ask_dollars": "0.2900",
-     "yes_ask_size_fp": "138665.14",
-     "volume_24h_fp": "64402.03"
+     "yes_ask_dollars": "0.2800",
+     "yes_ask_size_fp": "151503.24",
+     "volume_24h_fp": "105368.17"
     },
     {
      "ticker": "KXEPLGAME-26DEC21CFCAVL-TIE",
@@ -3826,12 +4905,12 @@
      "close_time": "2026-12-23T20:00:00Z",
      "expected_expiration_time": "2026-12-21T23:00:00Z",
      "yes_ask_dollars": "0.2600",
-     "yes_ask_size_fp": "121405.58",
-     "volume_24h_fp": "109347.82"
+     "yes_ask_size_fp": "128420.70",
+     "volume_24h_fp": "117027.76"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 261634.48,
+   "volume_24h": 501276.83999999997,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -3859,9 +4938,9 @@
      "status": "active",
      "close_time": "2026-12-23T19:30:00Z",
      "expected_expiration_time": "2026-12-21T22:30:00Z",
-     "yes_ask_dollars": "0.7300",
-     "yes_ask_size_fp": "29.00",
-     "volume_24h_fp": "291.74"
+     "yes_ask_dollars": "0.7400",
+     "yes_ask_size_fp": "2399.29",
+     "volume_24h_fp": "388.23"
     },
     {
      "ticker": "KXNCAAF1H-26DEC21WMUTXST-WMU",
@@ -3869,9 +4948,9 @@
      "status": "active",
      "close_time": "2026-12-23T19:30:00Z",
      "expected_expiration_time": "2026-12-21T22:30:00Z",
-     "yes_ask_dollars": "0.2100",
-     "yes_ask_size_fp": "1087.92",
-     "volume_24h_fp": "6.00"
+     "yes_ask_dollars": "0.2000",
+     "yes_ask_size_fp": "46.00",
+     "volume_24h_fp": "28.56"
     },
     {
      "ticker": "KXNCAAF1H-26DEC21WMUTXST-TIE",
@@ -3879,13 +4958,13 @@
      "status": "active",
      "close_time": "2026-12-23T19:30:00Z",
      "expected_expiration_time": "2026-12-21T22:30:00Z",
-     "yes_ask_dollars": "0.0600",
-     "yes_ask_size_fp": "15.00",
-     "volume_24h_fp": "72.28"
+     "yes_ask_dollars": "0.0700",
+     "yes_ask_size_fp": "97.00",
+     "volume_24h_fp": "98.99"
     }
    ],
-   "prelim_sum": 1.0,
-   "volume_24h": 370.02,
+   "prelim_sum": 1.01,
+   "volume_24h": 515.78,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -3913,9 +4992,9 @@
      "status": "active",
      "close_time": "2026-12-23T19:30:00Z",
      "expected_expiration_time": "2026-12-21T22:30:00Z",
-     "yes_ask_dollars": "0.3700",
-     "yes_ask_size_fp": "2980.32",
-     "volume_24h_fp": "292.89"
+     "yes_ask_dollars": "0.3400",
+     "yes_ask_size_fp": "2877.81",
+     "volume_24h_fp": "3011.03"
     },
     {
      "ticker": "KXLALIGA2GAME-26DEC21RCCCDE-CDE",
@@ -3923,9 +5002,9 @@
      "status": "active",
      "close_time": "2026-12-23T19:30:00Z",
      "expected_expiration_time": "2026-12-21T22:30:00Z",
-     "yes_ask_dollars": "0.3600",
-     "yes_ask_size_fp": "1075.30",
-     "volume_24h_fp": "849.05"
+     "yes_ask_dollars": "0.3800",
+     "yes_ask_size_fp": "1869.72",
+     "volume_24h_fp": "10797.51"
     },
     {
      "ticker": "KXLALIGA2GAME-26DEC21RCCCDE-TIE",
@@ -3934,12 +5013,12 @@
      "close_time": "2026-12-23T19:30:00Z",
      "expected_expiration_time": "2026-12-21T22:30:00Z",
      "yes_ask_dollars": "0.2900",
-     "yes_ask_size_fp": "4321.32",
-     "volume_24h_fp": "298.64"
+     "yes_ask_size_fp": "4714.95",
+     "volume_24h_fp": "383.38"
     }
    ],
-   "prelim_sum": 1.02,
-   "volume_24h": 1440.58,
+   "prelim_sum": 1.01,
+   "volume_24h": 14191.92,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -3967,9 +5046,9 @@
      "status": "active",
      "close_time": "2026-12-23T18:45:00Z",
      "expected_expiration_time": "2026-12-21T21:45:00Z",
-     "yes_ask_dollars": "0.0500",
-     "yes_ask_size_fp": "27122.55",
-     "volume_24h_fp": "14759.51"
+     "yes_ask_dollars": "0.0400",
+     "yes_ask_size_fp": "41459.90",
+     "volume_24h_fp": "23773.08"
     },
     {
      "ticker": "KXLIGAPORTUGALGAME-26DEC21RAVBEN-BEN",
@@ -3977,9 +5056,9 @@
      "status": "active",
      "close_time": "2026-12-23T18:45:00Z",
      "expected_expiration_time": "2026-12-21T21:45:00Z",
-     "yes_ask_dollars": "0.8800",
-     "yes_ask_size_fp": "4715.73",
-     "volume_24h_fp": "2360.43"
+     "yes_ask_dollars": "0.9000",
+     "yes_ask_size_fp": "5680.69",
+     "volume_24h_fp": "8634.73"
     },
     {
      "ticker": "KXLIGAPORTUGALGAME-26DEC21RAVBEN-TIE",
@@ -3987,13 +5066,13 @@
      "status": "active",
      "close_time": "2026-12-23T18:45:00Z",
      "expected_expiration_time": "2026-12-21T21:45:00Z",
-     "yes_ask_dollars": "0.0900",
-     "yes_ask_size_fp": "6885.07",
-     "volume_24h_fp": "950.61"
+     "yes_ask_dollars": "0.0800",
+     "yes_ask_size_fp": "13563.28",
+     "volume_24h_fp": "1747.63"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 18070.55,
+   "volume_24h": 34155.44,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -4022,8 +5101,8 @@
      "close_time": "2026-12-23T18:30:00Z",
      "expected_expiration_time": "2026-12-21T21:30:00Z",
      "yes_ask_dollars": "0.2700",
-     "yes_ask_size_fp": "1318.59",
-     "volume_24h_fp": "759.70"
+     "yes_ask_size_fp": "650.45",
+     "volume_24h_fp": "770.83"
     },
     {
      "ticker": "KXISRPLGAME-26DEC21MAHMTA-MTA",
@@ -4032,8 +5111,8 @@
      "close_time": "2026-12-23T18:30:00Z",
      "expected_expiration_time": "2026-12-21T21:30:00Z",
      "yes_ask_dollars": "0.5100",
-     "yes_ask_size_fp": "181.00",
-     "volume_24h_fp": "1639.49"
+     "yes_ask_size_fp": "278.27",
+     "volume_24h_fp": "2069.92"
     },
     {
      "ticker": "KXISRPLGAME-26DEC21MAHMTA-TIE",
@@ -4042,12 +5121,12 @@
      "close_time": "2026-12-23T18:30:00Z",
      "expected_expiration_time": "2026-12-21T21:30:00Z",
      "yes_ask_dollars": "0.2300",
-     "yes_ask_size_fp": "2500.00",
+     "yes_ask_size_fp": "2909.35",
      "volume_24h_fp": "15.25"
     }
    ],
    "prelim_sum": 1.01,
-   "volume_24h": 2414.44,
+   "volume_24h": 2856.0,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -4075,9 +5154,9 @@
      "status": "active",
      "close_time": "2026-12-23T18:00:00Z",
      "expected_expiration_time": "2026-12-21T21:00:00Z",
-     "yes_ask_dollars": "0.7700",
-     "yes_ask_size_fp": "2135.23",
-     "volume_24h_fp": "204.04"
+     "yes_ask_dollars": "0.8000",
+     "yes_ask_size_fp": "2061.74",
+     "volume_24h_fp": "342.37"
     },
     {
      "ticker": "KXROML1GAME-26DEC21CSUOTE-OTE",
@@ -4085,9 +5164,9 @@
      "status": "active",
      "close_time": "2026-12-23T18:00:00Z",
      "expected_expiration_time": "2026-12-21T21:00:00Z",
-     "yes_ask_dollars": "0.0800",
-     "yes_ask_size_fp": "2322.44",
-     "volume_24h_fp": "570.51"
+     "yes_ask_dollars": "0.0700",
+     "yes_ask_size_fp": "10578.94",
+     "volume_24h_fp": "1497.04"
     },
     {
      "ticker": "KXROML1GAME-26DEC21CSUOTE-TIE",
@@ -4095,13 +5174,121 @@
      "status": "active",
      "close_time": "2026-12-23T18:00:00Z",
      "expected_expiration_time": "2026-12-21T21:00:00Z",
-     "yes_ask_dollars": "0.1600",
-     "yes_ask_size_fp": "4.00",
-     "volume_24h_fp": "17.99"
+     "yes_ask_dollars": "0.1400",
+     "yes_ask_size_fp": "93.00",
+     "volume_24h_fp": "33.93"
     }
    ],
-   "prelim_sum": 1.01,
-   "volume_24h": 792.54,
+   "prelim_sum": 1.0100000000000002,
+   "volume_24h": 1873.34,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [
+     {
+      "name": "CANCELACION_O_REPROGRAMACION",
+      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
+     }
+    ],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXESOCCERGAME-26DEC211250TEKKGUGA",
+   "title": "eSoccer: Tekkz (Tekkz) vs GugaFerraz (GugaFerraz)",
+   "legs": [
+    {
+     "ticker": "KXESOCCERGAME-26DEC211250TEKKGUGA-TEKK",
+     "yes_sub_title": "Tekkz (Tekkz)",
+     "status": "active",
+     "close_time": "2027-01-04T17:50:17Z",
+     "expected_expiration_time": "2026-12-21T20:50:17Z",
+     "yes_ask_dollars": "0.6500",
+     "yes_ask_size_fp": "2.00",
+     "volume_24h_fp": "143.11"
+    },
+    {
+     "ticker": "KXESOCCERGAME-26DEC211250TEKKGUGA-GUGA",
+     "yes_sub_title": "GugaFerraz (GugaFerraz)",
+     "status": "active",
+     "close_time": "2027-01-04T17:50:17Z",
+     "expected_expiration_time": "2026-12-21T20:50:17Z",
+     "yes_ask_dollars": "0.4600",
+     "yes_ask_size_fp": "0.02",
+     "volume_24h_fp": "0.00"
+    },
+    {
+     "ticker": "KXESOCCERGAME-26DEC211250TEKKGUGA-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2027-01-04T17:50:17Z",
+     "expected_expiration_time": "2026-12-21T20:50:17Z",
+     "yes_ask_dollars": "0.3100",
+     "yes_ask_size_fp": "3.02",
+     "volume_24h_fp": "0.00"
+    }
+   ],
+   "prelim_sum": 1.4200000000000002,
+   "volume_24h": 143.11,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [
+     {
+      "name": "CANCELACION_O_REPROGRAMACION",
+      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
+     }
+    ],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXESOCCERGAME-26DEC211250HHEZEMRE",
+   "title": "eSoccer: HHezerS (HHezerS) vs EmreYilmaz (EmreYilmaz)",
+   "legs": [
+    {
+     "ticker": "KXESOCCERGAME-26DEC211250HHEZEMRE-HHEZ",
+     "yes_sub_title": "HHezerS (HHezerS)",
+     "status": "active",
+     "close_time": "2027-01-04T17:50:17Z",
+     "expected_expiration_time": "2026-12-21T20:50:17Z",
+     "yes_ask_dollars": "0.4700",
+     "yes_ask_size_fp": "3.00",
+     "volume_24h_fp": "0.00"
+    },
+    {
+     "ticker": "KXESOCCERGAME-26DEC211250HHEZEMRE-EMRE",
+     "yes_sub_title": "EmreYilmaz (EmreYilmaz)",
+     "status": "active",
+     "close_time": "2027-01-04T17:50:17Z",
+     "expected_expiration_time": "2026-12-21T20:50:17Z",
+     "yes_ask_dollars": "0.5900",
+     "yes_ask_size_fp": "0.01",
+     "volume_24h_fp": "132.90"
+    },
+    {
+     "ticker": "KXESOCCERGAME-26DEC211250HHEZEMRE-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2027-01-04T17:50:17Z",
+     "expected_expiration_time": "2026-12-21T20:50:17Z",
+     "yes_ask_dollars": "0.3000",
+     "yes_ask_size_fp": "0.02",
+     "volume_24h_fp": "0.00"
+    }
+   ],
+   "prelim_sum": 1.36,
+   "volume_24h": 132.9,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -4130,8 +5317,8 @@
      "close_time": "2026-12-23T17:30:00Z",
      "expected_expiration_time": "2026-12-21T20:30:00Z",
      "yes_ask_dollars": "0.4600",
-     "yes_ask_size_fp": "3649.95",
-     "volume_24h_fp": "9194.14"
+     "yes_ask_size_fp": "7855.22",
+     "volume_24h_fp": "24033.67"
     },
     {
      "ticker": "KXSAUDIPLGAME-26DEC21ITJSHA-SHA",
@@ -4139,9 +5326,9 @@
      "status": "active",
      "close_time": "2026-12-23T17:30:00Z",
      "expected_expiration_time": "2026-12-21T20:30:00Z",
-     "yes_ask_dollars": "0.3100",
-     "yes_ask_size_fp": "3424.98",
-     "volume_24h_fp": "712.44"
+     "yes_ask_dollars": "0.3000",
+     "yes_ask_size_fp": "13.01",
+     "volume_24h_fp": "4783.54"
     },
     {
      "ticker": "KXSAUDIPLGAME-26DEC21ITJSHA-TIE",
@@ -4149,13 +5336,13 @@
      "status": "active",
      "close_time": "2026-12-23T17:30:00Z",
      "expected_expiration_time": "2026-12-21T20:30:00Z",
-     "yes_ask_dollars": "0.2500",
-     "yes_ask_size_fp": "2495.88",
-     "volume_24h_fp": "2437.41"
+     "yes_ask_dollars": "0.2400",
+     "yes_ask_size_fp": "4556.76",
+     "volume_24h_fp": "4623.62"
     }
    ],
-   "prelim_sum": 1.02,
-   "volume_24h": 12343.99,
+   "prelim_sum": 1.0,
+   "volume_24h": 33440.83,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -4183,9 +5370,9 @@
      "status": "active",
      "close_time": "2026-12-23T17:00:00Z",
      "expected_expiration_time": "2026-12-21T20:00:00Z",
-     "yes_ask_dollars": "0.4800",
-     "yes_ask_size_fp": "66.92",
-     "volume_24h_fp": "406.12"
+     "yes_ask_dollars": "0.4900",
+     "yes_ask_size_fp": "2947.68",
+     "volume_24h_fp": "481.97"
     },
     {
      "ticker": "KXTFF1LIGGAME-26DEC21MANSAR-SAR",
@@ -4193,9 +5380,9 @@
      "status": "active",
      "close_time": "2026-12-23T17:00:00Z",
      "expected_expiration_time": "2026-12-21T20:00:00Z",
-     "yes_ask_dollars": "0.2700",
-     "yes_ask_size_fp": "1763.29",
-     "volume_24h_fp": "98.65"
+     "yes_ask_dollars": "0.2500",
+     "yes_ask_size_fp": "303.00",
+     "volume_24h_fp": "171.14"
     },
     {
      "ticker": "KXTFF1LIGGAME-26DEC21MANSAR-TIE",
@@ -4204,12 +5391,12 @@
      "close_time": "2026-12-23T17:00:00Z",
      "expected_expiration_time": "2026-12-21T20:00:00Z",
      "yes_ask_dollars": "0.2700",
-     "yes_ask_size_fp": "2936.81",
-     "volume_24h_fp": "105.50"
+     "yes_ask_size_fp": "2358.45",
+     "volume_24h_fp": "273.19"
     }
    ],
-   "prelim_sum": 1.02,
-   "volume_24h": 610.27,
+   "prelim_sum": 1.01,
+   "volume_24h": 926.3,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -4237,9 +5424,9 @@
      "status": "active",
      "close_time": "2026-12-23T17:00:00Z",
      "expected_expiration_time": "2026-12-21T20:00:00Z",
-     "yes_ask_dollars": "0.6600",
-     "yes_ask_size_fp": "12876.52",
-     "volume_24h_fp": "6425.50"
+     "yes_ask_dollars": "0.6200",
+     "yes_ask_size_fp": "457.81",
+     "volume_24h_fp": "33164.73"
     },
     {
      "ticker": "KXSUPERLIGGAME-26DEC21TRAKOC-KOC",
@@ -4247,9 +5434,9 @@
      "status": "active",
      "close_time": "2026-12-23T17:00:00Z",
      "expected_expiration_time": "2026-12-21T20:00:00Z",
-     "yes_ask_dollars": "0.1500",
-     "yes_ask_size_fp": "8061.04",
-     "volume_24h_fp": "7156.29"
+     "yes_ask_dollars": "0.1600",
+     "yes_ask_size_fp": "1801.86",
+     "volume_24h_fp": "10185.34"
     },
     {
      "ticker": "KXSUPERLIGGAME-26DEC21TRAKOC-TIE",
@@ -4257,13 +5444,13 @@
      "status": "active",
      "close_time": "2026-12-23T17:00:00Z",
      "expected_expiration_time": "2026-12-21T20:00:00Z",
-     "yes_ask_dollars": "0.2100",
-     "yes_ask_size_fp": "3260.76",
-     "volume_24h_fp": "14578.28"
+     "yes_ask_dollars": "0.2300",
+     "yes_ask_size_fp": "6285.39",
+     "volume_24h_fp": "17274.17"
     }
    ],
-   "prelim_sum": 1.02,
-   "volume_24h": 28160.07,
+   "prelim_sum": 1.01,
+   "volume_24h": 60624.240000000005,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -4292,8 +5479,8 @@
      "close_time": "2026-12-23T17:00:00Z",
      "expected_expiration_time": "2026-12-21T20:00:00Z",
      "yes_ask_dollars": "0.1000",
-     "yes_ask_size_fp": "5943.45",
-     "volume_24h_fp": "66.08"
+     "yes_ask_size_fp": "5782.07",
+     "volume_24h_fp": "405.93"
     },
     {
      "ticker": "KXISRNLGAME-26DEC21MKJASH-ASH",
@@ -4301,9 +5488,9 @@
      "status": "active",
      "close_time": "2026-12-23T17:00:00Z",
      "expected_expiration_time": "2026-12-21T20:00:00Z",
-     "yes_ask_dollars": "0.7600",
-     "yes_ask_size_fp": "6246.09",
-     "volume_24h_fp": "46.57"
+     "yes_ask_dollars": "0.7400",
+     "yes_ask_size_fp": "414.74",
+     "volume_24h_fp": "368.13"
     },
     {
      "ticker": "KXISRNLGAME-26DEC21MKJASH-TIE",
@@ -4312,12 +5499,12 @@
      "close_time": "2026-12-23T17:00:00Z",
      "expected_expiration_time": "2026-12-21T20:00:00Z",
      "yes_ask_dollars": "0.1600",
-     "yes_ask_size_fp": "4598.05",
-     "volume_24h_fp": "18.86"
+     "yes_ask_size_fp": "3930.33",
+     "volume_24h_fp": "80.83"
     }
    ],
-   "prelim_sum": 1.02,
-   "volume_24h": 131.51,
+   "prelim_sum": 1.0,
+   "volume_24h": 854.89,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -4346,8 +5533,8 @@
      "close_time": "2026-12-23T17:00:00Z",
      "expected_expiration_time": "2026-12-21T20:00:00Z",
      "yes_ask_dollars": "0.2600",
-     "yes_ask_size_fp": "4174.09",
-     "volume_24h_fp": "3.65"
+     "yes_ask_size_fp": "1270.61",
+     "volume_24h_fp": "25.05"
     },
     {
      "ticker": "KXISRNLGAME-26DEC21IROHKS-HKS",
@@ -4355,9 +5542,9 @@
      "status": "active",
      "close_time": "2026-12-23T17:00:00Z",
      "expected_expiration_time": "2026-12-21T20:00:00Z",
-     "yes_ask_dollars": "0.4900",
-     "yes_ask_size_fp": "4395.07",
-     "volume_24h_fp": "209.84"
+     "yes_ask_dollars": "0.4800",
+     "yes_ask_size_fp": "122.70",
+     "volume_24h_fp": "347.98"
     },
     {
      "ticker": "KXISRNLGAME-26DEC21IROHKS-TIE",
@@ -4366,12 +5553,12 @@
      "close_time": "2026-12-23T17:00:00Z",
      "expected_expiration_time": "2026-12-21T20:00:00Z",
      "yes_ask_dollars": "0.2600",
-     "yes_ask_size_fp": "468.86",
-     "volume_24h_fp": "12.27"
+     "yes_ask_size_fp": "409.10",
+     "volume_24h_fp": "171.84"
     }
    ],
-   "prelim_sum": 1.01,
-   "volume_24h": 225.76,
+   "prelim_sum": 1.0,
+   "volume_24h": 544.87,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -4399,9 +5586,9 @@
      "status": "active",
      "close_time": "2026-12-23T17:00:00Z",
      "expected_expiration_time": "2026-12-21T20:00:00Z",
-     "yes_ask_dollars": "0.2900",
-     "yes_ask_size_fp": "5022.71",
-     "volume_24h_fp": "191.79"
+     "yes_ask_dollars": "0.2700",
+     "yes_ask_size_fp": "5861.76",
+     "volume_24h_fp": "1397.37"
     },
     {
      "ticker": "KXISRNLGAME-26DEC21HKFBYE-BYE",
@@ -4409,9 +5596,9 @@
      "status": "active",
      "close_time": "2026-12-23T17:00:00Z",
      "expected_expiration_time": "2026-12-21T20:00:00Z",
-     "yes_ask_dollars": "0.4800",
-     "yes_ask_size_fp": "837.78",
-     "volume_24h_fp": "1168.53"
+     "yes_ask_dollars": "0.5000",
+     "yes_ask_size_fp": "75.07",
+     "volume_24h_fp": "1485.50"
     },
     {
      "ticker": "KXISRNLGAME-26DEC21HKFBYE-TIE",
@@ -4419,13 +5606,13 @@
      "status": "active",
      "close_time": "2026-12-23T17:00:00Z",
      "expected_expiration_time": "2026-12-21T20:00:00Z",
-     "yes_ask_dollars": "0.2500",
-     "yes_ask_size_fp": "5785.58",
-     "volume_24h_fp": "12.69"
+     "yes_ask_dollars": "0.2400",
+     "yes_ask_size_fp": "4825.09",
+     "volume_24h_fp": "293.56"
     }
    ],
-   "prelim_sum": 1.02,
-   "volume_24h": 1373.01,
+   "prelim_sum": 1.01,
+   "volume_24h": 3176.43,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -4453,9 +5640,9 @@
      "status": "active",
      "close_time": "2026-12-23T17:00:00Z",
      "expected_expiration_time": "2026-12-21T20:00:00Z",
-     "yes_ask_dollars": "0.8400",
-     "yes_ask_size_fp": "1936.12",
-     "volume_24h_fp": "5468.34"
+     "yes_ask_dollars": "0.8300",
+     "yes_ask_size_fp": "1106.25",
+     "volume_24h_fp": "5846.84"
     },
     {
      "ticker": "KXBUNDESLIGAWGAME-26DEC21WOBUNI-UNI",
@@ -4464,8 +5651,8 @@
      "close_time": "2026-12-23T17:00:00Z",
      "expected_expiration_time": "2026-12-21T20:00:00Z",
      "yes_ask_dollars": "0.0700",
-     "yes_ask_size_fp": "2032.90",
-     "volume_24h_fp": "1480.81"
+     "yes_ask_size_fp": "6033.51",
+     "volume_24h_fp": "3348.78"
     },
     {
      "ticker": "KXBUNDESLIGAWGAME-26DEC21WOBUNI-TIE",
@@ -4473,13 +5660,13 @@
      "status": "active",
      "close_time": "2026-12-23T17:00:00Z",
      "expected_expiration_time": "2026-12-21T20:00:00Z",
-     "yes_ask_dollars": "0.1100",
-     "yes_ask_size_fp": "1440.77",
-     "volume_24h_fp": "665.54"
+     "yes_ask_dollars": "0.1200",
+     "yes_ask_size_fp": "2077.34",
+     "volume_24h_fp": "839.34"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 7614.6900000000005,
+   "volume_24h": 10034.960000000001,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -4507,8 +5694,8 @@
      "status": "active",
      "close_time": "2026-12-23T16:00:00Z",
      "expected_expiration_time": "2026-12-21T19:00:00Z",
-     "yes_ask_dollars": "0.3200",
-     "yes_ask_size_fp": "115.00",
+     "yes_ask_dollars": "0.3100",
+     "yes_ask_size_fp": "76.00",
      "volume_24h_fp": "0.00"
     },
     {
@@ -4517,9 +5704,9 @@
      "status": "active",
      "close_time": "2026-12-23T16:00:00Z",
      "expected_expiration_time": "2026-12-21T19:00:00Z",
-     "yes_ask_dollars": "0.5100",
-     "yes_ask_size_fp": "3484.00",
-     "volume_24h_fp": "0.00"
+     "yes_ask_dollars": "0.4900",
+     "yes_ask_size_fp": "10.00",
+     "volume_24h_fp": "93.61"
     },
     {
      "ticker": "KXNCAAF1Q-26DEC21APPMTU-TIE",
@@ -4528,12 +5715,12 @@
      "close_time": "2026-12-23T16:00:00Z",
      "expected_expiration_time": "2026-12-21T19:00:00Z",
      "yes_ask_dollars": "0.2100",
-     "yes_ask_size_fp": "797.39",
-     "volume_24h_fp": "243.61"
+     "yes_ask_size_fp": "132.00",
+     "volume_24h_fp": "707.63"
     }
    ],
-   "prelim_sum": 1.04,
-   "volume_24h": 243.61,
+   "prelim_sum": 1.01,
+   "volume_24h": 801.24,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -4561,9 +5748,9 @@
      "status": "active",
      "close_time": "2026-12-23T16:00:00Z",
      "expected_expiration_time": "2026-12-21T19:00:00Z",
-     "yes_ask_dollars": "0.3400",
-     "yes_ask_size_fp": "184.38",
-     "volume_24h_fp": "5.62"
+     "yes_ask_dollars": "0.3100",
+     "yes_ask_size_fp": "21.00",
+     "volume_24h_fp": "1566.09"
     },
     {
      "ticker": "KXNCAAF1H-26DEC21APPMTU-APP",
@@ -4571,9 +5758,9 @@
      "status": "active",
      "close_time": "2026-12-23T16:00:00Z",
      "expected_expiration_time": "2026-12-21T19:00:00Z",
-     "yes_ask_dollars": "0.6200",
-     "yes_ask_size_fp": "5286.94",
-     "volume_24h_fp": "854.18"
+     "yes_ask_dollars": "0.6100",
+     "yes_ask_size_fp": "5865.18",
+     "volume_24h_fp": "5618.78"
     },
     {
      "ticker": "KXNCAAF1H-26DEC21APPMTU-TIE",
@@ -4582,12 +5769,12 @@
      "close_time": "2026-12-23T16:00:00Z",
      "expected_expiration_time": "2026-12-21T19:00:00Z",
      "yes_ask_dollars": "0.0900",
-     "yes_ask_size_fp": "1450.10",
-     "volume_24h_fp": "0.00"
+     "yes_ask_size_fp": "1919.10",
+     "volume_24h_fp": "31.85"
     }
    ],
-   "prelim_sum": 1.05,
-   "volume_24h": 859.8,
+   "prelim_sum": 1.01,
+   "volume_24h": 7216.719999999999,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -4615,9 +5802,9 @@
      "status": "active",
      "close_time": "2026-12-23T14:45:00Z",
      "expected_expiration_time": "2026-12-21T17:45:00Z",
-     "yes_ask_dollars": "0.0400",
-     "yes_ask_size_fp": "9229.78",
-     "volume_24h_fp": "36332.02"
+     "yes_ask_dollars": "0.0300",
+     "yes_ask_size_fp": "9226.77",
+     "volume_24h_fp": "117825.88"
     },
     {
      "ticker": "KXSAUDIPLGAME-26DEC21RIYHIL-HIL",
@@ -4625,9 +5812,9 @@
      "status": "active",
      "close_time": "2026-12-23T14:45:00Z",
      "expected_expiration_time": "2026-12-21T17:45:00Z",
-     "yes_ask_dollars": "0.9000",
-     "yes_ask_size_fp": "4621.61",
-     "volume_24h_fp": "17760.96"
+     "yes_ask_dollars": "0.9200",
+     "yes_ask_size_fp": "9583.90",
+     "volume_24h_fp": "49575.18"
     },
     {
      "ticker": "KXSAUDIPLGAME-26DEC21RIYHIL-TIE",
@@ -4636,12 +5823,282 @@
      "close_time": "2026-12-23T14:45:00Z",
      "expected_expiration_time": "2026-12-21T17:45:00Z",
      "yes_ask_dollars": "0.0700",
-     "yes_ask_size_fp": "3037.43",
-     "volume_24h_fp": "13949.88"
+     "yes_ask_size_fp": "10602.07",
+     "volume_24h_fp": "37939.86"
+    }
+   ],
+   "prelim_sum": 1.02,
+   "volume_24h": 205340.92,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [
+     {
+      "name": "CANCELACION_O_REPROGRAMACION",
+      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
+     }
+    ],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXESOCCERGAME-26DEC210922PAOLFROS",
+   "title": "eSoccer: AS Monaco (Paolo) vs Toulouse FC (Frost)",
+   "legs": [
+    {
+     "ticker": "KXESOCCERGAME-26DEC210922PAOLFROS-PAOL",
+     "yes_sub_title": "AS Monaco (Paolo)",
+     "status": "active",
+     "close_time": "2027-01-04T14:22:00Z",
+     "expected_expiration_time": "2026-12-21T17:22:00Z",
+     "yes_ask_dollars": "0.4200",
+     "yes_ask_size_fp": "0.01",
+     "volume_24h_fp": "112.37"
+    },
+    {
+     "ticker": "KXESOCCERGAME-26DEC210922PAOLFROS-FROS",
+     "yes_sub_title": "Toulouse FC (Frost)",
+     "status": "active",
+     "close_time": "2027-01-04T14:22:00Z",
+     "expected_expiration_time": "2026-12-21T17:22:00Z",
+     "yes_ask_dollars": "0.4100",
+     "yes_ask_size_fp": "0.81",
+     "volume_24h_fp": "0.00"
+    },
+    {
+     "ticker": "KXESOCCERGAME-26DEC210922PAOLFROS-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2027-01-04T14:22:00Z",
+     "expected_expiration_time": "2026-12-21T17:22:00Z",
+     "yes_ask_dollars": "0.1800",
+     "yes_ask_size_fp": "0.01",
+     "volume_24h_fp": "0.00"
     }
    ],
    "prelim_sum": 1.01,
-   "volume_24h": 68042.86,
+   "volume_24h": 112.37,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [
+     {
+      "name": "CANCELACION_O_REPROGRAMACION",
+      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
+     }
+    ],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXESOCCERGAME-26DEC210909MEIANNI",
+   "title": "eSoccer: Spurs (Mei) vs Manchester City (Annie)",
+   "legs": [
+    {
+     "ticker": "KXESOCCERGAME-26DEC210909MEIANNI-MEI",
+     "yes_sub_title": "Spurs (Mei)",
+     "status": "active",
+     "close_time": "2027-01-04T14:09:00Z",
+     "expected_expiration_time": "2026-12-21T17:09:00Z",
+     "yes_ask_dollars": "1.0000",
+     "yes_ask_size_fp": "0.00",
+     "volume_24h_fp": "1764.87"
+    },
+    {
+     "ticker": "KXESOCCERGAME-26DEC210909MEIANNI-ANNI",
+     "yes_sub_title": "Manchester City (Annie)",
+     "status": "active",
+     "close_time": "2027-01-04T14:09:00Z",
+     "expected_expiration_time": "2026-12-21T17:09:00Z",
+     "yes_ask_dollars": "0.0100",
+     "yes_ask_size_fp": "1853.49",
+     "volume_24h_fp": "595.20"
+    },
+    {
+     "ticker": "KXESOCCERGAME-26DEC210909MEIANNI-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2027-01-04T14:09:00Z",
+     "expected_expiration_time": "2026-12-21T17:09:00Z",
+     "yes_ask_dollars": "0.0100",
+     "yes_ask_size_fp": "1949.16",
+     "volume_24h_fp": "618.75"
+    }
+   ],
+   "prelim_sum": 1.02,
+   "volume_24h": 2978.8199999999997,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [
+     {
+      "name": "CANCELACION_O_REPROGRAMACION",
+      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
+     }
+    ],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXESOCCERGAME-26DEC210908PAOLOUSM",
+   "title": "eSoccer: AS Monaco (Paolo) vs Rennes (Ousmane)",
+   "legs": [
+    {
+     "ticker": "KXESOCCERGAME-26DEC210908PAOLOUSM-PAOL",
+     "yes_sub_title": "AS Monaco (Paolo)",
+     "status": "active",
+     "close_time": "2027-01-04T14:08:00Z",
+     "expected_expiration_time": "2026-12-21T17:08:00Z",
+     "yes_ask_dollars": "1.0000",
+     "yes_ask_size_fp": "0.00",
+     "volume_24h_fp": "1333.04"
+    },
+    {
+     "ticker": "KXESOCCERGAME-26DEC210908PAOLOUSM-OUSM",
+     "yes_sub_title": "Rennes (Ousmane)",
+     "status": "active",
+     "close_time": "2027-01-04T14:08:00Z",
+     "expected_expiration_time": "2026-12-21T17:08:00Z",
+     "yes_ask_dollars": "0.0100",
+     "yes_ask_size_fp": "4303.20",
+     "volume_24h_fp": "838.37"
+    },
+    {
+     "ticker": "KXESOCCERGAME-26DEC210908PAOLOUSM-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2027-01-04T14:08:00Z",
+     "expected_expiration_time": "2026-12-21T17:08:00Z",
+     "yes_ask_dollars": "0.0100",
+     "yes_ask_size_fp": "4400.00",
+     "volume_24h_fp": "1519.30"
+    }
+   ],
+   "prelim_sum": 1.02,
+   "volume_24h": 3690.71,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [
+     {
+      "name": "CANCELACION_O_REPROGRAMACION",
+      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
+     }
+    ],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXESOCCERGAME-26DEC210908NATETHIA",
+   "title": "eSoccer: Nantes (Nate) vs Stade Brestois 29 (Thiago)",
+   "legs": [
+    {
+     "ticker": "KXESOCCERGAME-26DEC210908NATETHIA-NATE",
+     "yes_sub_title": "Nantes (Nate)",
+     "status": "active",
+     "close_time": "2027-01-04T14:08:00Z",
+     "expected_expiration_time": "2026-12-21T17:08:00Z",
+     "yes_ask_dollars": "1.0000",
+     "yes_ask_size_fp": "0.00",
+     "volume_24h_fp": "77.80"
+    },
+    {
+     "ticker": "KXESOCCERGAME-26DEC210908NATETHIA-THIA",
+     "yes_sub_title": "Stade Brestois 29 (Thiago)",
+     "status": "active",
+     "close_time": "2027-01-04T14:08:00Z",
+     "expected_expiration_time": "2026-12-21T17:08:00Z",
+     "yes_ask_dollars": "0.0100",
+     "yes_ask_size_fp": "5097.20",
+     "volume_24h_fp": "56.93"
+    },
+    {
+     "ticker": "KXESOCCERGAME-26DEC210908NATETHIA-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2027-01-04T14:08:00Z",
+     "expected_expiration_time": "2026-12-21T17:08:00Z",
+     "yes_ask_dollars": "0.0100",
+     "yes_ask_size_fp": "4898.00",
+     "volume_24h_fp": "0.00"
+    }
+   ],
+   "prelim_sum": 1.02,
+   "volume_24h": 134.73,
+   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
+   "fee_multiplier": null,
+   "coverage": {
+    "proven": true,
+    "method": "HEAD_TO_HEAD_WITH_TIE",
+    "reasons": [
+     "strikes: no todas las patas son strikes"
+    ],
+    "residuals": [
+     {
+      "name": "CANCELACION_O_REPROGRAMACION",
+      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
+     }
+    ],
+    "open_list_evidence": []
+   }
+  },
+  {
+   "event_ticker": "KXESOCCERGAME-26DEC210907OLIVFLOR",
+   "title": "eSoccer: Chelsea (Olive) vs Manchester Utd (Florie)",
+   "legs": [
+    {
+     "ticker": "KXESOCCERGAME-26DEC210907OLIVFLOR-OLIV",
+     "yes_sub_title": "Chelsea (Olive)",
+     "status": "active",
+     "close_time": "2027-01-04T14:07:00Z",
+     "expected_expiration_time": "2026-12-21T17:07:00Z",
+     "yes_ask_dollars": "0.0100",
+     "yes_ask_size_fp": "4584.52",
+     "volume_24h_fp": "649.21"
+    },
+    {
+     "ticker": "KXESOCCERGAME-26DEC210907OLIVFLOR-FLOR",
+     "yes_sub_title": "Manchester Utd (Florie)",
+     "status": "active",
+     "close_time": "2027-01-04T14:07:00Z",
+     "expected_expiration_time": "2026-12-21T17:07:00Z",
+     "yes_ask_dollars": "1.0000",
+     "yes_ask_size_fp": "0.00",
+     "volume_24h_fp": "1697.68"
+    },
+    {
+     "ticker": "KXESOCCERGAME-26DEC210907OLIVFLOR-TIE",
+     "yes_sub_title": "Tie",
+     "status": "active",
+     "close_time": "2027-01-04T14:07:00Z",
+     "expected_expiration_time": "2026-12-21T17:07:00Z",
+     "yes_ask_dollars": "0.0100",
+     "yes_ask_size_fp": "4971.72",
+     "volume_24h_fp": "540.81"
+    }
+   ],
+   "prelim_sum": 1.02,
+   "volume_24h": 2887.7,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -4669,9 +6126,9 @@
      "status": "active",
      "close_time": "2026-12-23T14:00:00Z",
      "expected_expiration_time": "2026-12-21T17:00:00Z",
-     "yes_ask_dollars": "0.5100",
-     "yes_ask_size_fp": "1037.05",
-     "volume_24h_fp": "798.33"
+     "yes_ask_dollars": "0.4600",
+     "yes_ask_size_fp": "7265.15",
+     "volume_24h_fp": "16222.49"
     },
     {
      "ticker": "KXTFF1LIGGAME-26DEC21MARPEN-PEN",
@@ -4679,9 +6136,9 @@
      "status": "active",
      "close_time": "2026-12-23T14:00:00Z",
      "expected_expiration_time": "2026-12-21T17:00:00Z",
-     "yes_ask_dollars": "0.2500",
-     "yes_ask_size_fp": "1644.78",
-     "volume_24h_fp": "22.91"
+     "yes_ask_dollars": "0.2600",
+     "yes_ask_size_fp": "2133.44",
+     "volume_24h_fp": "13943.63"
     },
     {
      "ticker": "KXTFF1LIGGAME-26DEC21MARPEN-TIE",
@@ -4689,13 +6146,13 @@
      "status": "active",
      "close_time": "2026-12-23T14:00:00Z",
      "expected_expiration_time": "2026-12-21T17:00:00Z",
-     "yes_ask_dollars": "0.2600",
-     "yes_ask_size_fp": "2931.53",
-     "volume_24h_fp": "97.28"
+     "yes_ask_dollars": "0.3000",
+     "yes_ask_size_fp": "617.08",
+     "volume_24h_fp": "3692.19"
     }
    ],
    "prelim_sum": 1.02,
-   "volume_24h": 918.5200000000001,
+   "volume_24h": 33858.31,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -4723,9 +6180,9 @@
      "status": "active",
      "close_time": "2026-12-23T14:00:00Z",
      "expected_expiration_time": "2026-12-21T17:00:00Z",
-     "yes_ask_dollars": "0.7500",
-     "yes_ask_size_fp": "4585.18",
-     "volume_24h_fp": "146.21"
+     "yes_ask_dollars": "0.7100",
+     "yes_ask_size_fp": "23.40",
+     "volume_24h_fp": "12014.88"
     },
     {
      "ticker": "KXINDSLGAME-26DEC21MUMIKS-IKS",
@@ -4733,9 +6190,9 @@
      "status": "active",
      "close_time": "2026-12-23T14:00:00Z",
      "expected_expiration_time": "2026-12-21T17:00:00Z",
-     "yes_ask_dollars": "0.0800",
-     "yes_ask_size_fp": "463.00",
-     "volume_24h_fp": "3738.46"
+     "yes_ask_dollars": "0.1000",
+     "yes_ask_size_fp": "10.05",
+     "volume_24h_fp": "41779.07"
     },
     {
      "ticker": "KXINDSLGAME-26DEC21MUMIKS-TIE",
@@ -4743,661 +6200,13 @@
      "status": "active",
      "close_time": "2026-12-23T14:00:00Z",
      "expected_expiration_time": "2026-12-21T17:00:00Z",
-     "yes_ask_dollars": "0.1900",
-     "yes_ask_size_fp": "3432.39",
-     "volume_24h_fp": "1440.89"
-    }
-   ],
-   "prelim_sum": 1.02,
-   "volume_24h": 5325.56,
-   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
-   "fee_multiplier": null,
-   "coverage": {
-    "proven": true,
-    "method": "HEAD_TO_HEAD_WITH_TIE",
-    "reasons": [
-     "strikes: no todas las patas son strikes"
-    ],
-    "residuals": [
-     {
-      "name": "CANCELACION_O_REPROGRAMACION",
-      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
-     }
-    ],
-    "open_list_evidence": []
-   }
-  },
-  {
-   "event_ticker": "KXVLEAGUE1GAME-26DEC21HANDIN",
-   "title": "Hanoi vs Nam Dinh",
-   "legs": [
-    {
-     "ticker": "KXVLEAGUE1GAME-26DEC21HANDIN-HAN",
-     "yes_sub_title": "Hanoi",
-     "status": "active",
-     "close_time": "2026-12-23T12:15:00Z",
-     "expected_expiration_time": "2026-12-21T15:15:00Z",
-     "yes_ask_dollars": "0.3700",
-     "yes_ask_size_fp": "1616.06",
-     "volume_24h_fp": "3649.14"
-    },
-    {
-     "ticker": "KXVLEAGUE1GAME-26DEC21HANDIN-DIN",
-     "yes_sub_title": "Nam Dinh",
-     "status": "active",
-     "close_time": "2026-12-23T12:15:00Z",
-     "expected_expiration_time": "2026-12-21T15:15:00Z",
-     "yes_ask_dollars": "0.3600",
-     "yes_ask_size_fp": "400.60",
-     "volume_24h_fp": "954.27"
-    },
-    {
-     "ticker": "KXVLEAGUE1GAME-26DEC21HANDIN-TIE",
-     "yes_sub_title": "Tie",
-     "status": "active",
-     "close_time": "2026-12-23T12:15:00Z",
-     "expected_expiration_time": "2026-12-21T15:15:00Z",
-     "yes_ask_dollars": "0.2800",
-     "yes_ask_size_fp": "93.11",
-     "volume_24h_fp": "743.67"
-    }
-   ],
-   "prelim_sum": 1.01,
-   "volume_24h": 5347.08,
-   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
-   "fee_multiplier": null,
-   "coverage": {
-    "proven": true,
-    "method": "HEAD_TO_HEAD_WITH_TIE",
-    "reasons": [
-     "strikes: no todas las patas son strikes"
-    ],
-    "residuals": [
-     {
-      "name": "CANCELACION_O_REPROGRAMACION",
-      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
-     }
-    ],
-    "open_list_evidence": []
-   }
-  },
-  {
-   "event_ticker": "KXVLEAGUE1GAME-26DEC21HAPHCM",
-   "title": "Haiphong vs Cong an TP Ho Chi Minh",
-   "legs": [
-    {
-     "ticker": "KXVLEAGUE1GAME-26DEC21HAPHCM-HAP",
-     "yes_sub_title": "Haiphong",
-     "status": "active",
-     "close_time": "2026-12-23T11:00:00Z",
-     "expected_expiration_time": "2026-12-21T14:00:00Z",
-     "yes_ask_dollars": "0.3500",
-     "yes_ask_size_fp": "1919.36",
-     "volume_24h_fp": "4648.12"
-    },
-    {
-     "ticker": "KXVLEAGUE1GAME-26DEC21HAPHCM-HCM",
-     "yes_sub_title": "Cong an TP Ho Chi Minh",
-     "status": "active",
-     "close_time": "2026-12-23T11:00:00Z",
-     "expected_expiration_time": "2026-12-21T14:00:00Z",
-     "yes_ask_dollars": "0.3700",
-     "yes_ask_size_fp": "182.12",
-     "volume_24h_fp": "1736.48"
-    },
-    {
-     "ticker": "KXVLEAGUE1GAME-26DEC21HAPHCM-TIE",
-     "yes_sub_title": "Tie",
-     "status": "active",
-     "close_time": "2026-12-23T11:00:00Z",
-     "expected_expiration_time": "2026-12-21T14:00:00Z",
-     "yes_ask_dollars": "0.3000",
-     "yes_ask_size_fp": "4791.52",
-     "volume_24h_fp": "1405.49"
-    }
-   ],
-   "prelim_sum": 1.02,
-   "volume_24h": 7790.09,
-   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
-   "fee_multiplier": null,
-   "coverage": {
-    "proven": true,
-    "method": "HEAD_TO_HEAD_WITH_TIE",
-    "reasons": [
-     "strikes: no todas las patas son strikes"
-    ],
-    "residuals": [
-     {
-      "name": "CANCELACION_O_REPROGRAMACION",
-      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
-     }
-    ],
-    "open_list_evidence": []
-   }
-  },
-  {
-   "event_ticker": "KXVLEAGUE1GAME-26DEC21DANCON",
-   "title": "Da Nang vs CONG AN",
-   "legs": [
-    {
-     "ticker": "KXVLEAGUE1GAME-26DEC21DANCON-DAN",
-     "yes_sub_title": "Da Nang",
-     "status": "active",
-     "close_time": "2026-12-23T11:00:00Z",
-     "expected_expiration_time": "2026-12-21T14:00:00Z",
-     "yes_ask_dollars": "0.1500",
-     "yes_ask_size_fp": "474.97",
-     "volume_24h_fp": "1364.96"
-    },
-    {
-     "ticker": "KXVLEAGUE1GAME-26DEC21DANCON-CON",
-     "yes_sub_title": "CONG AN",
-     "status": "active",
-     "close_time": "2026-12-23T11:00:00Z",
-     "expected_expiration_time": "2026-12-21T14:00:00Z",
-     "yes_ask_dollars": "0.6400",
-     "yes_ask_size_fp": "1727.62",
-     "volume_24h_fp": "7409.83"
-    },
-    {
-     "ticker": "KXVLEAGUE1GAME-26DEC21DANCON-TIE",
-     "yes_sub_title": "Tie",
-     "status": "active",
-     "close_time": "2026-12-23T11:00:00Z",
-     "expected_expiration_time": "2026-12-21T14:00:00Z",
-     "yes_ask_dollars": "0.2300",
-     "yes_ask_size_fp": "3078.27",
-     "volume_24h_fp": "394.50"
-    }
-   ],
-   "prelim_sum": 1.02,
-   "volume_24h": 9169.29,
-   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
-   "fee_multiplier": null,
-   "coverage": {
-    "proven": true,
-    "method": "HEAD_TO_HEAD_WITH_TIE",
-    "reasons": [
-     "strikes: no todas las patas son strikes"
-    ],
-    "residuals": [
-     {
-      "name": "CANCELACION_O_REPROGRAMACION",
-      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
-     }
-    ],
-    "open_list_evidence": []
-   }
-  },
-  {
-   "event_ticker": "KXVLEAGUE1GAME-26DEC21BACDTH",
-   "title": "Bac Ninh vs Thanh Hoa",
-   "legs": [
-    {
-     "ticker": "KXVLEAGUE1GAME-26DEC21BACDTH-BAC",
-     "yes_sub_title": "Bac Ninh",
-     "status": "active",
-     "close_time": "2026-12-23T11:00:00Z",
-     "expected_expiration_time": "2026-12-21T14:00:00Z",
-     "yes_ask_dollars": "0.4300",
-     "yes_ask_size_fp": "79.34",
-     "volume_24h_fp": "1202.56"
-    },
-    {
-     "ticker": "KXVLEAGUE1GAME-26DEC21BACDTH-DTH",
-     "yes_sub_title": "Thanh Hoa",
-     "status": "active",
-     "close_time": "2026-12-23T11:00:00Z",
-     "expected_expiration_time": "2026-12-21T14:00:00Z",
-     "yes_ask_dollars": "0.2900",
-     "yes_ask_size_fp": "418.88",
-     "volume_24h_fp": "1011.32"
-    },
-    {
-     "ticker": "KXVLEAGUE1GAME-26DEC21BACDTH-TIE",
-     "yes_sub_title": "Tie",
-     "status": "active",
-     "close_time": "2026-12-23T11:00:00Z",
-     "expected_expiration_time": "2026-12-21T14:00:00Z",
-     "yes_ask_dollars": "0.2900",
-     "yes_ask_size_fp": "338.98",
-     "volume_24h_fp": "2726.51"
-    }
-   ],
-   "prelim_sum": 1.01,
-   "volume_24h": 4940.39,
-   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
-   "fee_multiplier": null,
-   "coverage": {
-    "proven": true,
-    "method": "HEAD_TO_HEAD_WITH_TIE",
-    "reasons": [
-     "strikes: no todas las patas son strikes"
-    ],
-    "residuals": [
-     {
-      "name": "CANCELACION_O_REPROGRAMACION",
-      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
-     }
-    ],
-    "open_list_evidence": []
-   }
-  },
-  {
-   "event_ticker": "KXIDNSLGAME-26DEC21ADBMAK",
-   "title": "Adhyaksa vs Makassar",
-   "legs": [
-    {
-     "ticker": "KXIDNSLGAME-26DEC21ADBMAK-ADB",
-     "yes_sub_title": "Adhyaksa",
-     "status": "active",
-     "close_time": "2026-12-23T08:30:00Z",
-     "expected_expiration_time": "2026-12-21T11:30:00Z",
-     "yes_ask_dollars": "0.3500",
-     "yes_ask_size_fp": "2782.44",
-     "volume_24h_fp": "4215.91"
-    },
-    {
-     "ticker": "KXIDNSLGAME-26DEC21ADBMAK-MAK",
-     "yes_sub_title": "Makassar",
-     "status": "active",
-     "close_time": "2026-12-23T08:30:00Z",
-     "expected_expiration_time": "2026-12-21T11:30:00Z",
-     "yes_ask_dollars": "0.3900",
-     "yes_ask_size_fp": "3065.46",
-     "volume_24h_fp": "5312.43"
-    },
-    {
-     "ticker": "KXIDNSLGAME-26DEC21ADBMAK-TIE",
-     "yes_sub_title": "Tie",
-     "status": "active",
-     "close_time": "2026-12-23T08:30:00Z",
-     "expected_expiration_time": "2026-12-21T11:30:00Z",
-     "yes_ask_dollars": "0.2900",
-     "yes_ask_size_fp": "2449.09",
-     "volume_24h_fp": "7540.36"
+     "yes_ask_dollars": "0.2200",
+     "yes_ask_size_fp": "62.22",
+     "volume_24h_fp": "11931.29"
     }
    ],
    "prelim_sum": 1.03,
-   "volume_24h": 17068.7,
-   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
-   "fee_multiplier": null,
-   "coverage": {
-    "proven": true,
-    "method": "HEAD_TO_HEAD_WITH_TIE",
-    "reasons": [
-     "strikes: no todas las patas son strikes"
-    ],
-    "residuals": [
-     {
-      "name": "CANCELACION_O_REPROGRAMACION",
-      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
-     }
-    ],
-    "open_list_evidence": []
-   }
-  },
-  {
-   "event_ticker": "KXALEAGUEGAME-26DEC21MACCCM",
-   "title": "Macarthur vs Central Coast",
-   "legs": [
-    {
-     "ticker": "KXALEAGUEGAME-26DEC21MACCCM-MAC",
-     "yes_sub_title": "Macarthur",
-     "status": "active",
-     "close_time": "2026-12-23T08:00:00Z",
-     "expected_expiration_time": "2026-12-21T11:00:00Z",
-     "yes_ask_dollars": "0.5700",
-     "yes_ask_size_fp": "13265.00",
-     "volume_24h_fp": "30325.95"
-    },
-    {
-     "ticker": "KXALEAGUEGAME-26DEC21MACCCM-CCM",
-     "yes_sub_title": "Central Coast",
-     "status": "active",
-     "close_time": "2026-12-23T08:00:00Z",
-     "expected_expiration_time": "2026-12-21T11:00:00Z",
-     "yes_ask_dollars": "0.2100",
-     "yes_ask_size_fp": "4712.21",
-     "volume_24h_fp": "7848.31"
-    },
-    {
-     "ticker": "KXALEAGUEGAME-26DEC21MACCCM-TIE",
-     "yes_sub_title": "Tie",
-     "status": "active",
-     "close_time": "2026-12-23T08:00:00Z",
-     "expected_expiration_time": "2026-12-21T11:00:00Z",
-     "yes_ask_dollars": "0.2400",
-     "yes_ask_size_fp": "9221.82",
-     "volume_24h_fp": "3335.86"
-    }
-   ],
-   "prelim_sum": 1.02,
-   "volume_24h": 41510.12,
-   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
-   "fee_multiplier": null,
-   "coverage": {
-    "proven": true,
-    "method": "HEAD_TO_HEAD_WITH_TIE",
-    "reasons": [
-     "strikes: no todas las patas son strikes"
-    ],
-    "residuals": [
-     {
-      "name": "CANCELACION_O_REPROGRAMACION",
-      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
-     }
-    ],
-    "open_list_evidence": []
-   }
-  },
-  {
-   "event_ticker": "KXESOCCERGAME-26DEC210108KROURICA",
-   "title": "eSoccer: Getafe CF (Kroupi) vs Girona (Ricardo)",
-   "legs": [
-    {
-     "ticker": "KXESOCCERGAME-26DEC210108KROURICA-KROU",
-     "yes_sub_title": "Getafe CF (Kroupi)",
-     "status": "active",
-     "close_time": "2027-01-04T06:08:00Z",
-     "expected_expiration_time": "2026-12-21T09:08:00Z",
-     "yes_ask_dollars": "0.3100",
-     "yes_ask_size_fp": "97.01",
-     "volume_24h_fp": "200.00"
-    },
-    {
-     "ticker": "KXESOCCERGAME-26DEC210108KROURICA-RICA",
-     "yes_sub_title": "Girona (Ricardo)",
-     "status": "active",
-     "close_time": "2027-01-04T06:08:00Z",
-     "expected_expiration_time": "2026-12-21T09:08:00Z",
-     "yes_ask_dollars": "0.4700",
-     "yes_ask_size_fp": "100.01",
-     "volume_24h_fp": "208.02"
-    },
-    {
-     "ticker": "KXESOCCERGAME-26DEC210108KROURICA-TIE",
-     "yes_sub_title": "Tie",
-     "status": "active",
-     "close_time": "2027-01-04T06:08:00Z",
-     "expected_expiration_time": "2026-12-21T09:08:00Z",
-     "yes_ask_dollars": "0.2000",
-     "yes_ask_size_fp": "52.01",
-     "volume_24h_fp": "200.00"
-    }
-   ],
-   "prelim_sum": 0.98,
-   "volume_24h": 608.02,
-   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
-   "fee_multiplier": null,
-   "coverage": {
-    "proven": true,
-    "method": "HEAD_TO_HEAD_WITH_TIE",
-    "reasons": [
-     "strikes: no todas las patas son strikes"
-    ],
-    "residuals": [
-     {
-      "name": "CANCELACION_O_REPROGRAMACION",
-      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
-     }
-    ],
-    "open_list_evidence": []
-   }
-  },
-  {
-   "event_ticker": "KXESOCCERGAME-26DEC210055NAZAFRAN",
-   "title": "eSoccer: FC Barcelona (Nazario) vs RC Celta (Francesco)",
-   "legs": [
-    {
-     "ticker": "KXESOCCERGAME-26DEC210055NAZAFRAN-NAZA",
-     "yes_sub_title": "FC Barcelona (Nazario)",
-     "status": "active",
-     "close_time": "2027-01-04T05:55:00Z",
-     "expected_expiration_time": "2026-12-21T08:55:00Z",
-     "yes_ask_dollars": "0.1400",
-     "yes_ask_size_fp": "147.15",
-     "volume_24h_fp": "609.19"
-    },
-    {
-     "ticker": "KXESOCCERGAME-26DEC210055NAZAFRAN-FRAN",
-     "yes_sub_title": "RC Celta (Francesco)",
-     "status": "active",
-     "close_time": "2027-01-04T05:55:00Z",
-     "expected_expiration_time": "2026-12-21T08:55:00Z",
-     "yes_ask_dollars": "0.7300",
-     "yes_ask_size_fp": "281.15",
-     "volume_24h_fp": "0.00"
-    },
-    {
-     "ticker": "KXESOCCERGAME-26DEC210055NAZAFRAN-TIE",
-     "yes_sub_title": "Tie",
-     "status": "active",
-     "close_time": "2027-01-04T05:55:00Z",
-     "expected_expiration_time": "2026-12-21T08:55:00Z",
-     "yes_ask_dollars": "0.1600",
-     "yes_ask_size_fp": "240.01",
-     "volume_24h_fp": "0.00"
-    }
-   ],
-   "prelim_sum": 1.03,
-   "volume_24h": 609.19,
-   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
-   "fee_multiplier": null,
-   "coverage": {
-    "proven": true,
-    "method": "HEAD_TO_HEAD_WITH_TIE",
-    "reasons": [
-     "strikes: no todas las patas son strikes"
-    ],
-    "residuals": [
-     {
-      "name": "CANCELACION_O_REPROGRAMACION",
-      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
-     }
-    ],
-    "open_list_evidence": []
-   }
-  },
-  {
-   "event_ticker": "KXESOCCERGAME-26DEC210054MILLDEMI",
-   "title": "eSoccer: Chelsea (Millie) vs Arsenal (Demi)",
-   "legs": [
-    {
-     "ticker": "KXESOCCERGAME-26DEC210054MILLDEMI-MILL",
-     "yes_sub_title": "Chelsea (Millie)",
-     "status": "active",
-     "close_time": "2027-01-04T05:54:00Z",
-     "expected_expiration_time": "2026-12-21T08:54:00Z",
-     "yes_ask_dollars": "0.7000",
-     "yes_ask_size_fp": "218.07",
-     "volume_24h_fp": "84.12"
-    },
-    {
-     "ticker": "KXESOCCERGAME-26DEC210054MILLDEMI-DEMI",
-     "yes_sub_title": "Arsenal (Demi)",
-     "status": "active",
-     "close_time": "2027-01-04T05:54:00Z",
-     "expected_expiration_time": "2026-12-21T08:54:00Z",
-     "yes_ask_dollars": "0.1800",
-     "yes_ask_size_fp": "262.10",
-     "volume_24h_fp": "294.63"
-    },
-    {
-     "ticker": "KXESOCCERGAME-26DEC210054MILLDEMI-TIE",
-     "yes_sub_title": "Tie",
-     "status": "active",
-     "close_time": "2027-01-04T05:54:00Z",
-     "expected_expiration_time": "2026-12-21T08:54:00Z",
-     "yes_ask_dollars": "0.1600",
-     "yes_ask_size_fp": "303.15",
-     "volume_24h_fp": "71.02"
-    }
-   ],
-   "prelim_sum": 1.0399999999999998,
-   "volume_24h": 449.77,
-   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
-   "fee_multiplier": null,
-   "coverage": {
-    "proven": true,
-    "method": "HEAD_TO_HEAD_WITH_TIE",
-    "reasons": [
-     "strikes: no todas las patas son strikes"
-    ],
-    "residuals": [
-     {
-      "name": "CANCELACION_O_REPROGRAMACION",
-      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
-     }
-    ],
-    "open_list_evidence": []
-   }
-  },
-  {
-   "event_ticker": "KXESOCCERGAME-26DEC210042TRINGIGI",
-   "title": "eSoccer: Spurs (Trinity) vs Manchester City (Gigi)",
-   "legs": [
-    {
-     "ticker": "KXESOCCERGAME-26DEC210042TRINGIGI-TRIN",
-     "yes_sub_title": "Spurs (Trinity)",
-     "status": "active",
-     "close_time": "2027-01-04T05:42:00Z",
-     "expected_expiration_time": "2026-12-21T08:42:00Z",
-     "yes_ask_dollars": "0.3500",
-     "yes_ask_size_fp": "214.00",
-     "volume_24h_fp": "1312.93"
-    },
-    {
-     "ticker": "KXESOCCERGAME-26DEC210042TRINGIGI-GIGI",
-     "yes_sub_title": "Manchester City (Gigi)",
-     "status": "active",
-     "close_time": "2027-01-04T05:42:00Z",
-     "expected_expiration_time": "2026-12-21T08:42:00Z",
-     "yes_ask_dollars": "0.5700",
-     "yes_ask_size_fp": "10.00",
-     "volume_24h_fp": "2544.73"
-    },
-    {
-     "ticker": "KXESOCCERGAME-26DEC210042TRINGIGI-TIE",
-     "yes_sub_title": "Tie",
-     "status": "active",
-     "close_time": "2027-01-04T05:42:00Z",
-     "expected_expiration_time": "2026-12-21T08:42:00Z",
-     "yes_ask_dollars": "0.1600",
-     "yes_ask_size_fp": "1815.87",
-     "volume_24h_fp": "991.01"
-    }
-   ],
-   "prelim_sum": 1.0799999999999998,
-   "volume_24h": 4848.67,
-   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
-   "fee_multiplier": null,
-   "coverage": {
-    "proven": true,
-    "method": "HEAD_TO_HEAD_WITH_TIE",
-    "reasons": [
-     "strikes: no todas las patas son strikes"
-    ],
-    "residuals": [
-     {
-      "name": "CANCELACION_O_REPROGRAMACION",
-      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
-     }
-    ],
-    "open_list_evidence": []
-   }
-  },
-  {
-   "event_ticker": "KXESOCCERGAME-26DEC210040LOTTDEMI",
-   "title": "eSoccer: Manchester Utd (Lotta) vs Arsenal (Demi)",
-   "legs": [
-    {
-     "ticker": "KXESOCCERGAME-26DEC210040LOTTDEMI-LOTT",
-     "yes_sub_title": "Manchester Utd (Lotta)",
-     "status": "active",
-     "close_time": "2027-01-04T05:40:00Z",
-     "expected_expiration_time": "2026-12-21T08:40:00Z",
-     "yes_ask_dollars": "0.9800",
-     "yes_ask_size_fp": "91.16",
-     "volume_24h_fp": "3567.07"
-    },
-    {
-     "ticker": "KXESOCCERGAME-26DEC210040LOTTDEMI-DEMI",
-     "yes_sub_title": "Arsenal (Demi)",
-     "status": "active",
-     "close_time": "2027-01-04T05:40:00Z",
-     "expected_expiration_time": "2026-12-21T08:40:00Z",
-     "yes_ask_dollars": "0.0700",
-     "yes_ask_size_fp": "139.70",
-     "volume_24h_fp": "3076.80"
-    },
-    {
-     "ticker": "KXESOCCERGAME-26DEC210040LOTTDEMI-TIE",
-     "yes_sub_title": "Tie",
-     "status": "active",
-     "close_time": "2027-01-04T05:40:00Z",
-     "expected_expiration_time": "2026-12-21T08:40:00Z",
-     "yes_ask_dollars": "0.1900",
-     "yes_ask_size_fp": "153.00",
-     "volume_24h_fp": "2105.90"
-    }
-   ],
-   "prelim_sum": 1.24,
-   "volume_24h": 8749.77,
-   "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
-   "fee_multiplier": null,
-   "coverage": {
-    "proven": true,
-    "method": "HEAD_TO_HEAD_WITH_TIE",
-    "reasons": [
-     "strikes: no todas las patas son strikes"
-    ],
-    "residuals": [
-     {
-      "name": "CANCELACION_O_REPROGRAMACION",
-      "payout": "precio justo seg\u00fan reglas de Kalshi (no garantizado)"
-     }
-    ],
-    "open_list_evidence": []
-   }
-  },
-  {
-   "event_ticker": "KXESOCCERGAME-26DEC210037DZENECHO",
-   "title": "eSoccer: Spurs (Dzen) vs Manchester Utd (Echo)",
-   "legs": [
-    {
-     "ticker": "KXESOCCERGAME-26DEC210037DZENECHO-DZEN",
-     "yes_sub_title": "Spurs (Dzen)",
-     "status": "active",
-     "close_time": "2027-01-04T05:37:00Z",
-     "expected_expiration_time": "2026-12-21T08:37:00Z",
-     "yes_ask_dollars": "0.1900",
-     "yes_ask_size_fp": "1.00",
-     "volume_24h_fp": "5314.52"
-    },
-    {
-     "ticker": "KXESOCCERGAME-26DEC210037DZENECHO-ECHO",
-     "yes_sub_title": "Manchester Utd (Echo)",
-     "status": "active",
-     "close_time": "2027-01-04T05:37:00Z",
-     "expected_expiration_time": "2026-12-21T08:37:00Z",
-     "yes_ask_dollars": "0.9600",
-     "yes_ask_size_fp": "6.64",
-     "volume_24h_fp": "2856.65"
-    },
-    {
-     "ticker": "KXESOCCERGAME-26DEC210037DZENECHO-TIE",
-     "yes_sub_title": "Tie",
-     "status": "active",
-     "close_time": "2027-01-04T05:37:00Z",
-     "expected_expiration_time": "2026-12-21T08:37:00Z",
-     "yes_ask_dollars": "0.6500",
-     "yes_ask_size_fp": "120.00",
-     "volume_24h_fp": "706.19"
-    }
-   ],
-   "prelim_sum": 1.7999999999999998,
-   "volume_24h": 8877.36,
+   "volume_24h": 65725.24,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -5425,9 +6234,9 @@
      "status": "active",
      "close_time": "2026-12-22T13:30:00Z",
      "expected_expiration_time": "2026-12-20T16:30:00Z",
-     "yes_ask_dollars": "0.2200",
-     "yes_ask_size_fp": "15.00",
-     "volume_24h_fp": "2127.06"
+     "yes_ask_dollars": "0.1800",
+     "yes_ask_size_fp": "576.63",
+     "volume_24h_fp": "6036.02"
     },
     {
      "ticker": "KXSAPSLGAME-26DEC20STLMAM-MAM",
@@ -5435,9 +6244,9 @@
      "status": "active",
      "close_time": "2026-12-22T13:30:00Z",
      "expected_expiration_time": "2026-12-20T16:30:00Z",
-     "yes_ask_dollars": "0.5900",
-     "yes_ask_size_fp": "4.00",
-     "volume_24h_fp": "6351.91"
+     "yes_ask_dollars": "0.6000",
+     "yes_ask_size_fp": "24.44",
+     "volume_24h_fp": "107715.44"
     },
     {
      "ticker": "KXSAPSLGAME-26DEC20STLMAM-TIE",
@@ -5445,13 +6254,13 @@
      "status": "active",
      "close_time": "2026-12-22T13:30:00Z",
      "expected_expiration_time": "2026-12-20T16:30:00Z",
-     "yes_ask_dollars": "0.3200",
-     "yes_ask_size_fp": "4.00",
-     "volume_24h_fp": "145.96"
+     "yes_ask_dollars": "0.2400",
+     "yes_ask_size_fp": "103.00",
+     "volume_24h_fp": "7135.55"
     }
    ],
-   "prelim_sum": 1.13,
-   "volume_24h": 8624.93,
+   "prelim_sum": 1.02,
+   "volume_24h": 120887.01000000001,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
@@ -5480,8 +6289,8 @@
      "close_time": "2026-12-21T19:30:00Z",
      "expected_expiration_time": "2026-12-19T22:30:00Z",
      "yes_ask_dollars": "0.5800",
-     "yes_ask_size_fp": "64.59",
-     "volume_24h_fp": "7186.30"
+     "yes_ask_size_fp": "22.73",
+     "volume_24h_fp": "5732.89"
     },
     {
      "ticker": "KXSWISSLEAGUEGAME-26DEC19FCBFCZ-FCZ",
@@ -5490,8 +6299,8 @@
      "close_time": "2026-12-21T19:30:00Z",
      "expected_expiration_time": "2026-12-19T22:30:00Z",
      "yes_ask_dollars": "0.1700",
-     "yes_ask_size_fp": "87.38",
-     "volume_24h_fp": "3354.92"
+     "yes_ask_size_fp": "17.01",
+     "volume_24h_fp": "1615.04"
     },
     {
      "ticker": "KXSWISSLEAGUEGAME-26DEC19FCBFCZ-TIE",
@@ -5500,12 +6309,12 @@
      "close_time": "2026-12-21T19:30:00Z",
      "expected_expiration_time": "2026-12-19T22:30:00Z",
      "yes_ask_dollars": "0.3000",
-     "yes_ask_size_fp": "2.98",
-     "volume_24h_fp": "1178.14"
+     "yes_ask_size_fp": "319.69",
+     "volume_24h_fp": "1202.39"
     }
    ],
    "prelim_sum": 1.05,
-   "volume_24h": 11719.36,
+   "volume_24h": 8550.32,
    "exhaustive_reason": "HEAD_TO_HEAD_WITH_TIE",
    "fee_multiplier": null,
    "coverage": {
