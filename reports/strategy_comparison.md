@@ -2,11 +2,11 @@
 
 | Métrica | kalshi_current | buy_all_no | strike_inconsistency | funding_basis |
 |---|---|---|---|---|
-| Ciclos (ok) | 1040 (1040) | 1024 (1023) | 1024 (1023) | 45 |
-| Oportunidades | 160171 | 153084 | 150794 | 0 |
+| Ciclos (ok) | 1041 (1041) | 1025 (1024) | 1025 (1024) | 45 |
+| Oportunidades | 160278 | 153233 | 150943 | 0 |
 | Net-positive | 2 | 0 | 54 | 0 |
 | Ejecutables | 2 | 0 | 50 | 0 |
-| Descartadas | 160169 | 15899579 | 1366903926 | 2412 |
+| Descartadas | 160276 | 15916094 | 1368113945 | 2412 |
 | Duración media (min) | 0 | n/d | 15.18 | n/d |
 | Capital por paquete (media) | 1.014 | 1.908 | 1.031 | 59.49 |
 | Fees por oportunidad (media) | 0.05476 | 0.04219 | 0.02099 | 0.004261 |
@@ -19,8 +19,8 @@
 | P&L realizado US$ | 0 | 0 | 0 | 0 |
 
 Motivos de descarte (top 5 por estrategia):
-- kalshi_current: NO_POSITIVE_MARGINAL_EDGE=160099, SUSPICIOUS_EDGE_CHECK_RULES=70
-- buy_all_no: NOT_MUTUALLY_EXCLUSIVE=9175075, LOW_VOLUME=5057899, PRELIM_GROSS_TOO_LOW=861591, OVER_CANDIDATE_CAP=493098, NO_POSITIVE_MARGINAL_EDGE=153384
-- strike_inconsistency: NO_QUOTE=980898344, LOW_VOLUME=334552242, PRELIM_GROSS_TOO_LOW=33970502, LEG_NOT_TRADABLE=16522256, OVER_CANDIDATE_CAP=455399
+- kalshi_current: NO_POSITIVE_MARGINAL_EDGE=160206, SUSPICIOUS_EDGE_CHECK_RULES=70
+- buy_all_no: NOT_MUTUALLY_EXCLUSIVE=9181804, LOW_VOLUME=5066491, PRELIM_GROSS_TOO_LOW=862335, OVER_CANDIDATE_CAP=493285, NO_POSITIVE_MARGINAL_EDGE=153534
+- strike_inconsistency: NO_QUOTE=981832992, LOW_VOLUME=334777483, PRELIM_GROSS_TOO_LOW=34008531, LEG_NOT_TRADABLE=16533213, OVER_CANDIDATE_CAP=455806
 - funding_basis: COSTO_IDA_Y_VUELTA_SUPERA_FUNDING_ESPERADO=2412, INFEASIBLE_MIN_SIZE_100USD_PAIRS=2
 - nota kalshi_current: los descartes del prefiltro de kalshi_current no se registran (no se modificó su código); solo se cuentan los evaluados
